@@ -1,0 +1,1856 @@
+{
+  "video_file": "New Wave Jiu Jitsu Open Guard The two Foundations Of Guard Play by John Danaher - S01E01 - Volume 1.mp4",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 532.0
+    },
+    {
+      "title": "Understanding New Wave Guard Play: 3 Key Insights",
+      "start": 532.0,
+      "end": 847.0
+    },
+    {
+      "title": "Connection & Grip - The First Action From Guard is Grip",
+      "start": 847.0,
+      "end": 4454.0
+    },
+    {
+      "title": "The Theory of Handles",
+      "start": 4454.0,
+      "end": 5102.0
+    },
+    {
+      "title": "Gripping Tempo",
+      "start": 5102.0,
+      "end": 5581.0
+    },
+    {
+      "title": "Gripping With Direction",
+      "start": 5581.0,
+      "end": 5883.84
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.97,
+      "end": 34.02,
+      "text": "Welcome to New Wave Jiu-Jitsu. In the next few videos, I wish to focus upon an element of the game of Jiu-Jitsu which my students are particularly well known for. This is their ability to attack from guard position. Most people associate guard position with a more passive, defensive orientation. But my students are well known for their ability to come out, sit in the center of the mat,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04392260165755139,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 34.02,
+      "end": 62.98,
+      "text": "and intimidate opponents from bottom position they have an unusually high submission rate in those cases where they can't get to submissions they will use the threat of submission to harass and intimidate an opponent in ways which lead to reversals and positional attacks leading to top or to the back my aim in new wave jujitsu guard videos is to show you that there is more to guard position than just a collection of techniques",
+      "source": "SPEECH",
+      "asr_logprob": -0.03890165511299582,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 62.98,
+      "end": 91.71,
+      "text": "My students go far beyond technique and employ, in addition to technique, an overall guiding philosophy and a set of tactics in which the techniques are embedded. The techniques are important, but the tactics that surround them are just as much so. Let's begin by looking at the way guard position is traditionally taught in the sport of jiu-jitsu. Guard is usually taught in terms of learning a given guard,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03405026328491877,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 91.71,
+      "end": 117.41,
+      "text": "and then a set of moves from that guard that's fine in the early days of your development you have to start somewhere after all in practice however great guard play at a higher level in the sport is not just about learning to and to attack an opponent from guard rather it involves a competitive interaction between you and your opponent where you're trying to attack them",
+      "source": "SPEECH",
+      "asr_logprob": -0.047067562774033615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 117.41,
+      "end": 145.34,
+      "text": "with a threat of submissions and sweeps while they are simultaneously attacking you with their threat which is guard passing. The reality of guard play is that it's a two-way street. You're trying to attack him from bottom while he simultaneously tries to attack you from top. Traditional methods of learning guard which only focus on what you want to do don't reflect that reality. To be successful you must be good",
+      "source": "SPEECH",
+      "asr_logprob": -0.053557982376541,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 145.34,
+      "end": 176.78,
+      "text": "at attacking while under attack as a result of this insight i often start my students guard play training with a strong emphasis upon guard retention learning to prevent an opponent from passing your guard while you're attacking him is a key to effective guard play unfortunately most students that i observe have a disproportionate amount of their knowledge and their training time spent on offense",
+      "source": "SPEECH",
+      "asr_logprob": -0.03512794384057971,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 176.78,
+      "end": 205.3,
+      "text": "at the expense of retention as a result you will see that when they go to attack opponents from bottom position they often hang back because they fear the idea that if they commit to an attack and they don't succeed they can get their guard passed because of this when the moment of opportunity arises you will often see them second guess themselves and fail to pull the trigger you will only attack an opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.020370091502674114,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 205.3,
+      "end": 235.06,
+      "text": "if you fully believe that there won't be any cost to that attack. If you believe that the overextension that might occur from a failed attempt at a submissional sweep will result in you being passed, you'll typically be very reticent about expressing your attacks towards your opponent. As such, I put a very, very high emphasis upon guard retention as the first skill of guard play. It mirrors my philosophy of defense over offense in developing students.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04355053092412492,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 235.06,
+      "end": 263.04,
+      "text": "Students will generally exhibit much more confidence in their long-term project that is attacking their opponents if they believe that they have a strong defense. As such, the first skill of guard play is always retention. When I teach guard retention, I use the knowledge denial model. This posits that there are around six essential requirements that a guard passer",
+      "source": "SPEECH",
+      "asr_logprob": -0.04200634209142215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 263.04,
+      "end": 287.57,
+      "text": "must fulfill in order to pass a guard once you know what these six elements are you can create a game which denies those six elements to an opponent as you go to engage in guard play knowledge first denial second every time they try to assert one of those six crucial elements for guard passing you can attack it at the source",
+      "source": "SPEECH",
+      "asr_logprob": -0.04717548076923077,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 287.57,
+      "end": 317.81,
+      "text": "Understand always that if you can deny even one of those six elements, an opponent will never pass your guard. Once you know what to look for and what's required to stop it from happening, guard retention comes very naturally and very quickly to most students. I want to go further than this, however. I want to take you into what I call a maximizing method of guard retention, which goes beyond the basic knowledge denial model. The idea is...",
+      "source": "SPEECH",
+      "asr_logprob": -0.021696671053929174,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 317.81,
+      "end": 342.02,
+      "text": "that if we simply engage in acts of defensive retention repetitively over time at some point a talented opponent will ultimately end up passing your guard my intention in this video is to change your mindset to one of counter-attack every act of retention must be followed by some kind of counter-attack that takes the game to your opponent just as a good boxer",
+      "source": "SPEECH",
+      "asr_logprob": -0.03219866129968848,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 342.02,
+      "end": 369.74,
+      "text": "doesn't just slip punches but slips and counter punches so too the best retainers of guard don't just get into endless cycles of defense and retention but rather every time they retain or act to retain guard they come back at their opponent with counter offense if the first goal of our guard game is to master retention the second goal must be to create a constant threat that intimidates your opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.030438311398029327,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 369.87,
+      "end": 396.82,
+      "text": "My students are well known for their ability to go on the attack at all times from bottom position. Understand always that your opponent's behavior towards you will always be determined by their beliefs about your game of jiu-jitsu. If they don't believe that you are dangerous to them, they will not respect you and they will attack without fear. As they attack with more and more confidence, they're going to become harder and harder for you to control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030052923707551853,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 396.82,
+      "end": 426.59,
+      "text": "It is very important, therefore, that you be able to establish early on a constant threat towards your opponent that enables you to control the tempo of the match and making your opponent unwilling to engage. The best way to do this is through developing a threat that your opponent simply can't shut down. In my opinion, the best way to do this is through the use of leg locks, in particular, leg locks that come out of the variations of Ashigurami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03924753132619356,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 426.59,
+      "end": 456.08,
+      "text": "Upper body submissions can be shut down through posture. They can be shut down by simply taking a standing passing game. Most forms of sweep tend to work well against certain kinds of posture, but not against other forms of posture. And as a result, they too can be shut down by a knowledgeable opponent who takes a posture which is unsuitable for the sweeps that you prefer to use. However, there is no posture and there is no stance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.012175187073728961,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 456.08,
+      "end": 484.45,
+      "text": "that prevents you from entering the legs. The legs, as I hope to describe in this video, are the one target that your opponent can never deny to you. As such, they are the ideal means by which you can keep a constant threat upon your opponent that will make him very reluctant to engage in passing as he stands over you. Therefore, the second great skill of guard play that I preach to my students and which they exhibit so well in competition.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04128864391516614,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 484.45,
+      "end": 513.18,
+      "text": "is to develop a constant threat to your opponent's legs so that they are never comfortable in front of you as they try to engage in guard passing. As they become more and more reluctant to engage, the tempo of the match will always shift in your favor. This ability to develop strong attacks on the legs as the first major threat from guard is a keynote in my overall guard philosophy and one which I will be spending a lot of time on.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025260416169961292,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 513.18,
+      "end": 538.74,
+      "text": "in this video once you establish a relationship with your opponent where you are in control of the overall tempo of the match you will be able to impose a high pressure game from bottom position on your opponent which is the ultimate goal of this video now i want to start this video off",
+      "source": "SPEECH",
+      "asr_logprob": -0.04408481963244932,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 538.74,
+      "end": 567.57,
+      "text": "by looking at the idea of what's the big message of the new wave approach to guard play you've seen my students come out and work in competition and have tremendous success from guard position a lot of people focus on the technique that i show them and there's certainly a lot to be said about that but more than just technique there's also an overall approach to guard play when we work without a gi which is just as important for you to know as the technique itself",
+      "source": "SPEECH",
+      "asr_logprob": -0.044007644849888825,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 567.6,
+      "end": 587.98,
+      "text": "Everything we do from guide position is a response to a very obvious problem. When you switch from gi to no gi, there is a radical difference in the nature of gripping. Understand always that gripping is the foundation of grappling. Everything begins with grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06069428009806939,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 587.98,
+      "end": 617.23,
+      "text": "So if the gripping sequences and the very nature of gripping is different from one sport to another, you can expect some pretty substantial differences in the grappling behavior of the athletes from one sport to the other. Let's have a look at how this fleshes out. The fundamental difference is that the grips in gi competition are massively more robust and more plentiful than they are in no gi.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030178163291477576,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 617.3,
+      "end": 646.93,
+      "text": "Okay, let's have a look at this. If a guy is standing over me and I'm working from guard position, let's contrast grips to the wrist with and without a gi, okay? If I get a four-fingered cuff grip inside my training partner's jacket and I do a good job of turning my hand palm up, you can see a distinct line of tension running through my training partner's arm that generates control all the way up to the shoulders. When he goes to yank away from me, it's not an easy thing. It's a very robust grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.043614410664424424,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 647.12,
+      "end": 671.33,
+      "text": "This becomes even more robust when we start playing with a foot inside our training partner's bicep. At this point, Placido can't just yank out of the grip. It's not going to happen. If he gets out of this, it's because he knows how to get out of it. It's not just going to be him just pulling his hand free. There's a kind of tension that comes from this kind of play, which the moment you feel it, you're like, I...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04215801820018381,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 671.33,
+      "end": 698.58,
+      "text": "don't think i can break that grip um this is true regardless of how we hold our legs in general okay um let's contrast that with a nogi situation even if the guy is not even standing he's down on two knees in a structurally weaker position if i just grab a wrist regardless of how i grab underhand or overhand a strong kid just vigorously yanks his hand it's gone",
+      "source": "SPEECH",
+      "asr_logprob": -0.0677877301123084,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 698.8,
+      "end": 721.81,
+      "text": "It wasn't because I got weaker between now and then, it's because the very nature of gripping in no gi is fundamentally weaker. Every grip I take on the wrist will have some kind of opening that my training partner can exploit, and if he's physically stronger than I am, or just slippery, we're deep into the match now, there's a lot of sweat, they can post on my body and just violently yank the hand out, they're just gone.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10674426149652928,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 721.81,
+      "end": 750.27,
+      "text": "Okay, so you can see there's a substantial difference in the strength of grips. Let's contrast now head control. The primary means of head control when we work with the jacket will always be cross lapel and straight lapel grips. These give huge amounts of control over my opponent's head. When he goes to pull away from me, it's just, he's not going to do it. There's just so much strength in the grip. Plus, he can stand up to his feet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08057598404440225,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 750.27,
+      "end": 780.78,
+      "text": "Take a good posture and walk backwards. And the grip just won't break. We've got to put him down quite easily. Now let's contrast that with the no-gi situation, where I go and I take a collar tight on my training partner. I can use all my strength here. And it's just so easy for him to post on my elbow and take the hand away. If my opponent's standing, even more so. Now it's even easier for him. Just a simple elbow post and he's gone. Let's contrast.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13671874973390782,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 780.94,
+      "end": 812.19,
+      "text": "My single legs will be standing. From here, I can use, with the jacket, my training partner's lapel, or I can go in and use the belt. When he goes to sprawl on me in this situation, there's no sprawl that'll break that grip. It's just a fantastically strong grip. And from here, we can complete it by getting across to a grip here on the inside of the pants, which will enable us to come up off the floor and drive even the strongest movements straight down to the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07798549073881336,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 812.19,
+      "end": 842.11,
+      "text": "okay if someone if i have a double leg for example facing me if i grab a hold of my training partner ski pants and he goes into a full scroll it's just such a strong grip okay and from here it's so easy for us now to come up and start putting people down let's contrast that with a one-handed grip without the gate he goes into a full scroll and from here yeah it's a small small it's it's strong but nothing crazy okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.10501645097607061,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 842.11,
+      "end": 871.06,
+      "text": "Even if I lock my hands in here, there's going to come a point where he sprawls back and starts to manipulate my arms. And at some point, my grip's going to break. If he's standing over me and I go into the classic double leg here with hands behind, this is a pretty good grip. But even here, he goes into a full sprawl and gets over my head. There's going to be a time when my hands just slip, slip, slip, and it's all gone. Underhooks. A grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08118206573569256,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 871.06,
+      "end": 899.5,
+      "text": "like so with an under hook it's pretty easy for my opponent just to start pushing on my head moving my head away and then pommeling is out always back in and the under hook is gone let's contrast that with fishing this way grips where we work where i get a hold of my training partner's belt okay that belt grip is unbelievably strong he goes to pull away from me here it's just it's so easy just to pull someone back in using that grip if he was able to pommel inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.08158053199832256,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 899.5,
+      "end": 927.5,
+      "text": "it wouldn't mean anything because i still have my belt grip he goes inside it means nothing that belt grip is just so strong from here you'll always better carry an opponent through into whatever technique you look for um as a general rule the grips particularly the grips to the extremities of the body the head the wrists elbows knees ankles are incredibly strong when you work with a gi got a guy standing over us",
+      "source": "SPEECH",
+      "asr_logprob": -0.08439429012345678,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 927.5,
+      "end": 956.29,
+      "text": "and I take a pant grip in on my training partner. I'm not allowed to grip inside the pants, but I just take a regular pant grip. This is an incredibly strong grip here, okay? When my opponent goes to pull away from grips like this, it's just not easy. It's an incredibly strong grip, as opposed to no-gee situations where if I just have a hand here, it means very little. Even if I take a full Achilles grip, it's better, but still, an opponent can kick free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12521115106505318,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 956.29,
+      "end": 985.17,
+      "text": "the general rule is that as we go to grip the extremities of the body the wrists the elbows the knees the ankles the head you have significantly less robustness in the grips when we work without a key versus with a key the general pattern is you can't hold grips for long you can get grips but you can't hold grips for long periods of time the grips tend to be much more transitory",
+      "source": "SPEECH",
+      "asr_logprob": -0.040219908143267216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 985.17,
+      "end": 1012.29,
+      "text": "much less robust. And as a result, there has to be a much higher speed of grip play. As you lose a grip, you've got to gain a grip because you can't hold grips for long. So you have to go grip to grip to grip and move like so, as opposed to the gi work where we typically get a grip and work with a grip over extended periods of time. Now, that's the fundamental problem that we work with, that gripping is much less robust.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08555453694334217,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1012.29,
+      "end": 1042.88,
+      "text": "What are we going to do in terms of solutions? Now, this is where things get interesting. What we notice is that there are some grips without the gi, which are pretty damn robust. Let's look, for example, at locked hand grips. When my hands lock around my opponent's legs and he goes into a sprawl, that's a very robust grip. You'll notice that locked hands around an opponent's waist, either in front of him,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09773936431775702,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1042.88,
+      "end": 1071.47,
+      "text": "or behind them are very very robust okay it's hard for them to break away from these grips they're strong it's not impossible but these are at the level of strength you'd expect from gi grips so locked hands that cover both sides of an opponent's body are typically very strong locked hands on one side of the body are not quite as strong but still pretty damn good",
+      "source": "SPEECH",
+      "asr_logprob": -0.0778125027815501,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1071.47,
+      "end": 1100.58,
+      "text": "they're still not magic and a guy can post and turn and slip okay there is a slippage problem so they're not as strong as controlling both sides of the body as they would be in a body lock for example but still they're significantly stronger than just holding with one hand as a general rule the locked hands are significantly stronger than unlocked hands so there are certain grips where we get into an opponent and if i can get to here",
+      "source": "SPEECH",
+      "asr_logprob": -0.09827770140360702,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1100.58,
+      "end": 1132.06,
+      "text": "yep that's a grip i can trust yep that's a grip i can trust yep that's a grip i can trust those locked hands provide insight so what we typically find when we work without a gi is that if we're going to be effective working from guard play is that we typically start with fairly weak transitory grips into standard jiu-jitsu moves",
+      "source": "SPEECH",
+      "asr_logprob": -0.04331656596431994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1132.06,
+      "end": 1162.72,
+      "text": "where we almost get the move to work, but the grip fails in some fashion or form. Say, for example, we're here working with a training partner, and I get wrist control and pull this guy in. Could I really realistically expect to control a strong man's wrist in the 15th minute of a tough match when he's pulling back and away? Probably not. As I feel him go to yank out in the way, I go in and catch.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06315103964880109,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1162.72,
+      "end": 1193.38,
+      "text": "Could I expect to hold this for long periods of time against a strong, resisting opponent? Probably not. But this, I can expect to hold in control. This I can hold for long periods of time. So I'm strongly both sides of the body with locked hands. So, the first big thing that we touch on as a solution to this problem is the idea of what we call two...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10763888741716926,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1193.38,
+      "end": 1222.48,
+      "text": "phase takedowns or two-phase sweeps rather this is the idea that we use a jiu-jitsu style sweep with conventional grips to knock someone down into a compromised position from that compromised position where their balance is broken their stance is broken then we get to a grip that will actually last and which we can use to finish a move a locked double leg a grip on our training partner's waist etc",
+      "source": "SPEECH",
+      "asr_logprob": -0.04613095158267589,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1222.48,
+      "end": 1251.74,
+      "text": "okay so say for example we have an opponent in front of us i pulled him in and i knocked my opponent so his stance has been compromised he's been knocked down to his ass okay when we both go to get up together i'm looking for my training partner's way okay and from here now i can put him down to the floor okay it's from situations like this that we can start now to score that's a jiu-jitsu score",
+      "source": "SPEECH",
+      "asr_logprob": -0.0763221175133527,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1251.74,
+      "end": 1282.11,
+      "text": "Okay, I started with a classic jiu-jitsu sweep, double kouchi. We knocked him down and compromised his base, his stance, and then we finished with a lock around our training partner's legs, worked our way up to the waist and went behind him and then scored with a jiu-jitsu position. So you can see what's happening there. There's a merging of jiu-jitsu and wrestling. The jiu-jitsu is used to knock an opponent down and compromise their base.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10141914836857296,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1282.11,
+      "end": 1307.82,
+      "text": "and then from there wrestling is used to actually get a top position then it's back into jiu-jitsu to actually get the scoring position since typically the the the final positions of wrestling don't score in jiu-jitsu and what you can see here is there's a merging of grip and movement from two different sports jiu-jitsu as it were opens the way we start with",
+      "source": "SPEECH",
+      "asr_logprob": -0.07036072236520273,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1307.82,
+      "end": 1341.2,
+      "text": "fairly classic jiu-jitsu moves. Say, for example, half-guard. A classic jiu-jitsu move would be a knee lever, where I come in on my training partner, switch my legs across, and get my opponent's base broken with a move that most people would recognize as a simple knee lever. Then from a situation like so, we start posting. Coming up on our training partner, as he turns to face us, we're in a position now to get to that long double. Okay, as he tries to get away from us, we scroll.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14609375422199566,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1341.26,
+      "end": 1369.84,
+      "text": "things that people do we're in the position to lock up on our training partner like so now as he tries to uh turn and face us and put us back in guard now we're back in the jujitsu realm and from here you're in a position where you get your score okay again you started with a classic jujitsu move and you broke your opponent's stance and base from that broken stance and base you came forward and put your opponent down now here's a simple question for you",
+      "source": "SPEECH",
+      "asr_logprob": -0.08828125186264515,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1370.26,
+      "end": 1399.57,
+      "text": "If you were standing in front of someone who you believed was a significantly better wrestler than yourself, do you believe you could take them down from an open position like so? I'm sure the answer for most of us would be no. But what if we changed the question? What if we started in this position here? Could you take them down from here? Probably a lot more of you now would be saying yes. A lot of you would still be saying no, but a lot of you would be saying yes. What about if he was sitting on his ass?",
+      "source": "SPEECH",
+      "asr_logprob": -0.015336276833777843,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1402.29,
+      "end": 1430.03,
+      "text": "Could you finish a takedown from this position? At that point, I think most of you would be saying yes. Okay, you've got your own size, skill level, who just happened to have a different focus more on takedowns than you more on the ground. At that point, yeah, you'd probably put him down. Okay. As his stance gets more and more broken, the takedowns become easier and easier. And people you couldn't normally take down suddenly become a lot easier to take down. And so double kuchi.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10890355333685875,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1430.51,
+      "end": 1462.99,
+      "text": "It's a move that most wrestlers aren't particularly familiar with. It puts them on their ass and creates a situation where you can start in a position like so. And starting from here, you could probably put a lot of wrestlers down. You've got to wrestle this position. It's not because you got better at wrestling. It's because you cheated. It's because the other guy started in the worst position. And that's the whole idea. Use your jiu-jitsu skills to create an unfair starting position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.057482796661350706,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1463.22,
+      "end": 1493.65,
+      "text": "Take skills which people from other grappling styles simply aren't familiar with. They're not familiar with the basic suites of jiu-jitsu. Get grips that are robust enough just to initiate the move. And then when you've broken their stance, their balance, come up and get grips which really are robust in a no-gi context, preferably locked hands on both sides of the body. And work around to positions of advantage where their hips are on the floor or you're behind them. And then suddenly you can score.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11458333547192591,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1493.78,
+      "end": 1522.54,
+      "text": "So we've seen that there's a fundamental problem, that when we switch to the no gi game, our grips are substantially less robust and fewer in number than they are in the gi game. And how we go to engage in guard play must reflect that fundamental problem. The first solution to the problem we saw was the idea of two-phase takedowns, where we use grips that aren't particularly robust to enter into classical moves of jiu-jitsu to break an opponent's balance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05395986410040481,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1522.54,
+      "end": 1550.85,
+      "text": "to break their stance. Then we came up from bottom position, locked onto our training partner with grips that really are robust, locked hands around both sides of our opponent's body, preferably from the back, but also from the front as well. And you use those to actually control people and score. So there's kind of a mixing, as it were, of an initial jiu-jitsu attack, followed by a wrestling attack, and then scoring with the classic positions of jiu-jitsu. Now, the next big aspect, Placido, can I borrow you?",
+      "source": "SPEECH",
+      "asr_logprob": -0.05143776323114123,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1550.85,
+      "end": 1580.88,
+      "text": "You're going to notice that when we work in situations like this, you can realistically bring people to you with a geek. Plus, if he goes to pull away from me, I can realistically pull him to me using the fabric. It's like a rope around your opponent's body. And just as you can throw a rope over a tree and pull yourself up a tree without a problem, you can use this rope-like effect to control people's movement. I can realistically...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09933035661067281,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1580.88,
+      "end": 1609.3,
+      "text": "pull a man to me using the gi i can realistically pull a man to me using the belt okay when he goes to pull back and away from me good luck and you'll send people out okay so the belt the rappels the gi in general you can pull people into you suddenly you go without the gi and you find it's substantially more difficult to pull people in towards you it's not impossible but it is substantially more difficult",
+      "source": "SPEECH",
+      "asr_logprob": -0.0470566860031943,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1609.33,
+      "end": 1640.8,
+      "text": "And so the general pattern of guard play when we work without a geek is rather than pulling him to me, it's for me to move up to him. If I can't pull someone to me, then I will move myself to him. So if we have an opponent here in front of me, it's not realistic to expect me to pull someone in by the wrists. Okay, if he's pulling back, no way. Okay, so rather than me trying to pull him,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04363951967521147,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1640.8,
+      "end": 1671.54,
+      "text": "down to me i'm just going to create a situation where i pull myself up to him and it's from situations like this that i come up off the floor and into him so the whole pattern of movement when we work without a gi is substantially different instead of focusing always on pulling him down to me a substantial part of it much more than is the case when we work with a gi is the idea of coming up to him regardless of where we are so for example half guard bottom from half guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.04980468794703483,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1671.54,
+      "end": 1700.4,
+      "text": "i can pull people pretty well with this but often there's a strong pullback reaction and when we see that going on the onus is on us now to start coming up off the floor and into situations where i follow him up off the floor and start putting people down to the mat okay so this is the second key insight that i want you working with when you work nogi guard play using the the new wave approach",
+      "source": "SPEECH",
+      "asr_logprob": -0.055376836832831886,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1700.4,
+      "end": 1729.71,
+      "text": "One of our, the second big insight that we work with, is that in a world where it becomes increasingly difficult to pull people to you, you must be prepared to push yourself to an opponent. Remember, ultimately we're looking for close body contact. When we work with a gi on, this is mostly done by pulling, because the fabric enables me to pull people to me, gotta walk away. I can pull someone back in towards me, okay? Without a gi,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1287049018230635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1730.06,
+      "end": 1760.22,
+      "text": "That's not realistic. I can't just pull someone back in without a gear. They just slip out so easily. So the onus now is much more on me to pull myself up, to bring myself to him. So that's the second key insight. First big insight, the idea that you want to work in two phases as often as possible. Not always. There's times you just knock someone over even without a gear. But in the majority of cases, in a highly competitive match, you'll have to use the two-phase approach.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06654452433628319,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1760.22,
+      "end": 1789.57,
+      "text": "where you first knock them down to a compromised position and then come up and utilize strong grips, preferably with locked hands behind an opponent's body or locked hands in front, and then from there score with a mix of jiu-jitsu and wrestling technique. The second key aspect is that of favoring the idea. Instead of pulling people to you, push yourself to them. Remember, jiu-jitsu needs contact and connection in order to work.",
+      "source": "SPEECH",
+      "asr_logprob": -0.047547043651662846,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1789.57,
+      "end": 1817.01,
+      "text": "The great problem with no gi is that it's much easier for opponents to break connections. It's hard. He doesn't want to connect in no gi. It's a problem. It's hard. And so because I can't pull him to me, the onus is on me to come up to him and create that connection on my own. Like coming to him instead of bringing him to me. So that's the second key insight. Now we're looking at the...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06716358334738382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1817.17,
+      "end": 1840.98,
+      "text": "substantial differences between gi and nogi guard play we've seen that the root cause of all those differences is in the different nature of gripping all grappling is based on grip and we've seen that the grips of nogi are substantially less robust and much fewer in number than the grips with a gi we've seen that all of grappling is based on the idea of contact and connection and",
+      "source": "SPEECH",
+      "asr_logprob": -0.059709821622093005,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1840.98,
+      "end": 1861.04,
+      "text": "in the nogi context it becomes harder and harder to form strong connections to an opponent because the grips can be broken at any given time we've seen that there are a few grips which are extraordinarily robust in nogi context these are typically with locked hands on both sides of the body double leg around the legs locks around the hips",
+      "source": "SPEECH",
+      "asr_logprob": -0.0493607966398651,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1861.04,
+      "end": 1884.74,
+      "text": "locks around the waist from the both front and back these are the strongest grips whenever we can get to those that's always something we're looking for we've seen the idea of two-phase takedowns we use classic jiu-jitsu technique to knock someone down and compromise their stance and base and then use wrestling technique to come up and overwhelm them using those strong grips around the torso to actually score your points",
+      "source": "SPEECH",
+      "asr_logprob": -0.06113735330832559,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1884.74,
+      "end": 1915.9,
+      "text": "We've seen the idea that we must emphasize if we're going to keep connection in a no-gi context and we can't pull them to us, then we have to push ourselves to them. So if I can't bring the mountain to me, so to speak, I must bring myself to the mountain. That's always the philosophy working here. Now, the third key insight behind new wave guard play is the idea that in a world of submissions, focus primarily on leg locks. Why? Because you can't control posture.",
+      "source": "SPEECH",
+      "asr_logprob": -0.038411459092188766,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1915.9,
+      "end": 1945.02,
+      "text": "nearly as well without the gi as you can with a gi. Posture is controlled largely through the head. Now, the head is controlled in the gi situation primarily through the lapel that functions like a rope around your opponent's head. When he goes to pull away from you, you can keep his posture broken. What signifies a broken posture? When the head goes down below the waist, okay? When he tries to work, pull away, pull away, pull away. He tries to work.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06807494091177449,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1945.02,
+      "end": 1973.49,
+      "text": "situations like that, that's where all of your knockdowns come from. Primarily, this is the core method of controlling your opponent's posture, but there's a thousand other ways you can do it with the Geon as well. In situations where we go through and play with a training partner, you can break their posture and put their weight up on their toes very, very easily in a thousand different ways. Then you find, without the Geek, this is not really possible. Down the knees.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14605654761904763,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1973.84,
+      "end": 2004.3,
+      "text": "If I try to pull someone's head in and they just resist, take my hand off, it's easy even to get away. Okay, if I try to control their posture through their wrist, it's a joke. Okay, they just pull away from me. It's much harder to break someone's posture without the benefit of the jacket than with. Now, this includes situations where people stand over you. Same kind of situation. Now it actually becomes hazardous for me to start reaching. They can go into all kinds of crazy flying armbars and things like that from these positions.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09518229061116774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2005.04,
+      "end": 2037.5,
+      "text": "In these kinds of situations, one thing they can never hide from us and which is not influenced by posture is leg locking. Okay, if he's down on his knees, all it requires is some form of elevation. Again, from here, it's an easy thing to split my opponent's legs and you're ready to fire. Let's say this guy knows I like triangles. He's down on the knees and he knows triangles are my major submission attack. What do you think the smart thing for him to do would be? Stand up. And when he stands up,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03756009500760298,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2037.5,
+      "end": 2065.38,
+      "text": "The chances of me on a posturing opponent getting up into a triangle is substantially reduced. You can say the same thing about armbars and omoplakas. You can say the same thing about gear attempts. It's not impossible to hit these things, no gear of course, but it is substantially more difficult. Upper body submissions are usually defended first and foremost by posture. Opponents stand up, take a more upright posture.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10533708133054583,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2065.38,
+      "end": 2100.3,
+      "text": "and all the upper body submissions become significantly more difficult to attain. The beauty of leg locks is that there's nothing my opponent can do with posture, which will prevent me getting into his legs. I don't care what his posture is, they're always available. In addition, the very nature of the human leg, because it's thicker and wider and slower moving, it's easier to control than arms. Okay, if I have someone in an arm lock, the arm is a relative... Turn around.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08707524213976073,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2100.3,
+      "end": 2129.86,
+      "text": "is relatively thin and when i go to control it with my knees pinched together in these situations he starts pressuring in and pulling out it's it's tough to control in a sweaty environment boom and it's gone contrast that with the legs the legs are substantially thicker and when we connect to them you connect at the hip they move relatively slowly",
+      "source": "SPEECH",
+      "asr_logprob": -0.09063631987226183,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2129.86,
+      "end": 2159.22,
+      "text": "It's very difficult for an opponent just to yank them out and pull the way arms are relatively easy to do. When he goes to twist and move his way out, there's so much more connection through the legs that you just get a much stronger bite to your opponent's hips than you do to your opponent's shoulders for arm locks. So you can't use posture to defend legs, and the connections that we form to our opponent's hips are typically much more robust than the connections we form to our opponent's arms and shoulders for upper body attacks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.023852322481374824,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2161.2,
+      "end": 2188.9,
+      "text": "Because of this, most people find in a no-gi environment, it's generally easier to enter into the legs and control the legs with variations of ashigurami than it is to enter into the upper body and control the upper body through to submission. So when we work guard play without a gi, I'm not going to say this is an absolute truth, but I will say it's the result of my observation over many years of coaching. There are three...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04329427009603629,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2188.9,
+      "end": 2218.64,
+      "text": "broad principles that guide my coaching and my athlete's behavior these three insights are the idea of working sweeps nogi and phases a first phase based on relatively weak grips and an initial jujitsu sweep or off balancing that breaks or compromises my training partner's posture and then from there going into complete with a wrestling style takedown with a much more robust grip",
+      "source": "SPEECH",
+      "asr_logprob": -0.059702280506088924,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2218.64,
+      "end": 2246.72,
+      "text": "The second is the idea that in a world where you can't pull people to you very easily, then you must carry yourself to your opponent. Jiu-Jitsu is all about connection. If I can't pull him to connect, then I must push myself to him to connect. And so there must be a much more stringent emphasis upon the idea of going to your opponent with no gi, rather than bringing him to you as you would with a gi. And third,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03752790091141146,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2246.72,
+      "end": 2275.9,
+      "text": "is put a heavy emphasis on leg lock training in a world where you can't control posture easily it's much much easier to submit people in the lower body where postural control is not a prerequisite of success and the connections you form at the hip with the power and strength of your legs are typically much more robust than the connections you can form at the shoulder for arm bars triangles omopladas etc this is the way to increase your submission rate",
+      "source": "SPEECH",
+      "asr_logprob": -0.05156249875823657,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2275.9,
+      "end": 2311.01,
+      "text": "If you take these three guiding principles, then you'll have a very good beginning insight into the new wave approach of guard play without the game. There are not many certainties in combat sports, but I've got one certainty for you right here. Anytime you go to engage in guard play, the first action every single time will be to put some kind of grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05111979186534882,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2311.01,
+      "end": 2339.14,
+      "text": "upon your opponent and impose a connection upon the person you're grappling against. This is true every time without exception. You cannot be an effective guard player without having effective grips. It's that simple. Gripping isn't the most exciting topic in the world, but it makes the single biggest difference between your ability to drill and exhibit moves",
+      "source": "SPEECH",
+      "asr_logprob": -0.0482536765801556,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2339.14,
+      "end": 2365.47,
+      "text": "versus your ability to be effective in a competitive sparring situation. Whenever you have two athletes of roughly similar size and skill level, the thing that I look to the most to give one an edge over the other is gripping skill. If you can form effective connections, let me rephrase that, if you can form more effective connections to your opponent than he can on you, you're going to dominate almost all of the action.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0172928362415078,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2365.47,
+      "end": 2396.72,
+      "text": "A particularly important point here is because gripping occurs at the onset of action, it tends to determine all the subsequent action. If Placido and I are engaged in movement, and Placido gets a dominant grip on my wrist and forces my wrist out of position, it's hard for me to defend on my left-hand side now, as he's dominating that grip. If I, on the other hand, impose a grip upon him, which strips away his lead arm,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05066288044356337,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2396.72,
+      "end": 2426.16,
+      "text": "It's hard for him now to impose any kind of passing sequence on me. And so the person who gets and imposes an effective grip first tends to get put into a proactive position where they lead the dance. And the person leading the dance usually determines the outcome. Once you understand the critical importance of grip fighting and how it starts the action, and in most cases,",
+      "source": "SPEECH",
+      "asr_logprob": -0.022679378621672328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2426.16,
+      "end": 2460.06,
+      "text": "tends to determine the outcome as you go further into the action, you'll make it a serious item of study. Now, when most people talk about gripping or grip fighting in grappling, they normally understand it in terms of the standing position. But standing position gripping is fundamentally different from gripping from guard position. In the standing position, your opponent's legs and my legs are completely preoccupied with the act of locomotion, of walking, of movement.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05423038551940563,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2460.06,
+      "end": 2492.5,
+      "text": "So the only thing we can grip with are the hands. And so when we grip in the standing position, everything's done with the hands. In guard play, because I'm seated, I have the ability now to grip with four limbs. And you must learn to grip not only effectively with your hands, but also with your legs standing up. Okay, now I have to go to form effective connections on an opponent with my legs as well as my hands. Because I'm on my back or my buttocks,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05756190925274255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2492.5,
+      "end": 2523.34,
+      "text": "All four limbs can be used for the purpose of gripping. So gripping from guard play is a very different kettle of fish from gripping from standing position. Instead of being a two-limbed activity, it's a four-limbed activity. And you must learn to grip equally effectively with hands and feet. Now in everyday life, we're very used to the idea of using our hands for dexterity. So a beginner on his first day in Jiu-Jitsu has no problems with the idea of gripping.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04403408908031203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2523.7,
+      "end": 2552.34,
+      "text": "at the arms. They learn it very quickly. But learning to grip with the feet takes longer. You must be able to form effective connections with the feet and grip with the feet just as effectively as you do with the hands. And that's going to require some dexterity on your part. The main movements involved are retraction where the toes come back to the shins so that we form an effective means of hooking onto a leg. So when he goes to step away from me,",
+      "source": "SPEECH",
+      "asr_logprob": -0.044245047882051754,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2552.34,
+      "end": 2578.02,
+      "text": "you can form an effective connection to the man. If I just have a dead leg behind my opponent's foot, he moves, nothing. But if I hook actively into him and my toes retract back towards my knee, then from here, now you've got effective connections on the fellow. If I'm, on the other hand, using my foot to grip with the sole of the foot,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07309570480138064,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2578.02,
+      "end": 2608.06,
+      "text": "rather than the shoelaces of the foot now we don't retract as we do with shoelaces rather we should be able to curl around and catch like so so that my foot contours to his foot just as a hand would contour hand when we've got a grip with a hand we contour our hand to whatever we're gripping you must learn to contour your foot to whatever you're gripping in the same manner so when Placida goes to step his foot away from me you feel",
+      "source": "SPEECH",
+      "asr_logprob": -0.06261602929323026,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2608.06,
+      "end": 2639.15,
+      "text": "The foot grips, as it were, a hand. You must learn the act of contouring your feet to your opponent's body the same way all your life you've been contouring your hand to whatever you grip. You do it naturally with your hands, and you must be able to learn to do so with your feet. The main points of contact will be the shoelaces, in which case the toes retract back towards my own knee. So when he goes to pull away, you're well connected to him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034013854796594044,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2639.63,
+      "end": 2669.25,
+      "text": "or the sole of the foot which hooks in and contours to his leg so when he goes to pull away you feel that stickiness that controls an opponent and so just as you do a good job of contouring your hands to whatever you're gripping so too you want to be able to contour your feet to whatever you're gripping when he goes to step out and away you'll find you get excellent control over your opponent so learning to",
+      "source": "SPEECH",
+      "asr_logprob": -0.07621527802613047,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2669.25,
+      "end": 2702.58,
+      "text": "To grip with four limbs instead of two is the peculiar but ultra important element of guard play that we'll be hoping that you can master over the course of this video. A really important foundational concept that you must get used to when it comes time to imposing grips upon your opponent are the notions of inside and outside control. You must also be able to differentiate between control versus position. There's a subtle difference between the two.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03154524082187996,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2702.58,
+      "end": 2731.31,
+      "text": "First, let's come closer to the camera and understand inside and outside control. Your opponent, let's form an angle, your opponent has a center line. It runs straight down through the center of his body. Inside control refers to any situation where I have the most significant parts of my limbs, in this case my elbow, inside my opponent. So my elbow is inside Placido's elbow. My hand is on the outside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04397823167650887,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2731.31,
+      "end": 2761.55,
+      "text": "but my elbow is on the inside. And as a result, I can dominate his elbow out and away from his centerline and create a vulnerability. As a general rule, the further the elbows come away from the torso, the weaker they become. The more the elbows get taken out to the side, the more vulnerable opponents come to various kinds of attack. So when we have inside control here,",
+      "source": "SPEECH",
+      "asr_logprob": -0.051215276306058155,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2761.68,
+      "end": 2791.15,
+      "text": "my elbow inside, I determine his ability to bring the elbow back towards his torso. When he tries to bring the elbow back, it's easy for me to lift and extend and create that vulnerable extension. An opponent whose arms are being extended out is very vulnerable to attacks in numerous kinds of ways. Opponents who are compact are difficult to control. This is going to be a difficult situation. But if I can get inside,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06878591919767446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2791.15,
+      "end": 2822.1,
+      "text": "my elbow inside his it's a very simple thing under these circumstances to start pulling people and creating extension which can be taken advantage of now this stands in contrast to outside control here working from the outside the movement is not away from the center line but rather towards the center line the general pattern of movement is to take limbs towards the center line this creates angle",
+      "source": "SPEECH",
+      "asr_logprob": -0.04096060833880599,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2822.1,
+      "end": 2852.43,
+      "text": "ultimately back exposure which can often set up many other useful forms of attack. So the general pattern that we work with is the idea of inside control that creates extension away from the centerline and as a result the limbs get further and further from the torso it becomes easier and easier for us to get in and get on the attack. This stands in contrast to outside control where from here you generate",
+      "source": "SPEECH",
+      "asr_logprob": -0.09810126733176316,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2852.43,
+      "end": 2883.39,
+      "text": "back exposure and angle on an opponent okay anytime we have any form of outside control you're always going to be able to create angle on your opponent when we play this in guard position similar things can be said from here if i exhibit inside control on my training partner there are certain kinds of attacks associated with this if i exhibit outside control there are certain kinds of attacks exhibited with this",
+      "source": "SPEECH",
+      "asr_logprob": -0.04343133125650255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2883.39,
+      "end": 2912.91,
+      "text": "Here, because I'm exhibiting outside control, one of the major uses of this will always be angle, taking the elbows towards the center line. When I exhibit inside control, that will enable us to draw and take elbows away from the center line. You can have mixed strategies where my legs can exhibit outside control. In the case of the legs, when we exhibit outside control, we are usually involved in the...",
+      "source": "SPEECH",
+      "asr_logprob": -0.040487132528248954,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2912.91,
+      "end": 2945.62,
+      "text": "clinching people and holding them and controlling them. And I can have inside control with my upper body and outside control with my lower body. On the other hand, I can have inside position with my feet, but outside position with my hands. And these mixed strategies between upper body and lower body create many effective forms of attack.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09386660670166586,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2945.94,
+      "end": 2976.62,
+      "text": "many of the moves we'll be looking at throughout this video series. Now, please understand the difference between inside position and inside control. Control refers to the propensity that we have to determine where his limbs are going. So if Placido is in front of me, let's form an angle so the camera can see. If Placido is in front of me and I have my arms",
+      "source": "SPEECH",
+      "asr_logprob": -0.11950231628653443,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2976.62,
+      "end": 3005.3,
+      "text": "controlling his elbows. So if Placido tries to bring his elbows back to his body, difficult because I'm physically controlling him. I have inside control. I'm literally controlling where his limbs go. In the case of outside control, I'm physically controlling where his limbs are going. Here, standing up, square. Here, I have inside control with my feet. Why?",
+      "source": "SPEECH",
+      "asr_logprob": -0.0894931893891249,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3005.3,
+      "end": 3035.26,
+      "text": "because I'm physically controlling where his knees are pointing. If he tries to point his knee to the center line, he physically can't do it. Okay, and as a result, I can exhibit control over his movement and balance. So this would be inside control. Now, this stands in contrast to inside position. Here, my feet have inside position, but I have no control over him. My feet are positioned inside. That's good. It's useful for avoiding leg load, but I have no control over Placido.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06902236484606332,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3035.26,
+      "end": 3068.51,
+      "text": "There is a big difference between inside position versus inside control. One controls our opponent's movement, sets up attacks. The other is much more passive and simply denotes what position I'm in. Most of the time, we're looking to get control. It's more valuable. Here, I have outside position, but I'm not controlling his movement at all. If he goes to move his arm, he can move at any time he wants.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07580700811448988,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3068.51,
+      "end": 3093.36,
+      "text": "If I have something like so, and I'm exhibiting true control where he goes to move his arm and finds himself unable to do so. But I, on the other hand, can easily go through and move him. So please understand the difference. Inside and outside position is passive, and it only denotes where you are located. Inside and outside control, on the other hand, is a much more...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06184895505152997,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3093.36,
+      "end": 3119.36,
+      "text": "rich concept that denotes who controls movement and in what directions. What we're always looking for is to play the games of inside and outside controls. We're a big, big part of our guard play. Understand that often the best strategies are mixed strategies where my upper body plays inside, lower body plays outside, or vice versa. Understand that when we go to work here, the basic options are",
+      "source": "SPEECH",
+      "asr_logprob": -0.07441165270628752,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3119.36,
+      "end": 3150.99,
+      "text": "Outside control, as a general rule, there are exceptions to this, but as a general rule, will be used to generate angle and back exposure. Inside control will typically be used to take our opponent's limbs out and away from the torso. That's the general pattern. It's very, very important you become highly competent in gripping in both inside and outside position. We all have our favorites.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05192454209233203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3150.99,
+      "end": 3184.38,
+      "text": "Typically, inside position is good for certain things. Outside position is good for others. As the general rule goes, outside position tends to be best for generating angle and back exposure. Inside position generates extension away from the center line. In practical terms, many of the leg lock actions that we work with are based around the idea of inside control of knees and feet. And that will figure heavily in the first parts of this video.",
+      "source": "SPEECH",
+      "asr_logprob": -0.045011673679296996,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3184.38,
+      "end": 3212.0,
+      "text": "I'm sure over the years many of you have observed that two-on-one gripping is one of the key elements whenever the squad goes out to compete to gain a very strong form of connection, which leads into many of the attacks that we work with. First, let's understand what's so special about two-on-one gripping. Okay, come closer to the camera. Okay, for any given grip, just put this arm down, for any given grip,",
+      "source": "SPEECH",
+      "asr_logprob": -0.12468111697508365,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3212.0,
+      "end": 3240.1,
+      "text": "the nature of the human hand would set up so there will always be a weakness in the grip so for example in basic hand grips the weakness of my grip is revealed by the direction of our thumb and fingers there's a hole between my thumb and fingers which an opponent can easily exploit if placido's hand moves out in a direction away from the hole between my thumb and fingers it's very easy for him to move away from me",
+      "source": "SPEECH",
+      "asr_logprob": -0.05244252796488247,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3240.1,
+      "end": 3270.03,
+      "text": "Okay, so no matter how tightly I clench my grip, when he brings his elbow to my elbow, he goes through that hole and he breaks away very easily. If I put my hand like so, now the direction will be downwards because I've changed from a palm up grip to a palm down. But one thing hasn't changed. No matter how I grip, there will always be a hole between my fingers and my thumb. So now the direction away will be down towards the floor. And as you can see, Placido can escape quite easily.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04232337060181991,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3270.03,
+      "end": 3300.32,
+      "text": "So the direction of the escape will always be determined by the direction that my thumb and fingers are pointing out. That will signify the hole between thumb and fingers. And from here, an opponent will easily move away. So that's the weakness of the human hand. That's, by the way, physically why sometimes you go with very tall people with exceptionally long fingers. They can literally wrap their fingers all the way around your wrist. That's why it's always harder to escape from their grips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.041398591489768495,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3300.32,
+      "end": 3330.51,
+      "text": "this is true regardless of where we go to grip and opponent the wrist is one of the more common type points but the same thing is true of elbows okay when i hold an elbow grip you can see the weakness is larger now because the elbow is physically thicker than the wrist is so it's even easier for placido to move in a direction which easily gets him to to escape okay i can't hold that strongly the elbow is fairly thick there's the direction of weakness of the grip and he pulls away the beauty",
+      "source": "SPEECH",
+      "asr_logprob": -0.05836619993726027,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3330.51,
+      "end": 3357.86,
+      "text": "of two-on-one gripping is that i can cover the weakness of my grip with the other hand so say for example i grip with an up grip my palm up like so we all know now the weakness of my grip is in this direction up okay if i took my second hand and closed it over the first now when placido goes to take his hand out in the same manner that he did previously it's impossible",
+      "source": "SPEECH",
+      "asr_logprob": -0.04546693158011104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3357.86,
+      "end": 3386.06,
+      "text": "Because my left hand covers the weakness of my right. The weakness of my right hand is this direction. Go. That's the weakness. When I put my left hand over it, it's as though we compensate. We close up the hole in our hand. So the left hand covers the hole of the right hand. When he goes to pull out now, very, very difficult. So too with elbow grips. Here, the weakness is obviously towards the camera.",
+      "source": "SPEECH",
+      "asr_logprob": -0.020476974468482168,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3386.19,
+      "end": 3413.33,
+      "text": "But if I took my second hand and closed in the opposite direction, when he goes to pull out in that direction, he finds it significantly more difficult now. The same thing is true of the feet. If you take a standing position, Placido, just turn away from me from an angle. Just turn towards the corner, take this foot off the floor. If I hold my opponent's foot just like so, if Placido tries to go forward,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05246710361618745,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3413.33,
+      "end": 3439.06,
+      "text": "with his foot he's going into the strength of my grip if placido donkey kicks backwards he goes away towards the weakness of my grip and the weakness is always revealed by the direction of my hands okay what if i took a hold of my training partner and gripped like so and brought it to my chest then the weakness would be covered by my chest and my hand when he goes to pull away",
+      "source": "SPEECH",
+      "asr_logprob": -0.043188475584611294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3439.12,
+      "end": 3469.78,
+      "text": "Very, very difficult. He can't go forward because of my right hand. He can't go up because of my left hand. And he can't go back because of my chest. When he goes to flee the mat now, it's a very difficult thing. So, we must understand that we employ two-on-one gripping primarily on the wrists, the elbows, and the feet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034203506869877255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3470.54,
+      "end": 3484.94,
+      "text": "Okay, if I just hold like so, plus here it brings his foot to his buttocks, he goes out easily. But when I cover in like so, you can't go foot to buttocks and you get a very firm grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.16165865699832255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3484.94,
+      "end": 3505.62,
+      "text": "we are big believers in the idea of two-on-one gripping it's not the only form of gripping that is effective but it is one of the most effective let's quickly run through now we've seen the theory behind two-on-one let's look at the practice of it let's look at some practical applications that you can go out there tomorrow and start using on people in a really effective context",
+      "source": "SPEECH",
+      "asr_logprob": -0.04643842052010929,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3505.62,
+      "end": 3533.66,
+      "text": "so we've got placido on two knees working inside our guard if i see placido's hands are lower than my hands my hands higher than his this is the perfect time for us to go forward from the outside and pass his hand to the center line if i want to cross grip my opponent's hand it's very difficult to go outside and grip okay it's such a big movement he just pulls away he's gone every time so what i do is i take one hand and i pass his hand to the center line",
+      "source": "SPEECH",
+      "asr_logprob": -0.053943451529457453,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3533.66,
+      "end": 3561.58,
+      "text": "locks up and gives us the first grip. Now, do you see where the weakness is? Of course you do. It's where the fingers are not covering the wrist, the hole. He pulls back towards his own crotch and it's easy now for him to escape. But if I cover it and lock in, now the hole in my right hand is covered by my left hand. When Placido goes to pull away, it's very, very difficult. Now, the one weakness in my grip is my elbows are too far from my body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04783442855011998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3561.58,
+      "end": 3587.6,
+      "text": "so when he savagely pulls his arm he can move me around what i always want to do is bring my elbows close to my body when he goes to savagely pull me around he will move my whole body but he won't break my grip okay so first things first we don't want to go reaching from the outside that's a weak way to to get grips we want to put his hand in a position where i can grip optimally",
+      "source": "SPEECH",
+      "asr_logprob": -0.02976905861562425,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3587.6,
+      "end": 3615.47,
+      "text": "That usually means in front of the center line. So I take outside control, sorry, outside position with my hands and pass it towards the center line. So this is a simple pass, and then the first hand goes in and grips. Second hand, we know now where the weakness of the grip is. It's in the hole in my right hand. I cover the hole and lock in. So when Placidae goes to pull away and I bring my elbows in close to my body, it's very, very strong indeed.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07897727130488916,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3615.47,
+      "end": 3642.35,
+      "text": "okay it's a good strong imposing grip on the other side from here look i bring the hand to the center okay i never try to start the grouping action from a position of weakness i bring everything to the center line and then from here i impose the first grip second hand goes in and lock okay when he goes to pull away it's a very impressive grip and you just pull the elbows in close to the body",
+      "source": "SPEECH",
+      "asr_logprob": -0.059158509664506795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3642.35,
+      "end": 3670.32,
+      "text": "Most of my students are not particularly physically imposing types. There's a few exceptions. Gordon's pretty strong. Nicky Rod's strong. But most of them are not particularly strong in the gym. When you tie up with them, you don't feel like, oh my God, this guy's 10 times stronger than I am. But they can all make a very strong grip. It has nothing to do with physical strength. It has to do with the fact that they do a good job of covering up the holes in their grip. Please understand, guys, whenever I...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04907852576838599,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3670.32,
+      "end": 3700.03,
+      "text": "coach gripping the first question i get from everyone is how can i make my grip stronger and what they mean by that is you know how can i make my forearm stronger my wrist stronger they think i'm going to give them some crazy exercise like you know squeezing tennis balls and all this kind of madness please understand that the effective strength of your grip has much more to do with skill in gripping than it does with physical strength the only exercise that i",
+      "source": "SPEECH",
+      "asr_logprob": -0.07821084951961434,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3700.03,
+      "end": 3726.38,
+      "text": "advocate for developing physical strength in your grip is rope climbing. That's the only exercise I've seen over the years which does have tangible benefits for grappling. Everyone I know who invested considerable time in rope climbing had a good firm grip. Once you go beyond that, I don't really see any great benefit to going further than if you can climb rope up and down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04666666825612386,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3726.38,
+      "end": 3747.6,
+      "text": "four or five times without the use of your legs, your grip is plenty strong enough. You don't need anything more than that. After that, you get diminishing returns on continued investment into grip strength. Just focus on rope climbing. Get confident that you should be able to pull yourself up a rope without the use of your legs. If you can do this, that's more than enough. After that, as I said.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04993785358965397,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3747.6,
+      "end": 3771.95,
+      "text": "diminishing returns spending vast amounts of time on crazy esoteric machines to develop your grip strength is not going to help you that much it's much more about skill um let's go further into the idea of two-on-one and go back into theory okay you have to understand that your opponent's arm is analogous to a rope with a knot at the end of it okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.04584835698971382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3772.82,
+      "end": 3801.71,
+      "text": "Just as when you go to climb a rope and you feel yourself slipping down if the rope was wet or slippery in some way, if there was a knot at the end of the rope, it would stop you from falling all the way off. So too with the human arm. When I grip at the forearm, I slide down and I stop on the wrist. The hand is like the knot at the end of the rope. So when I grip, I often grip high and then come down to get a really good grip. Okay, and I immediately cover the hole.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03183930373654283,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3801.71,
+      "end": 3831.3,
+      "text": "So when we first go in here and I'm playing, there's my first grip. When I grip, I grip a little bit high and then I give a little pull that cinches everything down to the knot. Then I go and I cover. When he goes to yank out, it's quite difficult. We'll look soon at situations where the guy does yank out. That's definitely an important consideration. But whenever we go in, you'll notice that my first grip, once I get it to the center line, is just a fraction high and then I slip down. So it's like I find the end of the rope.",
+      "source": "SPEECH",
+      "asr_logprob": -0.022150212644853375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3831.3,
+      "end": 3858.48,
+      "text": "Now Placido knows where the weakness is. He goes to yank out now. Go buddy. Stand up. It's pretty hard. It's not impossible. I'm not particularly strong. I'm not a strong person. I haven't really done much physical action since my hip replacement and I have no problem.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10807291802131769,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3858.48,
+      "end": 3888.88,
+      "text": "making it difficult for people to pull away from me. Not because I'm a strong person. I'm not. I've actually got rather small and weak hands. But I know what I'm doing. The main things I focus on when we go to grip. First, understand the nature of human gripping. There will always be a zone of weakness which your opponent can exploit. It is the hole between your thumb and fingers. And if he yanks out of that direction, it's easy for him to escape. So we always want to cover the hole.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03685461930606676,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3888.91,
+      "end": 3927.82,
+      "text": "And two-on-one gripping is the best way to do that. Whether it's two-on-one wrist, two-on-one elbow, or two-on-one foot. Okay, plus if you go to kick out, it's quite difficult. Okay, now, second element is the idea of the rope and the knot. The arm is set up in such a way that certain parts of it function like a knot at the end of the rope. And I want to come down the rope.",
+      "source": "SPEECH",
+      "asr_logprob": -0.054139895695392216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3927.82,
+      "end": 3958.5,
+      "text": "to the knot. When I catch at the knot, that's when you have a good connection to your opponent. And then when you cover up the hole in the hand, then you got something good. Same thing with the foot. When I first make contact, I slide down and I catch the knot at the end of the rope. He goes to yank out. It's quite a difficult thing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07525414156626506,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3958.5,
+      "end": 3990.02,
+      "text": "Those are the main theoretical elements behind two-on-one gripping. Let's get back into practice. Okay, guys in front of me. First thing, I want to take his hands to the center line. Anytime I'm gripping, down grip. Okay, this is two-on-one wrist down. The dominant wrist, the first one on, is palm down. Okay, that stands in contrast to situations where his hands are higher than my hands. If the hands are higher than mine,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04529747775254341,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3990.02,
+      "end": 4020.58,
+      "text": "we go in and we take two on one up where my palms are up and we catch in just like so again the weakness of my grip is this way so i have to cover it so when he goes out in the direction of weakness can't do it again notice how i find the rope and the knot okay so if the hands are low we take everything to the center line catch two on one he goes to yank out elbows in close",
+      "source": "SPEECH",
+      "asr_logprob": -0.046743329656258055,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4020.58,
+      "end": 4049.68,
+      "text": "not easy okay if the hands are a little higher and they're higher than my hands he's doing the macarena over here what's happening um from over here his hands are a little higher than mine we take everything over the shoulder and i'm taking his elbows away from his body okay now an important thing with regards two-on-one grips on the arms okay this is the elbow asymmetry theory",
+      "source": "SPEECH",
+      "asr_logprob": -0.09804205394085543,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4050.77,
+      "end": 4079.81,
+      "text": "When I get a two-on-one grip on a stronger person, if I can make his elbows go further away from his hips than my elbows are from mine, I can win. The human body is set up in such a way that the further the elbow comes away from the torso, the weaker the arm becomes. Last year, put your elbow on your torso. No, you really never just put your elbow on your torso. Straight. Now, from here, flex your bicep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07820159058068313,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4079.81,
+      "end": 4108.34,
+      "text": "you will see that it's quite difficult for me to make his hand go down to the floor. It's quite difficult. Now, if he extends his arm out, then from here, it's very easy. It's a longer lever for me to work with. So whenever I can get his elbow away, while my elbows are close, I'm in a mechanically stronger position than him. The best way to have your elbows close to your...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06925101788795512,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4108.59,
+      "end": 4137.44,
+      "text": "hips is to shrug your shoulders forward. So this is the posture I want to be in. I want him upright, arched, and extended. That's the weakest posture he can be in. From here, I want my own body like so. So when we go into gripping, we're always looking to bring our elbows close to our body. My elbows are very close to my hips. His elbows are far from his hips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05434409316096987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4137.44,
+      "end": 4170.02,
+      "text": "i'm going to win this two on one battle if i go two on one down he goes to pull away very very difficult okay because everything's close to the body he stands turns away from here elbows close to my own hips he goes to kick out very very difficult okay standing the further my elbows are away the less effective my hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.07293610274791718,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4170.02,
+      "end": 4197.71,
+      "text": "then tend to lose everything so it's not enough to have the two on one itself we've got to get two on one and work with elbow theory my elbow is closer to my hips and his elbows are to his hips now let's go further into practice we've seen two on one down we've seen two on one up we don't know that when we the hand is lower than our hands that's when we go down when the hands are higher that's when we go up",
+      "source": "SPEECH",
+      "asr_logprob": -0.06825869845360824,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4197.78,
+      "end": 4227.33,
+      "text": "Two on one elbow. We go across. As good as this is, it has its limits. So we sweep up. And from here, we control the elbow. Our opponent goes to pull away. You know what to do with your elbows. Bring them close. The further my elbows from my torso, the less effective I am. So it's not enough to have the elbow two on one. Elbow two on one, we want our elbows in close. And from here, there's so many ways we can go on the attack. You have two choices with the elbow two on one. I can have...",
+      "source": "SPEECH",
+      "asr_logprob": -0.059895834604662565,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4227.33,
+      "end": 4257.23,
+      "text": "Palm down or palm up. My personal preference is very much for palm down. However, palm up. One problem with this is my opponent can take his hands towards my chest and find the hole in my grip. I recommend if you use palm towards you, hug it to your chest. So when he tries to bring the hand into position of weakness, it runs right into my chest. Okay, so once again, two on one wrist. You've got two options.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04878743532268951,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4257.33,
+      "end": 4289.58,
+      "text": "Palm down, palm up. Two on one elbow. Here, palm down. Elbows in, good control. If I go on the other side, connect it to your chest. He goes to yank out. He goes to push out. Very, very difficult. Okay. Now, standing. The main, no, face me. From here, the main two on one grip that we use in these situations involves gripping here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0938368071284559,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4289.58,
+      "end": 4318.13,
+      "text": "and pulling as he tries to pull back we just pull and lift the foot up he goes to kick out that's what we're looking for shoelace control tendon control achilles tendon shoelace he goes to yank out very difficult you will often see my students making use of this two-on-one foot grip and from here it's a very easy thing to pull him in and start going into our various leg entries on the floor so the main species",
+      "source": "SPEECH",
+      "asr_logprob": -0.06877493057796295,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4318.54,
+      "end": 4348.24,
+      "text": "of two-on-one gripping will be two-on-one wrist. There are two main variations. When his hands are lower than mine, we go through to the center line and lock up like so. Elbows in close to the body. Find the end of the rope. He goes to pull away. Shockingly difficult. If his hands are higher, then we typically go two-on-one up. Elbows in close. He goes to yank away. Shockingly difficult. Two-on-one elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04250710200179707,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4348.24,
+      "end": 4379.7,
+      "text": "We go through, lock up. We go up and control the elbow joint. There is a bony growth in every human arm. Whereas I slide down the rope, I find the knot at the end. Sliding down, regardless of how big your opponent's biceps and bricaleus muscles are, you slide down, you find the knot at the end of the rope. Then you do the same thing here. He goes to yank out. It's challenging. Very difficult. He stands out, walks backwards.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11190682863471685,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4381.17,
+      "end": 4410.26,
+      "text": "he'll just drag you along the mat before the grip breaks second option we go through this time from two on one if i'm going to use the opposite grip i connect it to my chest he goes to yank out very very difficult this will set up many of our main forms of attack two on one foot from any situation where i catch my chain partner's foot he goes to flee the mat look how we control shoelace and tendon",
+      "source": "SPEECH",
+      "asr_logprob": -0.09050210607185792,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4410.26,
+      "end": 4442.88,
+      "text": "So when he tries to lift the foot, he can't. When he tries to flee the man, he can't. Elbows in close to the body. Look how we use his leg as a knot. The foot is the knot, the leg is the rope. He goes to kick out, and it locks in place. As a result, we can pull him in to all of our favorite attacks. So there's two-on-one gripper from guard position. A true staple of the squad approach.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09205483357017895,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4442.88,
+      "end": 4477.09,
+      "text": "to to guard play the idea is we look to go in get early dominating contact on our opponent's wrists elbows and feet in order to pull them into our game now we're looking at this idea that a huge part of whether or not you're going to be an effective guard player is your ability to form effective connections and grips to your opponent if you can't form effective connections from bottom position you have no way of imposing your game upon the other athlete",
+      "source": "SPEECH",
+      "asr_logprob": -0.03511332507644381,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4477.09,
+      "end": 4510.0,
+      "text": "um now let's contrast this with the gi game anytime someone puts on jacket and pants they are in a sense putting handles on their body uh plus if you just take a jacket in the case of someone who has a jacket standing over me from here if i hold onto my training partner's lapel",
+      "source": "SPEECH",
+      "asr_logprob": -0.0422851553807656,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4510.0,
+      "end": 4539.39,
+      "text": "This forms an artificially strong handle that 100% controls the movement of Placido's head. When he tries to pull away, almost impossible. When he tries to push forward, I can just turn my thumb down and make it very difficult to come forward. He goes to pull away, I get palm up, and very difficult for him to move. If I control my training partner's sleeve cuff, again, he goes to pull away from me, and it's so, so difficult. You have this incredible handle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05680490542795057,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4539.39,
+      "end": 4569.74,
+      "text": "over your opponent's body. Now, let's understand that wherever you grip will become a handle. If I grip over my training partner's back, where my hand lands, I can dig four fingers in and create a flap of cloth. So when Placido goes to pull away from me, you can see a line of tension running through the jacket. It completely controls the movement of his head. When he goes to move the head back and away, the head is controlled",
+      "source": "SPEECH",
+      "asr_logprob": -0.08770940721649484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4569.74,
+      "end": 4599.58,
+      "text": "by the handle that i've created wherever my fingers lock in that becomes a handle okay now a hundred percent of his body becomes a handle that i can work with and you can exploit this in numerous ways every time he goes to pull away from that handle it's so difficult wherever the handle lands it locks now jack it off this stands in contrast to the no gi situation",
+      "source": "SPEECH",
+      "asr_logprob": -0.055215370463761126,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4599.58,
+      "end": 4628.77,
+      "text": "First off, the rules forbid me in most no-gi athletic competition from employing whatever clothing he's using as a grip. That means that I have to grip the body directly. The vast majority of the surface area of your opponent's body is not a particularly good handle. There are, however, certain locations of the body that are natural handles. You must be able to identify them and use them.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03350903731153672,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4628.77,
+      "end": 4659.46,
+      "text": "We looked earlier at the idea of the limb functioning like a rope with a knot at the end of it. So the wrist always becomes a natural handle, regardless of how I hold it. The elbow, as we slide down and lock in place, always becomes a natural handle that we can work with. The collar of the neck becomes a natural handle when my opponent goes to pull away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04375989065517353,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4659.46,
+      "end": 4688.1,
+      "text": "It's a natural handle that we can draw someone in. These are the three most obvious handles that we have to work with, but there are far more that you must understand. If someone goes to stand over me, two very natural handles will be the Achilles tendon, which can be attacked from the inside and caught, or from the outside. My fingers fit around the tendon, so when he goes to step back, it's shockingly difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04237432227186535,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4688.1,
+      "end": 4715.39,
+      "text": "and you get a very very good connection to your opponent's leg step a little further back when i go to grab the leg i want to grab at two primary connection points or handles these are the achilles tendon and the knee tendon don't just go to grab the leg anywhere okay make sure you find the tendon and grip right in behind when placido goes to step back it's such a sticky connection to the leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.04350353595578954,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4715.39,
+      "end": 4746.37,
+      "text": "that it feels shockingly difficult to pull away so too when we come down here he goes to pull away and again finds it very very difficult indeed don't be lackadaisical in the manner in which you grip okay the main grips we employ on the leg are the achilles tendon and the knee tendon the other is a snaking grip around our training partner's calf that locks in wrist deep on the calf muscle",
+      "source": "SPEECH",
+      "asr_logprob": -0.06352306201699234,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4746.37,
+      "end": 4783.31,
+      "text": "When he goes to pull away, shockingly difficult to do so. And relatively easy for us now to go into all our various forms of attack. Standing away at a slight distance. So the main forms of connection we make for our opponent's legs will be the Achilles tendon, the knee tendon, and the calf muscle. Snaking around wrist deep like so, which will enable us to draw people in. When he goes to step away,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09460851959474795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4783.73,
+      "end": 4810.98,
+      "text": "If you catch the Achilles 10 on the opposite side, you see the effects that it has. So running through these guys on two knees, the main connection point, not the only connection points, but the main one we use from guard play will always be wrists, elbows, collar. When we grip, look how I come all the way around and grip wrist deep. I never just grab superficially with the fingers. Always.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10165127569978888,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4810.98,
+      "end": 4839.89,
+      "text": "We come around, so there's excellent control. My opponent goes to pull away. It's a difficult thing. Understand that when we grip, we're always looking to pull our elbows closer to our body than his elbows are to his. If my elbows are extended on this colotype, so as you can just brush my arm off and get away. So once we make connection on our training partner, my elbows always come back to my own body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08721127612111361,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4839.89,
+      "end": 4867.95,
+      "text": "So Placido's elbows are further from his hips than my elbows are from mine. So when he goes to pull back and away, it's a difficult thing. Understand that whenever you lose one grip, say for example, he shrugs off my collar grip, then you will always be able to make use of the second one to take him out of position, okay? As I'm in a position here, if he takes his arm away and I lose the arm grip, you still have the collar and you can use that to advantage in many forms of way. He stands over us.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07089359208572009,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4868.34,
+      "end": 4898.03,
+      "text": "And from here, we get opportunities to catch onto the leg. He goes to pull away from us. It's a difficult thing. Pulling, pulling, pulling, stepping, stepping, stepping. As a result, you can go in and get that same grip we just talked about earlier. We can always snatch foot out. We can always snatch onto a training partner at the Achilles tendon. He goes to yank away from us, and it's a difficult thing. And you make switches back into all the other grips that we saw earlier. So these are the main...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10368114065820888,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4898.03,
+      "end": 4928.96,
+      "text": "points of contact understand that there are others those are the main ones we initiate contact with but as we get further into the gripping game we're going to be paying attention to other more sophisticated handles of the body which we'll look at case by case the further we get into the video so for example kneeling underhooking becomes a very very valuable part of the game let's turn an angle like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.04508659755250057,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4928.96,
+      "end": 4958.8,
+      "text": "okay he goes to pull away from us my elbows closer to my hips than his elbows are to mine who do you think is going to win a pulling contest from here of course i will not because i'm stronger but just because my elbow is in a better position than his this can be reinforced in various ways okay and from here we're going to be looking at all of these variations in grip but the first grips you must learn are what we call initiating grips the initiating grips are the ones that start sequences",
+      "source": "SPEECH",
+      "asr_logprob": -0.050212379798148445,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4958.8,
+      "end": 4988.54,
+      "text": "rolling in your direction. As a general rule, the initiating grips are the ones that are closest to you and require the least extension on the part of your body. If Placido is in front of me in good position, it's simply not possible for me just to go straight to an underhook, okay? On someone who knows what they're doing, I can't just get an underhook on him, it's not going to happen. So what we have to do is have to work with the parts of his body that are closest to us. And nine times out of 10, that's going to be the wrists.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0765861768388387,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4988.54,
+      "end": 5023.3,
+      "text": "then the elbows then the head he stands up on me backs away then it's going to be the knees it's going to be the heels and those are the points of the body that are closest to you so collar elbow wrist knee and heel are the main initiation points that you must become familiar with you must practice gripping the handles of the body",
+      "source": "SPEECH",
+      "asr_logprob": -0.04213169648178986,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5023.3,
+      "end": 5051.9,
+      "text": "I cannot emphasize enough that there is a world of difference between putting a hand on someone in a vague and unhelpful fashion versus precisely looking for the handle itself. If you were going to the airport and you had all your belongings packed into a suitcase, would you walk up to the suitcase and just grab any random part of it and lift it and take it to the cab? Of course you wouldn't. You would look for the handle of the suitcase because when you employ the handle,",
+      "source": "SPEECH",
+      "asr_logprob": -0.023042929368187682,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5051.9,
+      "end": 5081.06,
+      "text": "the physical task is so much easier to take that case and put it in the cab so too when you work with the human body don't just grab anywhere on the body forearms triceps shoulders no be precise lock he goes to pull away difficult now we're in a situation where i can't he goes to pull away not easy he goes to pull away not easy why because like the intelligent traveler",
+      "source": "SPEECH",
+      "asr_logprob": -0.05341797010041773,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5081.06,
+      "end": 5113.89,
+      "text": "who when he goes to pick up the suitcase instinctively hunts for the handle of the suitcase in order to pick it up and move it efficiently so too you will look at the human body you will no longer see a human body as most people do you will see it as a set of handles in front of you where you can grip the handles you can control the body now we're interested in making you an effective gripper our basic understanding is that the more effective you are with grip",
+      "source": "SPEECH",
+      "asr_logprob": -0.041374361484634636,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5113.89,
+      "end": 5141.39,
+      "text": "the easier the task of being successful from guard across the board will be. Gripping tends to set the precedent for the fight. Once the first person starts to impose grips, everything tends to go in their favor as the match unfolds. Now, if someone is wearing a jacket and we're gripping, you will notice that the gripping tempo in the jacket tends to be a little slower. Why?",
+      "source": "SPEECH",
+      "asr_logprob": -0.026731927980141467,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5141.39,
+      "end": 5169.71,
+      "text": "because the grips are so much more robust when we work with the jacket. The jacket is literally designed to be gripped. Its overall construction is made for the purpose of strong grips, strong, resilient grips. So as we pull someone in and work from a position like so, as we work in this position here, when he goes to break the grips, it's enormously difficult. Go. It's very hard. It's very hard to do.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05171535156019356,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5169.71,
+      "end": 5201.73,
+      "text": "to to do so um now let's look in contrast at the no gi situation the first thing you're going to notice is that no gi gripping is massively less robust than gi gripping with the gi if i take a sleeve cuff my opponent has to know what he's doing to break the grip okay he's not just going to do it by instinct he's got to know what he's doing um if you have a strong guy",
+      "source": "SPEECH",
+      "asr_logprob": -0.057839134242385626,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5201.73,
+      "end": 5226.66,
+      "text": "and you get a grip here and he just yanks out it's not that difficult for him okay if he knows what he's doing and he goes elbow to elbow it's pretty easy for him to break grips what you find is that most of the standard entering grips nogi are relatively easy to slip out of if i get a collar tie and he just takes my forearm and shucks it off it's not that difficult for him to break it",
+      "source": "SPEECH",
+      "asr_logprob": -0.04691840356422795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5226.66,
+      "end": 5256.18,
+      "text": "So what do we do? Do we just give up and say, oh man, the no gi games are so much more difficult than gi, I can't enforce any of my grips. Absolutely not. We increase the tempo of gripping. You must learn to go from broken grip to grip, grip to grip to grip at a faster tempo than you do without the gi. So for example, if I take a wrist and Placido goes to grab my wrist and strip the grip off, I could just let go and quit. Man, you broke that grip so damn easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.055803569988543245,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5256.18,
+      "end": 5287.18,
+      "text": "okay or the minute i see him go to grip i could grip him now when he goes to break this grip well and now we're into the gripping exchange if i put a hand on plastic and he peels that hand off i can use that to set up a new entry into the grip he goes to take this hand off and use that to set up an elbow post okay do you see what's happening here guys i'm working on the assumption that i won't be able to hold a grip for longer than half a second",
+      "source": "SPEECH",
+      "asr_logprob": -0.05574620424587036,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5287.34,
+      "end": 5311.04,
+      "text": "But if I have that assumption in my mind, and I have a habit that I've built up through training, that every time I lose one grip, I gain another grip. I work at a tempo where I go from grip to grip to grip. The basic idea is this. In a no-gi context, you simply won't be able to hold on to any one grip for extended periods of time. It's just not realistic.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03830295192698638,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5311.04,
+      "end": 5333.07,
+      "text": "Even the strongest grips, a good elbow two-on-one, it's a great grip, but if Placido strips my wrist off, then there's no reason why he can't pull away. But if Placido strips my wrist off and goes to pull away, that gives me access to the second hand. Now when he goes to strip the wrist off again, I put a hand on the floor. Can I hold this forever? No, but it's long enough for me to go into my attacks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09112149853015615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5333.23,
+      "end": 5361.78,
+      "text": "We have to increase the tempo of gripping and go from one grip to another at a fairly high rate of speed. I'm not asking you to be the fastest guy in the world. All I'm asking you to do is to get out of the starting blocks before he does. So even as someone is controlling me, I'm already thinking about how I'm going to grip them. As he goes to snap my grip off, I'm already thinking about how I'm going to exploit that.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03287438118811881,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5361.78,
+      "end": 5392.75,
+      "text": "go into an elbow two on one as he goes to strip my grip off i'm already thinking about putting his hands on the floor so he can't follow the sequence and we're right into our submission attacks let's come closer to the camera procedure so if i predicated my game on strength of grip i wouldn't get very far i snatch it he just yanks okay i can't hold it late in the match it's sweaty i'm not going to hold that for very long a lot of our opponents",
+      "source": "SPEECH",
+      "asr_logprob": -0.10186887262206451,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5392.75,
+      "end": 5420.05,
+      "text": "put grease on their legs and arms to make it harder to grip. This is a common thing. You're not going to be able to just hold someone when they're covered in sweat and grease. So what we have to be able to do is to grip with a sense of grip to grip. And if I lose a grip, to have a plan after I lose the grip. If I know someone is pulling back, I grab him and he yanks out violently. I grab him and he yanks out violently. When I grab him the third time, I know what he's going to do, right?",
+      "source": "SPEECH",
+      "asr_logprob": -0.07249999737739563,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5420.05,
+      "end": 5449.49,
+      "text": "When I grab him, he yanks out by the push, and I put his hands on the floor behind him. Okay, so I'm banking on the idea that I'm going to lose the grip, and I've got a plan as a backup. He grabs me, I go through, I get my grip. He goes to strip the grip, and I'm gripping him. And then I put his hands on the floor, so we break the cycle of gripping, and now we're ready to start going into attacks. Okay? The typical pattern of no-gi gripping is to work at a tempo.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1395263671875,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5449.84,
+      "end": 5479.82,
+      "text": "where we're going from grip to grip faster than he is. The understanding is you won't be able to hold onto any one grip for any length of time. You're understanding right from the start that a grip is a transitory thing. And then as I lose that grip, he goes to pluck it off. I take another one and I put a hand on the floor. As the hand goes on the floor, that's when submissions start opening up. I can go into sweeps, I can go into reversals, I can go into submissions.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028594435813526314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5480.02,
+      "end": 5503.87,
+      "text": "Every time he shucks that hand off and I go in on the other side, I lose it and you've got a two on one. There's the hand on the floor. There's your attack. So I know in a no gi context, I can't hold this forever. It's not that strong of a grip. But even as I lose my right hand, I gain my left. Even as I lose my left hand, I gain his wrist and I get a two on one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06544883403123594,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5503.87,
+      "end": 5532.14,
+      "text": "now put a hand on the floor and we're ready to play okay this is the mindset that i want you working with with gripping and no gi the key points are the idea you won't be able to impose a grip for a long period of time you can't realistically expect to do what you do with a gi which is to get a grip which you can impose okay when you watch good jiu-jitsu players with a jacket on it's shocking how they can hold grips for extended periods of time",
+      "source": "SPEECH",
+      "asr_logprob": -0.033563410845196366,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5532.37,
+      "end": 5561.92,
+      "text": "Nogi, that's simply not realistic. What we do is we get a grip and we work on the understanding that even as we lose a grip, we're going to a new one. As we lose that grip, we're looking to put hands on the floor. He comes back and we've got a grip on the other side. We lose that. We come up. We lose. And we're always working in this kind of thing until we can break the cycle and get hands to the floor and go to work on our submissions. That is...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06208881676981324,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5561.92,
+      "end": 5595.7,
+      "text": "one of the key insights to gripping effectively without the gi increase the tempo work on the assumption that no grip will be particularly robust so the key isn't who's got the strongest grip the key is who's going to get the next grip that's the mindset i want you working with whenever i go to teach gripping sequences there's often a very unfortunate and undesirable effect",
+      "source": "SPEECH",
+      "asr_logprob": -0.055047285154854,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5596.27,
+      "end": 5624.78,
+      "text": "When people first start learning the grip fighting game, they, as it were, get too deep into it too early and you get the following situation arising. People just start gripping for the sake of gripping. Okay, you see people just rock and just hold. And he goes to yank away and they're just holding. And then when the guy finally busts out, they go across the other side and they just hold. And he goes to yank out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07413821122081009,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5624.94,
+      "end": 5653.92,
+      "text": "And this goes on forever and you're just gripping the gut. Let's understand something right from the start. Gripping is a means to an end. That's all it is. It's just a means to an end. And the end is submission. You want to get good position on people, you want to get submission holds. Don't just grip for the sake of gripping. You're not doing a good thing by just holding someone. You want to grip with a sense of direction.",
+      "source": "SPEECH",
+      "asr_logprob": -0.031894721163129344,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5653.92,
+      "end": 5684.03,
+      "text": "You want to impose a grip as a stepping stone to the next element, which is to get them out of balance, to break their stance, break their posture. And then from there, start getting positional advance and ultimately submission. Please understand gripping for what it is, the means to an end. First step, impose your grip. Second step, create some kind of momentary advantage, a break in his stance, a break in his posture, and then...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03517659652667741,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5684.03,
+      "end": 5713.28,
+      "text": "go into your attacks, either positional attacks or submission attacks. That's the attitude I want you to have. So when we go in front of a training partner and I go through and I get a grip on my training partner, he goes in to resist and I feel he's doing a good job of stripping my grip off and I come through onto the other side. I don't just get into interminable battles where I just go gripping for grip, okay? The idea is that at some point when I feel I'm losing grips, I want to disturb his balance. The first sign that I want you...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07934570225188509,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5713.28,
+      "end": 5743.15,
+      "text": "to look for is getting your opponent's hand to the mat. That's the clearest and simplest sign that balance and stance and posture has been broken. Your opponent simply can't accept this. This is too much advantage for me. I've got angle on my opponent now. There's a dozen things I can do from here, okay? He's got to come back at me. He's got to recover, take the arm free, and come back. And I, on the other hand, back into my grip, I put a hand on the floor. The second",
+      "source": "SPEECH",
+      "asr_logprob": -0.060964211057393976,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5743.15,
+      "end": 5773.63,
+      "text": "we put the hand to the floor we're looking to go into some form of attack in this case we've chosen triangle could have been a bunch of other things conversely if we're in a grip fight and my opponent snaps out and takes his body back and away from me so that submissions are going to be difficult then we'll put his hand on the floor not in front of him but behind him this will tend to lead more into positional attacks but if my opponent does come back it can also be converted",
+      "source": "SPEECH",
+      "asr_logprob": -0.047254245909093655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5773.63,
+      "end": 5804.94,
+      "text": "into submission attacks as well if he's standing over us then another clear signal besides hands on the floor is butt on the floor okay if i go through on a training partner and from here i knock his butt to the floor now you've got a hand on the floor and a butt on the floor that's a clear signal that your opponent's stance and posture has been broken doesn't get any clearer than that now as my opponent goes in to recover and come back up he's going to be very vulnerable",
+      "source": "SPEECH",
+      "asr_logprob": -0.046604270539661444,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5804.94,
+      "end": 5836.13,
+      "text": "to a pull into the submission game okay so once again don't get into interminable barrels where you just go patty cake grip the grip what the is that okay it's just a complete waste of everybody's time okay so uh always we use grip as a means to an end as we come out and we play the grip game and from here we go in he goes to break things off we're looking to break the pad",
+      "source": "SPEECH",
+      "asr_logprob": -0.04155441904547571,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5836.13,
+      "end": 5864.54,
+      "text": "To break his stance, get hands to the floor. He goes to pull up and away from us, we'll get hands to the floor behind him. At some point, we're looking to go beyond just breaking balance into pulling him into a situation where we can go through and start getting into various forms of submission hold. So the pattern that we try to establish is grip fight, momentary advantage, which is usually translated as things like",
+      "source": "SPEECH",
+      "asr_logprob": -0.07891502742017253,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5864.54,
+      "end": 5882.83,
+      "text": "breaking balance. The clearest sign of this is hands on the floor or buttocks on the floor. If you can do those things, you've done a good job of breaking his posture and breaking his balance. Once you've done that, it's time to go for your attacks. Your attacks can go in the direction of position or they can go in the direction of submission.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04600969164431849,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

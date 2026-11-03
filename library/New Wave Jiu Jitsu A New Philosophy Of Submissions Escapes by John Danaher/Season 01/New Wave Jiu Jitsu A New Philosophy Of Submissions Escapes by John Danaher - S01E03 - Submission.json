@@ -1,0 +1,1998 @@
+{
+  "video_file": "New Wave Jiu Jitsu A New Philosophy Of Submissions Escapes by John Danaher - S01E03 - Submission.mp4",
+  "chapters": [
+    {
+      "title": "Arm Bar (Juji Gatame) Defense - Important Considerations",
+      "start": 0.0,
+      "end": 618.0
+    },
+    {
+      "title": "Variations in Arm Configuration",
+      "start": 618.0,
+      "end": 927.0
+    },
+    {
+      "title": "Counter Offense From Juji Gatame",
+      "start": 927.0,
+      "end": 1193.0
+    },
+    {
+      "title": "Elbow Escape From Juji Gatame",
+      "start": 1193.0,
+      "end": 1703.0
+    },
+    {
+      "title": "The Turning Escape",
+      "start": 1703.0,
+      "end": 2976.0
+    },
+    {
+      "title": "The Passover Escape",
+      "start": 2976.0,
+      "end": 3681.0
+    },
+    {
+      "title": "The Cross Face Escape",
+      "start": 3681.0,
+      "end": 4092.0
+    },
+    {
+      "title": "The Misdirectional Escape",
+      "start": 4092.0,
+      "end": 4810.0
+    },
+    {
+      "title": "Defending Juji Gatame From Guard",
+      "start": 4810.0,
+      "end": 5443.0
+    },
+    {
+      "title": "Defending Juji Gatame From Rear Mount",
+      "start": 5443.0,
+      "end": 5871.0
+    },
+    {
+      "title": "Escape Juji Gatame From Turtle Position",
+      "start": 5871.0,
+      "end": 6308.28
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.82,
+      "end": 38.14,
+      "text": "Well, when you think of my students, one of the constant themes that comes up is that they have an extraordinary propensity for control leading to submission. Their submission percentages are extraordinarily high. But there's a flip side to this too. They're also legendary for their submission defense. Very often, especially when they were earlier in their careers, they could be caught in what appeared to be hopeless situations.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04925686075556569,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 38.14,
+      "end": 63.49,
+      "text": "calmly and patiently and systematically work their way out of situations that probably no one else could have gotten out of i wanted to go further into this idea of building a really effective form of defense many people mistakenly attribute submission defense in jiu-jitsu to a mental attribute which is courage okay now don't get me wrong courage is a wonderful virtue and",
+      "source": "SPEECH",
+      "asr_logprob": -0.044234153670324405,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 63.49,
+      "end": 91.65,
+      "text": "If you're possessed of it, it's a good thing. But when it comes to submission defense, courage can get you in trouble too. There's a lot of people who defend with courage and they end up with broken bodies. Much better than courage is knowledge. Much more important to know how to get out so you don't have to use courage. And that's the direction I want to push you towards. Don't let courage be the first line of your defense. Let knowledge be the first line of your defense. We're going to be looking at Jujugachami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05374349122866988,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 91.65,
+      "end": 120.38,
+      "text": "the first and most important considerations is in line with the theory that we're pushing throughout this video the idea of reverse engineering if i know what the other guy has to do then i can frustrate him at every turn and hopefully work my way out of the bad position if i know exactly what placido has to do to break my arm and i know that ahead of time and i can prevent him from executing any of those steps i should be able to get out in the majority of cases",
+      "source": "SPEECH",
+      "asr_logprob": -0.02415497454681567,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 120.38,
+      "end": 150.24,
+      "text": "So let's have a little understanding here of what exactly does my opponent have to do in order to break my arm. First things first, the armbar that we're looking at, Jujugutami, obviously with a name like that, you understand it's of Japanese origin. The Japanese have a lot of wisdom in the naming of many of their moves. In America, many of the moves are named for seemingly arbitrary reasons. The Japanese are smart.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0756990112756428,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 150.24,
+      "end": 179.79,
+      "text": "Most of the time when their name moves, they impart some kind of knowledge into the name. Jujigatami just means literally cross hold or cross pin. And it conveys part of the essential nature of Jujigatami. Your opponent has to form an effective cross on you. There has to be some kind of perpendicularity of their body relative to yours in order to be effective.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08064976788875533,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 179.79,
+      "end": 205.46,
+      "text": "If you can compromise that perpendicular nature and start lining up with people, that's going to be a big clue as to how to get out of this position. So the first thing that our opponent has to do is get perpendicular to us. If we can either line up this way with him, so that we break the perpendicularity, or line up this way with him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07586348801851273,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 205.46,
+      "end": 234.72,
+      "text": "and we can break the perpendicularity then things are going to be looking good for us okay so that's our first thing Placido needs a perpendicular body position to maximize his effectiveness okay second thing Placido needs is the right right right rule okay Placido is going after my right arm so he needs to take the right elbow over his right hip towards his right shoulder with my hand so when he lies down",
+      "source": "SPEECH",
+      "asr_logprob": -0.060593378508374804,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 234.72,
+      "end": 259.98,
+      "text": "my right elbow goes over his right hip and my right hand goes to his right shoulder if he can do all of these things he can break my arm effortlessly okay come back up now what if i took my elbow to his left hip and when he went to break my arm i forced my hand to the opposite shoulder the left",
+      "source": "SPEECH",
+      "asr_logprob": -0.05406605192657673,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 260.3,
+      "end": 290.42,
+      "text": "In order to break my arm, Placido is going to have to take my hand and elbow across his body and apply the right, right, right rule. I want to screw things up by putting my right elbow on his left hip and my right hand towards his left shoulder. Okay? So we know what Placido wants. He wants right, right, right. We want the exact opposite. So when my arm gets extended, I want everything going to the left. He wants everything going to the right. Okay? So that's the second big element with duty guitar.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0520286235739203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 290.42,
+      "end": 322.05,
+      "text": "Third big element. Let's change our body position, Placido. We're going to come close to the camera. Placido needs the idea of wedging around my shoulder. The further Placido's hips get from my shoulders, the less effective he becomes. Now I have shoulder mobility. If my shoulder can move, my elbow can move. And as a result, we can start slipping.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07724144549242087,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 322.05,
+      "end": 350.16,
+      "text": "our elbow okay because my shoulder has mobility under his legs if placido comes towards me and gets his hips under my shoulder i have no shoulder mobility and as a result much less mobility in my elbow okay so from placido's perspective he wants the shoulder as close underneath my shoulder as possible from my perspective i want the shoulder as far away as possible and my shoulder as close to the floor as possible",
+      "source": "SPEECH",
+      "asr_logprob": -0.0451416022144258,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 350.45,
+      "end": 381.81,
+      "text": "If Placido elevates my shoulder and gets his hips underneath it, he's winning the game. He's in control. If I manage to get my shoulder free and down towards the floor, I'm winning the game. Placido must have separation of my hands. If my hands are close together, and even better, locked in some fashion, it's going to be very difficult for Placido to enact any kind of arm break.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030294666350211785,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 381.97,
+      "end": 398.05,
+      "text": "So he needs separation of my hands. I want the exact opposite. I want my hands locked. Don't worry. I'll look at how we lock our hands very soon. But as long as my hands are locked, we're looking pretty good. We're not out, but at least we're safe.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06683349783997983,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 398.05,
+      "end": 425.76,
+      "text": "Placido must use some kind of mechanism to separate my hands. Once that occurs, he can start breaking me. So the second I find myself in a compromised position here, the first thing we want to do is pull the hands in and get them as close to our chest as possible. The further my hands go from my chest, the more vulnerable I become, even when the hands are locked. So I need hands together and hands close to my chest.",
+      "source": "SPEECH",
+      "asr_logprob": -0.019167635530391906,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 425.76,
+      "end": 452.72,
+      "text": "The further my hands from my chest, even when they're locked, the more vulnerable they become. By the time they unlock, now you're into your late stage defense and things are getting pretty grim. So with my hands, I always want hands close together so that the minute the action starts, hands close together means locked hands, hands close to chest. The closer my hands to the chest, the more effective I'm going to be.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03168402943346235,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 452.72,
+      "end": 481.15,
+      "text": "The further my hands go from the chest, the less effective. The further my hands are from each other, the more dangerous the situation. Okay? So those are some simple rules of thumb with regards to hands. Hands always close together, preferably locked, and hands close to chest, relatively safe. Okay? Placido can go through a variety of leg positions, but always understand that there's two things that he must always operate.",
+      "source": "SPEECH",
+      "asr_logprob": -0.055784761905670166,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 481.15,
+      "end": 510.43,
+      "text": "he must have a cross-face leg. The primary purpose of the cross-face is to control my head. As long as the cross-face leg is in operation, my head is controlled. If the cross-face leg is ever lost and control of the head is compromised, it's much easier for me to escape. In addition, he will need a torso leg. This is the one connected to the torso.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03885810306772243,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 510.43,
+      "end": 539.76,
+      "text": "Once the torso leg is compromised, the lower body can start moving and turning. The function of the torso leg is to control, as the name implies, the torso, the cross-faced leg, controls the head. The closer those two legs are together, the more they work as a team to control my head and torso. What I want is separation so that they can't work together as a team. Two legs working as a team",
+      "source": "SPEECH",
+      "asr_logprob": -0.04955231574144256,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 539.76,
+      "end": 567.76,
+      "text": "have a synergistic effect where the sum is greater than the parts. Two legs, let's say that each leg has 50 units of energy associated with each, that would appear to be they have 100 units of energy working together. That's actually not how it works. Working as a team, they have a synergistic effect so that two legs with 50 units of strength ends up applying 200 units of strength to me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03987069025464442,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 567.76,
+      "end": 592.16,
+      "text": "okay because of the way they work synergistically so we're always looking to separate the legs okay in ways where they can't work as a team together against me and as a result they'll be much less effective so our whole thing is always to separate the legs one from the other and prevent them working as a team by trapping legs between our legs or by clearing",
+      "source": "SPEECH",
+      "asr_logprob": -0.03981770952542623,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 592.16,
+      "end": 618.77,
+      "text": "legs away so that the knees are separated and we're between the knees. If we can do this, we're doing well. So those are some of the key elements associated with judyutama. That's what my opponent needs in order to be effective. Your goal when you're in these situations is to deny those things to your opponent. You know what he wants, you want the opposite. That's how submission holds work.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09524227193232333,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 622.96,
+      "end": 652.74,
+      "text": "We're not giving you more than just techniques in this video. We're also giving you a philosophy of defense. And our philosophy is pretty simple. The second that we feel we have successfully defended a submission hold, you must learn to take advantage of your opponent's extended body. He's taking a risk by trying to submit you. His body's in a state of extension. And an extended body is a body that's easy to attack. So the second we feel",
+      "source": "SPEECH",
+      "asr_logprob": -0.0387746703467871,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 652.74,
+      "end": 680.19,
+      "text": "we're past a certain demarcation line from defense into offense, you're going to find that jujigatame actually has some built-in weaknesses. Every jujigatame requires the use of extended legs to control me, regardless of where we are. So anytime someone's in juji, he has to use at least one and usually two legs extended to control my head, shoulders and torso.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10735294398139505,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 680.19,
+      "end": 710.64,
+      "text": "That means that if at any moment my elbow were to come free, he would have two extended legs right in front of me. There's simply no way to avoid this. That means that at any given moment, as I start moving away from an opponent, you're going to find those extended legs can be attacked. The second I feel my elbow slip inside the fulcrum of his hips, it's time to start thinking about counter-offense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04005983907808649,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 710.64,
+      "end": 740.56,
+      "text": "The second I feel my elbow going over what for him is the wrong hip, it's time to start thinking about counter-offense. How am I going to come out of this and actually attack him? He's got these long extended legs. It won't be that hard for us to turn this to our advantage. Okay? So as we work in any Judy Gutami position, I'm always cognizant of the fact that the minute I feel I'm safe from his attack,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09468749821186066,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 740.56,
+      "end": 771.65,
+      "text": "I want him to feel unsafe from my attacks. And I should always be thinking about my counter-offense and taking advantage of those extended limbs. He goes to turn out, finds it difficult, and we find it relatively easy now to go into our counter-offense. This is a habit I want you guys to take seriously. The second your elbow is no longer compromised and you feel you have freedom of movement,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03903979002389797,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 771.65,
+      "end": 799.28,
+      "text": "Don't just be satisfied with getting out of the Jujukitame. He's got two legs sitting there, waving around in the breeze, ready to be locked. Go right in and turn his offense into your offense. There's a sense here in which he went to try and break your arm. You've got to come back at him now. You've got to try and break his leg. Okay, it's an eye for an eye out there. This is true regardless of where we are. He's in guard position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05379971441897479,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 801.52,
+      "end": 831.12,
+      "text": "from any situation where he goes into duty and you feel you've come out this is time to think about counter-offense okay his legs are extended here extended legs and vulnerable legs okay it's not that difficult for us now just to start coming up and into situations where you can go into your own counter-offense he tries to split up and away and find himself in situations where you can get in on the attack take advantage of the extension of his body",
+      "source": "SPEECH",
+      "asr_logprob": -0.09660618279569892,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 831.12,
+      "end": 862.32,
+      "text": "Jujikotami has a built-in weakness. That weakness is the minute the elbow has been lost, you've got two legs out there extended. So easy to attack with leg locks. So my whole guiding principle of Jujikotami Escapes is work your defense the second you feel your elbow is no longer compromised, either because you got inside the fulcrum or you turned away from the lock. Switch your mindset.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0783372949808836,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 862.32,
+      "end": 892.14,
+      "text": "As soon as your elbow is free, his legs are vulnerable. Don't be satisfied with just getting out. Get out and attack his legs. That way you'll turn yourself from a defensive fighter into a counter-offensive fighter. The second your elbow is free, his legs are open to be attacked. Now, at the deepest level, my opponent wants to break my arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02704326970837055,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 892.43,
+      "end": 919.81,
+      "text": "One of our major lines of defense is to prevent them from separating our arms so we can break them. That means a big part of our early defense in Judy Kitami is locking our hands together and keeping our hands close to our chest. We've seen already, the closer my hands are together and the closer to my chest, the easier the defense. The more they're separated and taken away from the chest, the less effective my defense. You have a choice.",
+      "source": "SPEECH",
+      "asr_logprob": -0.047450659149571466,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 919.81,
+      "end": 948.05,
+      "text": "in your arm configurations. Some people will lock with a 10 finger grip. Some people will lock with a palm to palm grip. Some people will lock with a wrist to wrist grip. And some people will lock with a figure four grip. What you will notice with these variations in grip is that as you work your way through the progression, the circumference of your arms decreases. The maximal circumference is the 10 finger grip. The circumference",
+      "source": "SPEECH",
+      "asr_logprob": -0.07213541972968314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 948.05,
+      "end": 977.9,
+      "text": "diminishes slightly when I go palm to palm. It diminishes even more when I go wrist to wrist. And it diminishes even more when we get to figure four holds. Okay? So figure four holds represent the tightest of the controls. Ten finger grips represent the loosest. And everything between those two is part of that continuum. Now, you might say to yourself, well, it's obvious. The figure four is the best grip, right? Because it's the tightest one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.051968442203075275,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 977.9,
+      "end": 1001.79,
+      "text": "uh it's the best for certain things okay if you just want to stop your opponent from separating your arms it is indeed the strongest grip if you want to get your hand underneath your opponent's cross-faced leg and disrupt his cross-faced leg it's a superb grip but if you want to turn away from your opponent and force one of his legs between your legs it's actually not a very good grip at all",
+      "source": "SPEECH",
+      "asr_logprob": -0.01983351887957681,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1001.79,
+      "end": 1032.22,
+      "text": "because it has limited reach so what you're going to find is that each one of the grips you can't really say they're definitively better or worse than the other they're just different okay so let's have a look at this now i'm in jujigitami just uh keep the crossroads right off okay when i'm in this position the first thing i look at is how am i going to lock the basic choice i have is between 10 finger palm to palm wrist to wrist",
+      "source": "SPEECH",
+      "asr_logprob": -0.11109374731779098,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1032.22,
+      "end": 1061.49,
+      "text": "in figure four. When we have a figure four, we typically place our hand underneath our training partner's cross-faced leg so that he doesn't have direct contact with my head, like so. Direct contact with the head severely impedes my ability to move and work with my head. I want indirect contact with the head so that he has direct contact with my hand but not my head, okay? You will notice",
+      "source": "SPEECH",
+      "asr_logprob": -0.10404411834828994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1061.49,
+      "end": 1092.1,
+      "text": "that the height of my hands is not really that dependent on my grip. I can bring my hands down towards my chest with any one of the grips that we have, okay? So if I just need to bring my hands close to my chest, they're all pretty good. However, the strength of grip does vary between them. I would say the strongest of all the grips would be figure four. But the problem with figure four is now I have very limited reach.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0356241874396801,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1092.1,
+      "end": 1120.26,
+      "text": "So he has his legs in place. This looks like a weak grip, but it has some great advantages. Namely, I can use the reach of my elbows to start enacting elbow escapes. I couldn't do that with the figure four. Okay, but figure four has its own virtues. First, it puts my hands very close to my own chest. So when he goes to pull my arms apart, it's quite difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05732092663143458,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1120.26,
+      "end": 1149.5,
+      "text": "It also gives me good control of the cross-face leg so that we can start disrupting our opponent's legs. Grips like wrist to wrist and palm to palm are sort of compromises between those two. They have the good and bad of both without as much good and without as much bad. So the longer my reach",
+      "source": "SPEECH",
+      "asr_logprob": -0.10984141590879924,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1149.5,
+      "end": 1170.77,
+      "text": "the greater my ability to use movement to get away from people. The shorter my reach, the stronger my grip, and the more my ability to start tuning into my opponent and using my strength against my opponent's legs. Okay? So please don't think that one grip is definitively better than another.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06615423747608738,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1170.77,
+      "end": 1198.98,
+      "text": "They have their good and bad points associated with that. Longer reach means that you have more versatility and movement with your arms. Shorter reach means the arms are harder to separate and you can explode into your opponent's cross-faced leg and separate the knees. Which one you will choose will largely be dependent upon what kind of escape you plan to use against your opponent. Okay, we've looked at some...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06521139495513019,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1198.98,
+      "end": 1226.35,
+      "text": "broad concepts. Now it's time to get into specifics. Let's start looking at how to actually get out of an opponent's Jujutsu Kutami. We're going to start flat on our back with our opponent in the best finishing position. So this is kind of like a worst case scenario. This would also be applicable in situations in EBI overtime where you literally start in this worst of all positions. In a Jujutsu match, this would presumably be because your opponent was on top of you in, say, side control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09146847345132743,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1226.35,
+      "end": 1258.38,
+      "text": "or mount to position and is converted into an armbar and is now sitting on top of you and is preparing to break your arms. No other way to put it, sorry. First escape, the elbow escape. Okay, so I got caught in Jujukitami. For this particular move, I want reach. So I'm going to choose either chin finger or palm to palm as my grips. Okay, as he locks up here, I'm going to look to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1242897706200378,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1258.54,
+      "end": 1288.51,
+      "text": "take my elbow between his feet and give a little bridge and pull my elbow down to my own ribcage. As a result, I can sneak my elbow underneath Placido's ankle, and then from here I can hit a high leg action, which enables me to lock a triangle around his feet. Now I've separated my training partner's legs. That fulcrum around my shoulders has been compromised. He tries to bring his knees together now. It's not really very effective.",
+      "source": "SPEECH",
+      "asr_logprob": -0.040764232525731074,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1288.51,
+      "end": 1318.1,
+      "text": "I can now make a choice in my actions. The easiest action from here is just to start turning in towards my training partner. As he goes to separate my arms from here, I start slipping my elbow into the wide gap of his legs. Even as he goes to separate me here, I just punch the elbow. When I do it, watch the angle of my arm change. I turn it into something like an American log shape. He wants my arms straight this way.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01894732541644696,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1318.1,
+      "end": 1343.84,
+      "text": "That's what he wants. So I bend everything this way. He wants my hand going to his right shoulder. I take my hand to the left shoulder. Okay, so he locks up. He wants me going this way. Even if he did that, I still believe it would be unlikely that he would break me with such poor leverage around the hips. But I won't even give him a chance. As he goes to break me, I bring everything like this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.018320719924910616,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1343.84,
+      "end": 1374.16,
+      "text": "He wants it going to the right shoulder. I take everything towards the left. Go to break. Then from here, I just turn my thumb down. He wants my thumb pointing upwards, like so, going over the right. That's what he wants. Go. So I bring everything to the left, and I point my thumb down. Go to break me. Go. And then I just slip. When I slip, I slip over the leg that I have trapped. Don't bring it down the middle. You get caught on the right, sorry, on the left hip. Turn it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04495389356476362,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1374.16,
+      "end": 1406.91,
+      "text": "Bring everything in here. Turn the thumb down. Thumb down. He goes to break me. Bring it over the hamstring here. Don't get it caught in the hip. Good. I get caught in the hip. I'm in trouble. So I turn and I bring my elbow to the hamstring. He goes to break me. And you slip inside. Okay. So once again, we're here. We lift with a little bridge that brings his foot up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06843909362749177,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1406.91,
+      "end": 1437.5,
+      "text": "And I can use the reach of this 10-finger grip to lift the elbow. Now, I drop, throw the high leg, and from here, I separate the legs. Now, as I lock up, he goes to break me. I bring everything to the wrong side. He wants my right arm going to his right side. I pull everything to the left. I turn my thumb down. He goes to break me. Elbow goes over the hamstring, and we're out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.036764705991920305,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1437.5,
+      "end": 1466.37,
+      "text": "He falls back, empty handed. If my elbow is over his hip, there's a small chance he could hurt me. I don't believe he could break my arm here because the legs are too far apart. Even if he got me here, I would just turn my thumb down. It would be physically painful, probably tomorrow, but unlikely to physically break me. Even if he got to this crisis situation here, I would just physically hold his wrist. He goes to break me and strip it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04369638400042758,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1466.37,
+      "end": 1496.21,
+      "text": "Okay, so because the legs are separated, I should always be able to get out. Defense number one, bring everything to the opposite side that he wants. He wants everything going right, I bring everything going left. Turn the thumb down. He goes to break me, I bring the elbow over the top and slip. Worst case scenario, he gets my elbow going over the right, he gets my right elbow going over his right hip. Go, go, go, grab the ribs. He goes to break me, slip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06396932667548504,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1496.62,
+      "end": 1525.58,
+      "text": "Once we slip, once my elbow goes inside, I stop thinking about the notion of defense. And I start thinking about the notion of offense. As soon as we feel we've broken our training partner's grip, I pull everything out like so. Now from here, my knee slide away from my opponent and put my foot inside. Second foot pommels in right next to the third. As he goes to pull away from me,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05828651651907503,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1525.58,
+      "end": 1553.62,
+      "text": "We're in a position now to throw our legs through. What do you think Placido would want to do now? We want to turn that way, right? To get away from the heel hook danger. So we always catch and hold and connect the whole blade of his foot to our chest. When he goes to turn out, it's quite difficult. Now we hit that forward shift that puts his foot in behind us. It gives us a great catch. When he goes to turn out now,",
+      "source": "SPEECH",
+      "asr_logprob": -0.11415351883878985,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1553.62,
+      "end": 1584.96,
+      "text": "you're going to be in the perfect position to follow that man through and get to some very strong breaks so once again here we are in a scary situation i lock my elbow stays close to hit the inside of his elbow i walk towards his ankles bridge elbow slip from here high leg lock separate his legs first alternative",
+      "source": "SPEECH",
+      "asr_logprob": -0.05288938397452945,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1584.96,
+      "end": 1616.02,
+      "text": "Bring everything to what is the wrong side for him. Thumb down. My right hand going to his left bicep and shoulder. He goes to finish me. Slip. Worst case scenario, he manages to get my right elbow over his right hip, and he's strong enough that he can go back with it, and I can't correct it. From here, I can feel my arm. It's under pressure. It probably wouldn't break me because my legs are so far apart, but it could definitely hurt me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0426846594973044,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1616.02,
+      "end": 1644.46,
+      "text": "to prevent even that from happening he goes to work goes to work i turn the thumb up and catch he goes to break me thumb goes down sorry i said thumb goes up thumb goes down we pull on the wrist as a result we come out and capture our training partner's leg knee slide pommel we find ourselves in a perfect position to catch if he goes to scoot away from me this is enormously strong grip he goes to scoot out",
+      "source": "SPEECH",
+      "asr_logprob": -0.06893643381243403,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1644.46,
+      "end": 1674.54,
+      "text": "this scoot grip will always bring him back he scoops out i just bring him right back and throw my legs in now he wants to spin away we always catch and bring the whole blade of his foot to our chest the so-called center chest position so he goes to spin away from me it won't be easy okay now we hit a forward shift coming up which puts my chest in front of his foot so i can make a good catch on the heel now from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.044881184003315866,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1674.54,
+      "end": 1709.86,
+      "text": "we're in the perfect position to go in and get our break. In this way, you can hit a nice elbow escape against your opponent's judikitami and turn a completely defensive situation into first an escape and then using our maximizing philosophy and the extension that our opponent has put himself into in order to perform the judikitami to hit a beautiful leg lock counter attack. We're going to look at",
+      "source": "SPEECH",
+      "asr_logprob": -0.09704442717224719,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1709.86,
+      "end": 1734.37,
+      "text": "a method of escaping from Jujutami, which is often associated with my students. All of them excel at it. In particular, Gary Tonin and Gordon Ryan were highly effective with this form of getting out of arm bar positions. This is the turning escape. Whenever this is used, it's scary. When you first start doing this move, man, it's...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1361607096411965,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1734.37,
+      "end": 1763.49,
+      "text": "you feel like dude i i literally have to give my arm to this guy to get out of the position some maniac who wants to break my arm uh yeah it is a little scary when you first start off don't go hardcore when you first start doing the move this is one of those moves where you make haste slowly start off with drilling develop some knowledge and confidence then have someone you who's you trust to begin gradually increasing the pressure",
+      "source": "SPEECH",
+      "asr_logprob": -0.04356800557368181,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1763.49,
+      "end": 1788.16,
+      "text": "until you can start working over time, until confidence comes up and your success rate is something you can believe in. As time goes by, pressure increases until one day becomes a point where you can perform it in live training against someone in a competitive situation who wants to break your arm. Please don't use this so early on that you haven't mastered the basic principles.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03411458482344945,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1788.16,
+      "end": 1818.5,
+      "text": "against someone you don't know who perhaps has bad intentions towards you that's asking for injury so um yes there is slightly more risk associated with this move but the potential rewards are huge i'm sure that many of you witnessed uh my students use this kind of escape in competition and were probably impressed by the results okay first what is a turning escape what are the key points a turning escape i believe",
+      "source": "SPEECH",
+      "asr_logprob": -0.06966969785811025,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1818.5,
+      "end": 1845.26,
+      "text": "Popularly, this is often called a hitchhiker escape because your thumb position is important and in hitchhiking you hold a thumb and I believe that's the reason why it's called this. We always call it a turning escape, you turn away from your opponent. Okay, first, I don't want my arms locked so tightly that I can't turn. Okay, so this is not the time to be using our figure four grips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11409683869435237,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1845.26,
+      "end": 1873.14,
+      "text": "Typically, we work out of palm-to-palm, wrist-to-wrist, or even better, 10 finger grips. So we've got some play in our arms, okay? Now, you guys know that what Placido wants in any jujigitami, as the wise Japanese masters named it, they named it juji to denote cross. He wants perpendicular angle, okay? For me to hit a nice turning escape, I don't want perpendicular angle. I want...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10467232662497215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1873.14,
+      "end": 1898.3,
+      "text": "everything lined up this way. If I go from perpendicular, I greatly increase the distance that I have to move to get out. So my first thing is line up in the direction his feet are pointing. Okay, that's step number one. Now, from here, understand that what Placido needs to break me is to take my right elbow over his right hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0429430523103005,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1898.3,
+      "end": 1925.94,
+      "text": "with my right hand going towards his right shoulder. That's what he needs. So I want the exact opposite. I want to deny that to him. I want my right elbow going over his left hip and my right hand going towards his left shoulder and beyond. Placido wants my thumb upwards towards the ceiling. So I want my thumb downwards towards the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.019544270038604736,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1925.94,
+      "end": 1955.33,
+      "text": "As always, with all submission holds, it's a zero-sum game. Whatever this guy wants, you typically want the exact opposite. So the more I understand about what this guy needs, the more I understand about what I need to get out of this situation. So here we are, we're starting off. He needs perpendicularity. So I deny that to him. And I come out this way to minimize the distance that I have to travel. He needs his foot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0418639514181349,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1955.33,
+      "end": 1987.33,
+      "text": "cramping down on my body to prevent me from moving in this direction. Okay. He needs my right elbow going over his right hip, my right hand towards his right shoulder, my thumb in the air. Those are all the things he needs. So step number one, deny him perpendicularity. Step number two, deny him the right hip. I'm going to choose a point where as he goes to put pressure on my arm,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03285590323309104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1987.33,
+      "end": 2015.54,
+      "text": "I don't wait for him to separate the arms. I go first. Okay, very important principle. Don't wait for him. You go first. If you're a sprinter and you go first on the blocks, even if you're slower than the other guy, you might beat him. Not because you're faster, but just because you started first. From here, I throw my right elbow over his right hip and I throw my right hand, sorry, I throw my right elbow over his left hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044605653342746555,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2015.54,
+      "end": 2044.72,
+      "text": "I throw my right hand towards his left shoulder and I point my thumb down. So he puts on pressure, pressure, and I go first. I turn away from him. He needs this foot here pushing down on me. So very often I will move it with my hand. As I come out, I come into this position. When he goes to break my arm, my thumb's pointing in the wrong direction. There's no break. Now guys, please.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08774670974204415,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2044.72,
+      "end": 2075.04,
+      "text": "don't celebrate too early don't say to yourself oh man that's awesome i got out of judy katami you bring your head up and get caught in a triangle you're not out until your elbow's out so from here pull the head away don't bring the head up first and get triangle pull the head away now that my elbow's out i catch the hip i post the floor and i knee slide",
+      "source": "SPEECH",
+      "asr_logprob": -0.07059487844087992,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2075.04,
+      "end": 2104.16,
+      "text": "I'm sure you can all guess what's coming next. One of the strongest movements in jujitsu is this scoop grip, which enables us to always pull our opponent's hips to us. I put my foot up. I bring my second leg over. What do you think Plasio is going to want to do? He's going to want to turn away from us, right? So we put the whole blade of the foot right there on our chest. He goes to turn out. Almost impossible. Different ways to finish. One good way to finish when I feel him turning out is for me to switch my feet to the outside position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06599195374909675,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2104.16,
+      "end": 2134.77,
+      "text": "point my knees at the mat. From here, Placido goes to turn out. I put my forehead on the floor. If Placido tries to turn back and take my back, the 50-50 grip makes it impossible. I've got what we call double shoelaces. Both my shoelaces on Placido's hip. My feet on the outside. If he goes to rotate through, you'll always beat him on the rotation. Okay, and from here, you've got a superb breaking position. So once again,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06441824490736638,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2136.75,
+      "end": 2165.86,
+      "text": "Guys, you can see what our philosophy is, can't you? Don't be satisfied with just getting out. The second you get out, take advantage of his overextension in the Jujukitami position and come right back at him. Just as a good boxer is never satisfied with just slipping a punch, he's only satisfied when he slips the punch, boom, and comes back. Okay, that's a dangerous man to box with. So too in Jiu-Jitsu. Don't be satisfied with just getting out. That's good, but why be good?",
+      "source": "SPEECH",
+      "asr_logprob": -0.06513672017802795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2165.86,
+      "end": 2199.06,
+      "text": "when you can be great. And being great means getting out and then finishing him. He just tried to break your freaking arm. Now come back to him and break his fucking leg. Okay? That's how it works. You can't just be escaping, escaping, escaping. Escape and come back. Escape and come back. Okay? So here we are. In this situation here, we lock. I line up. He wants perpendicularity. I deny it to him. Now, as I come out,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06884765381423327,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2199.06,
+      "end": 2229.94,
+      "text": "He wants my right elbow going over his right hip. He wants my thumb up. I want the exact opposite. He tries to separate my arms. I go first. I don't wait for him to separate me. I go first. Right in here. Now, I disrupt that foot trying to hold me in. I come around the corner, my thumb's down. He goes to bend my arm. No, like Judy Guthrie. Just try to apply Judy Guthrie. Can't do it. My elbow's pointing the wrong direction. Okay.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09972826449767402,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2229.94,
+      "end": 2258.75,
+      "text": "I don't celebrate and bring my head up and get caught by a second attack. My head slides away, my hand becomes a hook. There's no triangle follow-up here. Now I post, knee slide. Pull his hips in to me. And then from the situation, I just throw my legs over the top. He goes to turn out. I hold the foot center chest. When you hold the foot center chest, you've got a bunch of good options. We'll be looking at these options a lot as we go further into them.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06028760956451956,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2258.75,
+      "end": 2284.06,
+      "text": "into the new wave series basically here you've got two on one options the whole blade of his foot right there on my center chest you have tombstone options where I hold like you're on a tombstone like so and I connect the blade of the foot to my chest you have crossed wrist methods where I hold and my wrists cross",
+      "source": "SPEECH",
+      "asr_logprob": -0.0859375024464593,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2284.06,
+      "end": 2314.48,
+      "text": "They're all good. Okay? Whichever one you choose, the main thing is you get the whole leg connected. He goes to turn out. Very difficult. I know what he wants to do. He wants to turn this way. So from there, I throw my legs over and I go to a 50-50 variation where both my shoelaces are right there on his hip. So if he went for a heel hook on me, it's very, very difficult. Okay? Now I put my head down on the floor here. Okay? My elbow's in front.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05810136554621849,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2314.48,
+      "end": 2342.61,
+      "text": "of him. Wherever he goes to turn now, he can go do an explosive turn, it'll just give me what I want. Okay? If he tries to rotate through a second time, bad luck. I'm what we call a belly down finish. That's where my top shoulder is in front of my bottom shoulder. So if he were to backstep through now, he'd shred his own leg. Okay? So once again.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13871527049276564,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2342.61,
+      "end": 2376.66,
+      "text": "let's come closer to the camera yes sir first things first we're locked up in here take away his perpendicularity that's in his favor not mine then deny him right on right rule he goes to take my arm i go first he wants to go first nope i'll go first i throw my elbow over what is the wrong hip for him and i point my thumb down at the floor there's no follow-up because my head moves away",
+      "source": "SPEECH",
+      "asr_logprob": -0.05995435292801161,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2377.01,
+      "end": 2403.06,
+      "text": "Now from here, I knee slide and I draw him right onto my hips. As he tries to get away from us in this situation, go. Hold and control. I throw my legs over the top. I put my head down on the floor. So wherever we go now, he can go into an explosive turn and roll. And you're right in place. Even if he came all the way through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05143229153362058,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2403.06,
+      "end": 2434.45,
+      "text": "I just go belly down and break. Plus, can you just move forward a little bit? Yes, sir. Now, if he did backstep successfully, I would follow right through and lock up in the same position we just talked about. Double shoelace, 50-50, my two feet in place. He goes to kick out, goes to slide. You're stuck to him like an Olympic. He goes to rotate down, he goes right into my braking power.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15027104150884005,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2434.54,
+      "end": 2464.82,
+      "text": "He goes to step over this way, he'll shred his own leg. Very, very strong finishing position. Now, let's look at two ways of hitting this move. When I first started practicing and getting into the idea of a turning escape, I always used to do this. Excuse me, pass it over. I used to get my angle and I used to bridge. If you choose the bridging method, please don't bridge off two feet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10727486719367324,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2464.82,
+      "end": 2493.81,
+      "text": "that's a quick way to get your arm broken you need an asymmetrical bridge you have a bridge foot and a direction foot turn your toes in the direction of the bridge remember guys you want to rotate if you push off two feet you just go up and down and then your arm gets broken from here i want to turn so that my forehead goes to the mat so i go",
+      "source": "SPEECH",
+      "asr_logprob": -0.045281662115533104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2494.16,
+      "end": 2525.39,
+      "text": "Asymmetrical bridge, thumb down, step one, step two, knee slide. And that worked like a charm for many, many years. It still works to this day. My students got out of numerous arm locks using this method. But as time has gone by, I've grown more and more fond of not walking or bridging out of the mood so much as...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08228490491966148,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2525.39,
+      "end": 2551.63,
+      "text": "back rolling out of the move where instead of bridging and walking you just take your body and just throw your legs over the top and move away okay I suggest you train both and see which one works better for you if you're perhaps a little older and less mobile you might find the walking method works best for you",
+      "source": "SPEECH",
+      "asr_logprob": -0.060302735364530236,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2551.66,
+      "end": 2580.66,
+      "text": "If you have good mobility, maybe you're young and sprightly or you're an older gentleman, but you just have good body mobility overall, then you might prefer the back roll method. I use them both and get good results with both. So try them both and see which one you prefer. So let's have a look at it in a more competitive situation now and just look at how it would look first off, okay? Remember guys, your first responsibility is always don't get broken.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09742646737425935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2580.66,
+      "end": 2610.51,
+      "text": "Your second responsibility is counter-attack if you escape, okay? But the more important one is don't get broken. The second one is a bonus if you get it. The first one is a necessity. So from here, I see him going into a strong breaking position. Your first thing under these circumstances is to be fast off the block. You don't have to set a speed record. You don't have to be the fastest guy in the gym, but you do have to know what you're doing. Think about your right elbow going to the left hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.052464977388495,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2610.51,
+      "end": 2646.35,
+      "text": "and your forehead going to the mat so as he goes to separate me here i play play play boom and out we go four hits to the mat okay now from here we're ready to go alternatively if i feel i've done a good job of getting out and the arms getting extended you might also just take your your uh knees up towards your chest and just",
+      "source": "SPEECH",
+      "asr_logprob": -0.06876069878878659,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2646.38,
+      "end": 2676.59,
+      "text": "Throw your body through and that'll work just fine too. Okay? Whichever one you choose, you're now forehead on the mat, thumb down. If you can get forehead to the mat, thumb down, you're looking pretty good. Just be sure you're not naive. Put your head up and get triangle. Always the head moves away. From the head moving away, pull his hips in. Put him in a situation where his knee is between your legs and you can throw your legs over the top. He goes to spin out. Won't be easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06371228184936376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2676.59,
+      "end": 2708.69,
+      "text": "Throw your legs to the other side, roll through, and you're ready to break. Now, those are the key elements behind a good turning escape. This is a move, as I said, which is closely associated with my students. They had tremendous success with it over the years. A large part of their success in EBI competition in the overtimes was associated with this kind of movement. Gary Turner and Gordon Ryan were able to shock the jiu-jitsu world.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0687579693538802,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2708.69,
+      "end": 2738.06,
+      "text": "with the efficacy of their escapes from these positions and a large part of it came down to the turning escape your ability to know what your opponent wants and then deny it to him and go into these turns is very important now as i said before guys it's a scary thing right he's got a jujitsu he's got a good armbar and and you're sitting there going like dude i you're telling me i literally have to give him my arm and roll in the opposite direction",
+      "source": "SPEECH",
+      "asr_logprob": -0.05737058110911437,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2738.06,
+      "end": 2767.62,
+      "text": "That all sounds pretty scary. You can drill it, but will you believe it when the time comes and there's a scary guy who truly wants to break your arm, is going against, will you pull the trigger and try this move? Yes, you will if you gain confidence slowly, step by step in the gym, okay? Now, fellas, whenever there's a really scary situation in jiu-jitsu and you're in there going like,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07245463709677419,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2767.62,
+      "end": 2795.78,
+      "text": "Holy smokes, that's my freaking right arm. If he gets it, he's going to snap it like a freaking toothpick. Whenever things get scary and you're starting to feel self-doubt, have one simple goal in your head. Something so simple and so direct that you'll never forget it. No matter how much stress you're under, no matter how much the crowd's screaming and you're sitting there quaking with fears.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028910541722735206,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2795.78,
+      "end": 2826.56,
+      "text": "You're in the finals of an EBI match and this guy's looking at you like, yep, I'm here to break your fucking arm. My advice to you is when you hit this move, think about your forehead getting to the mat and your eyes looking away from your opponent. I'll say that again. Look away from your opponent and get your forehead to the mat. When I'm in this situation, that's all I think about. Look away and get your forehead to the mat. All the other things that we talked about will happen automatically.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025236431411222407,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2826.56,
+      "end": 2858.88,
+      "text": "If you do this, the only way you can look away and put your forehead on the mat is to do all the things I instructed you to do. So when you're in this scary situation, turn away from him. As you turn away, your forehead's already getting close to the mat. And then in that critical moment where he goes to break your arm, just throw and get to this position. As your forehead and thumb touch the mat, you're safe.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02242024813313037,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2858.88,
+      "end": 2888.82,
+      "text": "There's no breaking you in this position. Okay? So step number one, look away. As you explode into the move, thumb and forehead to the mat. And you cannot be broken. Okay? He can follow up. He can do second moves, third moves, or what have you. But that first move won't break him. So no matter how scary it gets, look away from him. Get your forehead and thumb towards the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04857336851241796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2888.82,
+      "end": 2920.69,
+      "text": "You do those things, you won't be broken by the first move. You've got to get up, okay? Then from there, there might be a dogfight for other moves. That's all part of the game. We'll look at that very soon. Don't worry. No matter how scared you are, you're like, oh my God, oh my God, is this going to work? Get your forehand to the mat, get your thumb to the mat, and look away. So we're in here. You're stressed out. You're thinking, oh my God, oh my God, this guy wants to earn $20,000 and snap my arm, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.04849801805447525,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2920.69,
+      "end": 2952.69,
+      "text": "from here look away look away now your heart's beating fast he goes in he's got pressure on your arm my forehead to the mat my forehead to the mat my thumb to the mat go to break my arm there's no arm break okay from here if you just want to do your guy and get away that's fine if you're in regulation time pull them in get into your counter attacks",
+      "source": "SPEECH",
+      "asr_logprob": -0.10166139278230787,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2953.17,
+      "end": 2976.62,
+      "text": "Keep it simple. When you're under stress, keep it simple. Have your most basic goals. And no matter how fearful you are, no matter how your confidence is shrinking in front of a crowd and under the bright lights, keep it simple. Forehead to the man. Thumb to the man. Look away. That first move won't break you.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07152660382357803,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2980.72,
+      "end": 3010.43,
+      "text": "Okay, now we just looked at the turning escape, which is one of the defining moves of my students in escape jiu-jitsu. Now let's look at another defining movement, often associated with my students. This is the Passover escape. We know that our philosophy of escape is branded around this notion of reverse engineering. I want to understand what my opponent needs to win. What does he need to break my arm? And we've seen things like...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08660239211105286,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3010.43,
+      "end": 3039.17,
+      "text": "perpendicularity the right right right rule the thumb rule he needs my thumb pointing up okay things like this enable him to break my arm so what i want to do is to understand what he needs and then deny him those things to the greatest degree possible the more i can deny the fact is that he needs the easier it will become for me to escape that's our our philosophy of escaping joint holes in the sport of jiu-jitsu",
+      "source": "SPEECH",
+      "asr_logprob": -0.06369850962338122,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3039.17,
+      "end": 3068.85,
+      "text": "These were tested to the extreme in EBI competition, where my students had to go up against very high level competition and defend themselves from both arm locks and strangleholds from the back. And they had an extraordinarily successful run at this. Two students in particular, Gary Tonin and Gordon Ryan, were notorious for being able to get out of seemingly hopeless situations at will and get into...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06118164155632257,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3068.91,
+      "end": 3095.7,
+      "text": "devastating counter-attacks in regulation and just simply escape in EBI overtime now much of the focus when people study my students is the turning escape but what many people don't realize is that they also specialize in another equally important move the Passover escape now what is the Passover escape let's have a look at it right now a Passover",
+      "source": "SPEECH",
+      "asr_logprob": -0.08535447694472413,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3096.37,
+      "end": 3124.8,
+      "text": "That sounds strange, man. The Passover is like a biblical escape. Let's get out of Egypt with the Passover escape. So, from here, as we explained earlier, the Japanese are very wise with the naming of their moves. Most of the time, they really touch on the essential nature of the move with the names that they give to it. They don't just give arbitrary names.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08725585723295808,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3124.8,
+      "end": 3155.18,
+      "text": "so many americans do juji means cross and the idea behind jujigitami is that placido needs perpendicularity to maximize his effectiveness so what i want to do is always to deny him perpendicularity to the greatest degree possible now in the case of the turning escape we denied perpendicularity by pointing our feet in the same direction that his feet were going okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.08340371410186226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3155.44,
+      "end": 3185.14,
+      "text": "Now we're going to do the exact opposite. We're going to deny perpendicularity by going almost north-south here so that Placido begins to lose perpendicularity. This is going to make it significantly easier for us to thumb post our opponent's ankle, even the knee. And what we're going to do is we're going to look away from our opponent here. If I look up at the ceiling, Placido's shins will catch on my jaw.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034119898149249504,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3185.14,
+      "end": 3214.91,
+      "text": "and relax buddy then he will as it were use my jaw as a lever to hold me in place because he's catching underneath my jaw but if i turn my chin down there's no catch if i look up it catches if i look away it doesn't now from here i can thumb post and clear the feet off now is this an escape in itself nope",
+      "source": "SPEECH",
+      "asr_logprob": -0.05056423580067025,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3214.91,
+      "end": 3247.22,
+      "text": "Okay? There's still things Placido can do from here. So I can't just congratulate myself because he'll be holding on tight to my arm. Okay? Don't think at World Championship level, you're just going to pull your arm. That's not going to happen. Okay? So what we have to be able to do under these circumstances is use our feet to come up and I have to pass the line of his knees. He wants his knees coming back over. Okay? So I want to pass the line of his knees. He wants his knee coming back and replacing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08316115899519487,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3247.22,
+      "end": 3281.62,
+      "text": "So what I have to do is post the knee so that when I come up on top, we stay beyond his knees. Okay? So let's have a look at this again. From a Judy Guthrie situation on my right side, I start off with any standard grip. From here, I'm going to start coming around the corner. Okay? As he goes to separate my arms, I might bring...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07996323213857763,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3281.62,
+      "end": 3311.82,
+      "text": "my hands under that's fine okay once i achieve a parallel body position with him he goes to separate my arms i look away now from here i push off i take my leg and scissor up wait a minute there's a battle now for him to get his leg back in front of me and there's a battle for me to prevent him from doing so by posting here on the knee look",
+      "source": "SPEECH",
+      "asr_logprob": -0.03720703194849193,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3312.37,
+      "end": 3337.71,
+      "text": "Now from here, he tries to bring the leg back. It's difficult. I want under these circumstances to pull my arm free. If he locks tight with his hands, that can be physically difficult. So sometimes we can use a leg assist. But however we do it, we want to start pulling away from our training partner. As he goes to recover, we're in a situation now where we can go through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05132630922246811,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3337.71,
+      "end": 3367.41,
+      "text": "into our counter attack what does he want to do he wants to spin out right that's always what he's looking for so we want the whole blade right there on his chest as he goes into a spin we're going to do a trick where we take a cross wrist position my right hand goes to his foot my left hand goes to the foot and my wrists cross here and here so that as he goes to spin out on me we're in a situation where i can stuff his foot in behind me",
+      "source": "SPEECH",
+      "asr_logprob": -0.03939124543477993,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3367.41,
+      "end": 3397.66,
+      "text": "and from here rotate through and get into a winning position you have a choice between inside senkaku from the back side that's not a bad choice but as we'll learn later in this video series inside senkaku has a deficiency if my foot is on top and my opponent pushes into me and straightens the leg that can be a problem so we usually cover this deficiency by switching from inside senkaku into a variation the crisscross ashi or the inside outside where i take",
+      "source": "SPEECH",
+      "asr_logprob": -0.0701546696099368,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3397.66,
+      "end": 3427.17,
+      "text": "a combined inside outside foot position this enables me to push on the back of his leg if i have a standard inside senkaku i have no capacity to push on the inside of his sorry the back side of his knee he pushes back into me comes up kills my attempt to heel hook when i switch to inside outside or the crisscross as we call it my two legs crisscross over each other now i can push on the back of his knee when he tries to drive back into me",
+      "source": "SPEECH",
+      "asr_logprob": -0.05199218831956386,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3427.17,
+      "end": 3461.68,
+      "text": "You have total control over his leg. And from here, brutal breaking pressure. So, scary armbar situation. From here, look how I start lining up with my training partner's body. As he goes to separate my arms, we thumb pose. I look away. We give a quick bump and control the leg down like so. I come up. I switch my hand from here to the front of the knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06290409260097592,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3461.68,
+      "end": 3491.54,
+      "text": "As he goes to bring his knees around in front, we want to be coming up on our training partner and slipping the elbow. Now I catch and find ourselves in the perfect position to control the knee on either side of him. Okay? From his perspective, he's like, oh shit, they're going for those leg locks again. We catch. He goes to turn out. We connect everything to the center chest position. The whole blade of his foot locked to center chest. He goes to rotate out. He'll break his own leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05532094487198838,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3491.54,
+      "end": 3521.34,
+      "text": "okay now ultimately i want to create a situation where i can pass his uh his foot behind my lap muscle and get to the heel hook okay i hold here and here cross wrist so we're holding i come up and lock he goes to turn out very very difficult he goes to the turn i come up to an elbow slows down his turn as we come through we're in the perfect position to put the foot in behind us",
+      "source": "SPEECH",
+      "asr_logprob": -0.05831801312811234,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3521.34,
+      "end": 3549.81,
+      "text": "and lock. I've gone to inside Sinkaku. That's a good position if he's on his butt. Rotate it, keep up. Inside Sinkaku is very good from here. Come back. Inside Sinkaku is not good from here because now we can push back, straighten, break my grip. So now I need to switch to crisscross ashi. He comes through to straighten out. I take a combined inside outside position. So it has the virtues of both a 50-50 position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12818286636913265,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3549.81,
+      "end": 3581.38,
+      "text": "and an inside Sinkaku. It has the attributes of both. Now I can pressure the back of his knee, just like I could from 50-50. He goes to rotate through and push. Can't do it. Now because I have both inside and outside position, if he back stepped, he'd still be in a strong braking position, which still has the same power as an inside Sinkaku. Okay, if necessary, it's an easy switch right back to inside Sinkaku, depending upon what you like.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12170298247162355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3581.38,
+      "end": 3610.22,
+      "text": "Okay, so this gives you tremendous versatility in finishing position. Guys, please don't worry. I'll be showing all of these variations in Ashigurami throughout the New Wave series. Right now, our primary focus is on the escapes, so I'm emphasizing that more. But when it comes time to breaking down the minute details of these various finishing positions, I promise you I'll be showing them in explicit details. But right now, I just want to give you the rough picture to work with.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08233173026774938,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3611.98,
+      "end": 3640.3,
+      "text": "Once again, Judy Gutami's situation. From here, I line up with his body. Okay, keep your legs in place, buddy. Now, from here, he goes out to straighten my arm. I look away, pass over. Leg comes up. He comes around the corner, catch the knee, recline back, two knees around his leg. You know what he wants, wants a turn out. We'll catch right here. It's good control. I cross wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14765625670552254,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3640.3,
+      "end": 3669.73,
+      "text": "So that if he goes into his ROM, we're in a position where we can easily go through and lock. Right now I have an inside Senkaku. That's good if he's on his back, not good if he's on his fours. He drives back into me and quickly reposition my foot through so I can push in the back of his knee. He goes to push back into me and I can finish him right here. If he back steps, you can still finish him right from here or reposition.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09690366917793904,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3669.73,
+      "end": 3701.98,
+      "text": "to insight sinkaku that's a personal choice on your part so there you have the pass-off escape linked with counter-attacks into your opponent's legs let's have a look at one of the more effective escapes out of jujukitame position again this is one which is often associated with my students this is the cross face escape we know that our opponent has two legs to control me one goes across my torso one goes across my my head and face",
+      "source": "SPEECH",
+      "asr_logprob": -0.11743683367967606,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3701.98,
+      "end": 3730.45,
+      "text": "As the name would imply, this is one which operates at my opponent's cross-faced leg. The idea is simple. The cross-faced leg controls my head. The more my opponent controls my head with the Jyutu Kitami, the more control he has over me overall, and the more likely it is to break my arm. So what we're going to do is, unlike the previous moves, we're not going to lock our hands loose. We're going to lock the tightest grip, the figure four grip. So he comes in, and we place our hand here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08011014631292859,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3730.45,
+      "end": 3755.01,
+      "text": "underneath our training partner's hamstring, so he doesn't have direct control of my head. The only direct contact he has with his cross-face leg is to my wrist, not to my head. Now, I don't want Placido's calf muscle controlling the line of my jaw. I'm using my jaw as a lever. So I turn inwards, and I put my left ear underneath his calf muscle, so he has very little control with me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.054077147118126355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3755.01,
+      "end": 3782.98,
+      "text": "Now what we're going to do from here is we're going to take his cross face and we're going to take it away from our head, just like so. Now from this position, I'm going to turn my palm back towards myself. Okay, so initially my palm is away. I turn my palm back towards myself. Now what do you think Placido is going to want to do here? He's going to want to bring that leg back, correct? Right back into place and put it back where it came from. Okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.05887276968652649,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3782.98,
+      "end": 3807.47,
+      "text": "So what we have to do is operate before he can do that. Don't worry. I'll come back to this point later and show how to deal with a situation where you can't do that, but one thing at a time now. So first thing, get that cross-faced leg and put it down to the floor. When you bring it down to the floor, turn your palm back to face yourself. There's going to be a time now where he's trying to bring the leg back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044675364873362974,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3807.47,
+      "end": 3839.36,
+      "text": "So I make that difficult by pushing in towards my opponent. So my feet are live on the mat. Now from here, watch my right arm. As I go palm back towards myself, I go like this. One, two, three. Until my elbow goes down inside his crotch. If my elbow is over his hip, Classido can recover and break me. So what I want to do is get my elbow inside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07723721590909091,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3839.36,
+      "end": 3871.12,
+      "text": "Now, my elbow is inside his hip. Even if he went to break me now, there's no way. My elbow's in the wrong place. He needs my elbow over the hip, particularly this one, to break it, okay? So, we lock up here and here. From this position, look how we bridge and come off.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12863116784834525,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3871.12,
+      "end": 3900.05,
+      "text": "In this position, I turn my palm back. I go one, two, three, four, until my elbow is inside. Once my elbow is inside and under the hip, there's no danger of being broken. Even if he tried to break me now, there's no way. Once we get to this position, I bring my elbow in, I scoot my hips by shrimping, and I replace...",
+      "source": "SPEECH",
+      "asr_logprob": -0.080915179813192,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3900.05,
+      "end": 3929.78,
+      "text": "My elbow is my knee. The second we get that in place, I pass my foot over the top and we get some heel exposure on our training partner. Now, as I threaten the heel, what do you think he's going to want to do? He's going to want to flee to turn. As I feel him turning, watch my lower leg. He spins aggressively to get out. I open the leg so that he spins right out into center chest position. He goes to continue the turn and you've got center chest.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04046014976610831,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3930.35,
+      "end": 3963.89,
+      "text": "From any center chest, we're in perfect position now to lock up and break. Let's change the angle plus here so people can see what's going on here. Okay. First things first, this is our tightest grip. This gives us an excellent ability to shuck our opponent's cross-faced leg strong body, to shuck our opponent's cross-faced leg. I can't do it if I'm caught underneath my chin. So I turn everything away. I put my ear.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10424325870824795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3964.08,
+      "end": 3995.74,
+      "text": "Like a turtle, I put my head underneath his legs. So I'm burrowing in underneath. Then I put the hand down to the floor. Moving this way. Now, move your foot. Watch my right elbow from here. One, two, three. Until my elbow is below the line of his hip. Now, even if he went to break me, it's all wrong. Thumb down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09126838024924783,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3995.74,
+      "end": 4025.73,
+      "text": "No break. My elbow is no longer on the fulcrum. Okay. I just scoot. My feet come back to my buttocks and I scoot. As a result, we can go through and we've got an exposed leg right there in front of us. I pass my foot through. I make a threat. He goes to spin. Bottom leg extends. So we can catch and take it center chest. From center chest, forward shift.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0580950796683418,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4025.73,
+      "end": 4058.02,
+      "text": "that puts the foot behind me. He goes to turn his heels. He's still got some control. And as a result, you go through and get your lock. As he goes to spin, you just come down to his shoulder and you get a very strong break. So once again, we're locked up. We go figure four. I put my ear underneath his calf muscle. I walk around the corner and we pop it off. Turn the palm back. One, two, three. Elbow inside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08072916836965652,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4058.02,
+      "end": 4088.9,
+      "text": "Shrimping. Knee goes in. Foot goes over. We've got some heel exposure. Second leg opens. Center chest. He goes to rotate through. Tough. You can go two on one. Cross wrist. Tombstone. They're all good options. We sit up. Lock it. He goes to rotate on through. Plants himself broken. Okay. So that's an excellent way to get out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09195771953638862,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4088.9,
+      "end": 4120.98,
+      "text": "and into your counter-attacks, the cross-face escape. Let's start to get more advanced with our armlock defense. At the highest levels, no one escape will usually prove to be sufficient. Rather, you're going to be dealing with people who have practiced armbars for many thousands of times and have a good sense of these escape methods, and they will follow your defensive movements as you try to employ them.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09721235439858654,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4120.98,
+      "end": 4149.95,
+      "text": "at the highest levels the most realistic forms of escape are misdirectional escapes where i create movement to the left and as my opponent goes to follow me i redirect to the right as he goes to follow me i might come all the way back to the left as you go left right left right it becomes harder and harder for your opponent to follow the change of direction i'm going to give you guys an insight which is very very important when it comes time to loosen",
+      "source": "SPEECH",
+      "asr_logprob": -0.037298387417229274,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4149.95,
+      "end": 4176.85,
+      "text": "a pin or a submission, the single best way to do it is by changing direction of movement. That's so important, I'm going to say it again. When it's time to loosen either a pin or a submission hold, the single most important method, especially at world championship level, is by changing the direction of movement. So you go left, he goes to follow. He's making adjustments for your movement. And then you suddenly switch back to right.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05986842128791307,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4177.2,
+      "end": 4206.1,
+      "text": "He has to make new adjustments. This is all happening second by second, and then you switch back to the left. It becomes progressively harder for him to follow left and right. Then you add other movements, up and down, and now it's twice as difficult as it was before. And pretty soon, the first escape failed, the second one failed, but the third one succeeded, or the fourth one or the fifth one, however good your opponent is. You have to be able to go through quite long sequences. These might be sequences that are five to ten seconds.",
+      "source": "SPEECH",
+      "asr_logprob": -0.026492387056350708,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4206.1,
+      "end": 4234.9,
+      "text": "Now, guys, in an arm bar situation, 5 to 10 seconds, that's a long freaking time. That's scary for the onlookers who are looking and saying, oh my God, what's happening to his arm? Don't get intimidated. It's okay. I can let my opponent extend my arm. That's fine. I won't let him hyperextend. I have to be very cognizant of the direction of my thumb. I have to be very cognizant of the idea of denying him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06878550797700882,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4234.9,
+      "end": 4259.7,
+      "text": "my right elbow on his right hip with my thumb up. That's going to break me. But so long as I'm pointing my elbow and keeping my elbow, I'm sorry, pointing my thumb and keeping my elbow well placed in relatively safe positions, it can look terrible to an onlooker, but it's actually quite safe for the person involved in the armbar, provided he knows what he's doing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.058730013105411864,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4259.86,
+      "end": 4288.99,
+      "text": "Now, please bear in mind, guys, these are skills that take some time to develop. Don't just practice this a couple of times in the gym and then go against the toughest guy in the gym and get your arm broken. Start with someone you know and trust to put gradual pressure, which gradually increases over time and enables you to gain skills so that one day out in the future, in a highly competitive situation, you can escape from even a world championship arm bar. So let's have a look at this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04322671032739135,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4288.99,
+      "end": 4318.56,
+      "text": "We're going to start off with an opponent who's in on Judy Guthrie. From here, I'm going to choose one of the stronger of the defensive holds, the figure four holds. From here, I'm going to employ a crossface escape by putting my ear underneath his calf muscle and coming out to the side. What do you think Placido is going to want to do here? He's going to want to bring his leg back over my head. So what I've done is I've created...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10630841372169067,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4318.56,
+      "end": 4345.78,
+      "text": "a pressure, a movement, out to Placido's left-hand side. So now he's got to bring everything to his right. But as he does that, I misdirect out the other way. Okay, I went in the opposite direction of his movement. As we come up, he might go to roll on through, and I will have to roll with him. As he brings the legs back over my head, I can just roll out the opposite side. Or...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07634943136663148,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4345.78,
+      "end": 4374.99,
+      "text": "I can take my training partner's legs and hit a pass bar. As he goes to follow my movement and go back into jujigatami and roll on through, you're going to get opportunities to pull your arm free because it's loosened up to a degree where you can no longer maintain the kinds of pressure required to hit an armbar. Okay? Guys, most of the time I give you...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1733284946097884,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4374.99,
+      "end": 4404.24,
+      "text": "pieces of advice which i can clearly demonstrate on video but every so often i have to give you a piece of advice where you have to have a little bit of faith in my experience okay here's one of those examples in my experience movement over time that changes direction will automatically loosen most submission holds to a degree where slipping out becomes quite quite easy a lot easier than it would normally be",
+      "source": "SPEECH",
+      "asr_logprob": -0.022105823186310856,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4404.24,
+      "end": 4433.15,
+      "text": "okay if you start a world champion in an armbar just cold with me for me just to get out it's going to be damn difficult okay and a significant percentage of times i'm going to have to tap but if you let me move left and right up down left right up down left right no matter how good my opponent is in armbar somewhere along the line somewhere at the five to ten to the second mark things are going to loosen up no matter how good he is and when things loosen up",
+      "source": "SPEECH",
+      "asr_logprob": -0.06705097333320136,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4433.15,
+      "end": 4463.25,
+      "text": "That's when you can pull free, especially with no gi. It's a lot easier with no gi. So let's have a look at this again. I'm just giving you examples here, guys, because there's no one misdirection, which is correct. It's the principle of misdirection, not the move of misdirection. It's about left, right, up, down movement until eventually you feel things are loose enough that you can just pull free. Once again, I'm choosing to start with a cross-face escape.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03830866303229541,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4463.25,
+      "end": 4490.66,
+      "text": "So here we lock up and I go, for example, cross face. So all the movement has gone to Placido's left. Now Placido has to compensate by going right. So I go to Placido's left. As I come up, Placido goes to roll through. So I have to roll with him and then I come up, he goes to follow and you're free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10735294398139505,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4490.66,
+      "end": 4520.14,
+      "text": "Okay, and this would be a realistic sense in which I use left, right, up, down movement that Placido followed for two, three, four moves, and then on the fifth one, I was out. And all I did was combine all the moves that we've looked at so far. I didn't do anything weird, anything you haven't seen. They were just the moves that I've shown you previously in this video, but they were combined together. Okay, let's look at another example. Okay, this time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07481700329630224,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4520.14,
+      "end": 4549.46,
+      "text": "I'll go, say, Gary Tonin style, okay? Gary's favorite escape was always the turning escape. He would love to start with a turning escape. So from a situation where he locks up, I'm going to come out this way, okay? I line up with his legs. I go first. As I push, he goes to extend me, and I shoot everything over in this direction, okay? And I can feel he's pulling me back. Oh, no, no, no, no, no. And then I take a pass over.",
+      "source": "SPEECH",
+      "asr_logprob": -0.061119343796423795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4549.46,
+      "end": 4575.36,
+      "text": "in the opposite direction. He goes to throw an advert, spin, spin, and comes through and we pose here. So we can't get any kind of good connection. If we're in regulation time, I might use this as a way to go back into his legs and turn this into my own counter attack. Okay, I'll be talking more about counter attacks later, don't worry, I'll come back to that. But can you see what's going on here guys? We're creating...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1378944235519298,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4575.36,
+      "end": 4602.82,
+      "text": "a movement in one direction. He goes to follow my movement. I go the opposite direction so that you're zigzagging. You're like a football player who's cutting back and cutting back. It's so hard to follow his movement. He's going one way, he's going the other. He's like, where is this guy going? Single escapes go in one direction. That'll work up to a certain level. But at the highest levels, when people know what your escapes are, you've got to go with misdirection.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07833426192935024,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4602.82,
+      "end": 4632.72,
+      "text": "You've got to be able to go in multiple directions, left, right, up, down, and that's when you're going to start getting out, okay? If you look at my students, what you will typically find is the pattern is if they go against less experienced or less skilled submission artists, the first escape, boom, just blows out and they get away, okay? But as they go with better and better people, you will find them misdirecting, left, right, left, right, sometimes five, 10 seconds until they get free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.035869565023028335,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4632.72,
+      "end": 4659.7,
+      "text": "Because they're very cognizant of where their thumbs are pointing and even pushing into a submission hold at certain times, their arm never really gets stressed out. They might feel it a little bit the next day, usually not even that. And it looks horrifying to a bystander, oh my god, his arm's going to bend like a banana. But if you actually look at their arms, at no point is the arm truly hyperextended. The arm is extended, but not hyperextended.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08991744931576387,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4659.89,
+      "end": 4693.3,
+      "text": "We could, for example, let's say Placido comes in and he switches from duty guttami to three-quarter duty. Okay, that's a common thing. If I see that happening, then I might start with a pass by escape. Okay, as he goes to replace his legs, I'll come back into a turning escape. As I come up, he goes to roll through, we follow and pull out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1321102474512679,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4693.3,
+      "end": 4718.62,
+      "text": "Okay? And in this sense, you can see what's happening here. There's no one right way of doing a misdirectional escape. A misdirectional escape is just all the other escapes that I showed you put together in sequences. The idea behind misdirection is I create motion left and right, up and down, which my opponent finds harder and harder to follow over time. And guys...",
+      "source": "SPEECH",
+      "asr_logprob": -0.045368976801274774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4718.62,
+      "end": 4744.62,
+      "text": "If there was anything that truly defined my students' ability to get out of those terrifying looking situations, it was this. It wasn't so much one move that got them out. In the hottest situations where there really was pressure and they were going up against some very skilled submission experts, it was their ability to go left, right, left, right, up, down, left, right. That's what got them out. And to keep cool under pressure for...",
+      "source": "SPEECH",
+      "asr_logprob": -0.061924341634700175,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4744.62,
+      "end": 4774.53,
+      "text": "periods of up to five to ten seconds much longer than anything that had been seen before in the history of jiu-jitsu you'll see occasionally people who are brave they just let their joints break okay so that's one way to get out of a submission hole but that's not the one we're advocating here okay as i said earlier bravery is a wonderful thing but that's that's a tough way to make a living okay um my students don't have extraordinary bravery what they have is extraordinary technique and",
+      "source": "SPEECH",
+      "asr_logprob": -0.047755821370611004,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4774.53,
+      "end": 4802.62,
+      "text": "They know what the human body can take because they spend significant amounts of time training these very principles with a training partner who's not trying to kill them. When I play with Pasito, I keep it tight enough that it's realistic, but I'm not trying to break his arm. I let him play. And he does the same with me. And in time, you get the sense of what you can take and what you can't take. And then when it's time for competition, you've been doing this for...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06271701733823176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4802.62,
+      "end": 4832.58,
+      "text": "hundreds and hundreds of hours, the other guy hasn't, you're probably going to succeed. And you can make very scary situations look quite manageable. Now, we've looked at defending Judy Kitami from the classic duty position where you're flat on your back and your opponent has you literally stretched out on the mat and ready to hyperextend your arm. Let's start to look at it now in situations that are associated more with competitive",
+      "source": "SPEECH",
+      "asr_logprob": -0.11371527645323011,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4832.58,
+      "end": 4861.71,
+      "text": "sparring and competition where you're in the various positions of jiu-jitsu and he's trying to finish you with an arm lock. The one we're going to start with is jiu-jitsu gutami or the arm bar from guard position. We're in our opponent's guard and he's underneath us and he's trying to lock up jiu-jitsu gutami. First things first, you know from the start your opponent has to do certain things to lock up a jiu-jitsu gutami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13424598350437408,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4861.71,
+      "end": 4886.27,
+      "text": "What I want you guys to have is a two-stage philosophy, as defined earlier in this video. The idea is that first, don't get broken. Second, find that critical point where you're out of the lock and then switch from defense into counter-offense. Don't be satisfied with just escaping. Make sure you escape and then counter-attack.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06427083591620128,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4886.27,
+      "end": 4912.98,
+      "text": "So in Judy Kitami from guard, we know that our opponent has to get some form of angle. The most advanced and useful forms of angle typically come out of a top lock situation where he comes through and locks a top lock just like so. Now, once someone goes to lock a top lock, it's no secret what they want at this point, okay? Everyone knows what they're looking for. He's going to want to take his foot from the, sorry, his leg from the shoulder to a cross face.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09696261918990412,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4913.68,
+      "end": 4940.72,
+      "text": "And from here, it can put you under a lot of pressure and hyperextend your arm and get the finish. So that's what he wants. So when I see someone start to get angle on me in these situations, as always, we're going to go through early defense and late offense. Your first early defense, as he starts to turn and gain angle on us, we always want to rise and get our elbow off the hip. If my elbow is on his hip, that's ideal for him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0344929243174364,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4940.72,
+      "end": 4970.29,
+      "text": "Because his hip forms a wedge, which prevents my elbow from moving backwards. So that's what he wants. Okay, so your first defense, he goes to turn, is to rise and take your elbow off the hip. He goes to turn now, and the top lock is ineffective. Okay, so that's your earliest defense. Second defense, he goes in, he actually gets a top lock. From that top lock, I want to bring my right shoulder to his right shoulder. So I shuck and bring the top lock off. He comes in, locks the top lock.",
+      "source": "SPEECH",
+      "asr_logprob": -0.046218487019298454,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4971.06,
+      "end": 4999.18,
+      "text": "I shuck and bring it by. Now, shucking can have a disadvantage. It can generate back exposure. Okay, so you've got to be careful of that. You've got to be cognizant of it. As he comes in, let's make sure that as we shuck, you always recover quickly and go back to center line. Okay, don't be lazy and get your back taken. Now, if he gets to a top lock and locks it in, scoops inside the leg and starts getting angled,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07009943344376304,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4999.18,
+      "end": 5026.96,
+      "text": "I want to already have my arms defensively placed. Don't have your hands apart from each other. Then he locks it, and now you're going to defend from here, okay? Even as he gets the top lock, I should already have my endangered arm inside my bicep, okay? So that as he makes the conversion, I put my hand on my own head, and he never gets to make contact with my face. He never gets a pure cross face. Now when he goes to extend,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04843750028383164,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5027.57,
+      "end": 5057.98,
+      "text": "It's very easy for me to turn my palm back to myself, and I'm sure you all guessed it. One, two, three, four. Now my elbow is inside his hip. There's no more danger from the armbar. My elbow is literally in a position where it's not even on the fulcrum. So what do you think Placido is going to do? He's probably going to go either for my leg, if he's advanced, or if he's conserved, he's going to go back to guard. If he goes back to guard, pose and fire into the legs.",
+      "source": "SPEECH",
+      "asr_logprob": -0.059774709302325583,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5057.98,
+      "end": 5086.16,
+      "text": "Now, he went for an arm bar on you, you go for a heel hook on him. If he has any skills, he's going to want to turn out. I separate my legs and he goes into a spin. He ends up in a situation where he goes center chest, just like so. From center chest, we've got a range of options. One good option from here is to throw my legs across to an outside foot position so we can rotate through and find ourselves in a winning position. So once again,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06419994261253763,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5088.08,
+      "end": 5118.29,
+      "text": "Judy Gutami from guard position. Earliest defense is elbow position. If my elbow is on his hip, it's easy for him to wedge me in place. So as I see him starting to turn to an angle, I take my elbow off the hip. Second one, he starts to get to a top lock. We're going to take our shoulder to shoulder and then quickly recover. If he gets to a top lock and I'm a little slow and he catches inside the leg and gets to an angle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09665178912026541,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5118.29,
+      "end": 5144.62,
+      "text": "Then from here, my hands are already together. If my hands are separated, I'm in trouble. My hands are already in place. I put my hand on my own forehead. So when he goes to cross-face me, he just runs right into my defense. I turn my palm back and I go in increments. One, two, three. The second my elbow is out, my mindset changes from defense into offense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.024337254715769478,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5144.62,
+      "end": 5176.7,
+      "text": "If I see my opponent conservatively going back into guard position, I recline and catch. I pass my foot across. Now, as he goes into a turn, my inside leg separates. He goes into the turn and finds himself here. Cross ashigurami, center chest positioning. So many ways for us to operate now. As he goes to continue to turn out, it's a difficult thing. I could come up into inside senkaku.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07700298861303229,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5176.7,
+      "end": 5216.14,
+      "text": "But for now, we're demonstrating a quick switch across. So we can place our head down on the floor, rotate through, and end up in a 50-50 type situation. Your choice. Please understand that from a top lock, I want my hands, one arm defending the other. I put my hand on my own head, so as he comes out and around, he never really gets a true cross face. All he gets is my hand, not my head. And from here, until the elbow comes free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08089953368512269,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5216.14,
+      "end": 5244.69,
+      "text": "Now, if I see my opponent is smart and he starts to bring his knee inside, now I know what he wants to do. He wants to rotate around the legs and start threatening my legs. So if I see his knee go inside, no secret what he wants now. As soon as I see my opponent coming around, we're going to put our hand through. As he comes around looking for the leg, we're always going to walk around behind our training partner's body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025883838948276307,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5244.88,
+      "end": 5274.11,
+      "text": "If he stays like so, there's back explosion. What do you think is going to happen if he turns towards us to reduce the back exposure? You guessed it, right back into the legs. Now, what do you think he needs to do now? He's in a situation where he's in cross ashi. He's going to start rotating away. So we're always taking his foot, center chest. From center chest situation, many ways for us to go. Here, we lock up and find ourselves in a wooden position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07812500270930203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5274.11,
+      "end": 5306.08,
+      "text": "So once again, he goes through. My hands are already close together. I deny him the cross face. I bring everything up and over his head. One, two, three, four, five, six, seven, and we're out. As soon as the elbow's out, we're going to another form of mentality. We're going away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0813356148053522,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5306.08,
+      "end": 5335.79,
+      "text": "from defense into counter offense. I notice this guy's a leg lock guy. He's interested in turning into our legs. As he makes that turn, we're always looking to turn around the corner to generate back exposure. As my knee comes around, I control the waist. He goes into my legs and there's back exposure. He goes to recover from back exposure and gives us leg exposure. From here, we pass our foot through. As he goes to rotate out, we're always catching here and getting that",
+      "source": "SPEECH",
+      "asr_logprob": -0.10766369161151704,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5335.79,
+      "end": 5371.31,
+      "text": "cross, sorry, that center chest position. As he goes to rotate, very difficult thing to do. From here, many ways for us to act. One good one is to sit up and find ourselves in a winning position. So, changing the angle. First defense, he goes to turn. Take your elbow off the hip. Every time he goes to turn, creates a mountain of space for me to go through. If he does,",
+      "source": "SPEECH",
+      "asr_logprob": -0.10946180340316561,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5371.31,
+      "end": 5403.46,
+      "text": "Make a successful turn. First defense, shrug out. Just like so. If he does, go all the way through. Get your hands close together. Lock. Now, from here, I bring everything up over the head. A high stack. Now, I start working. One, two, three, four. And, yep, we're out. Okay? Once we come out of these situations, I don't want his knee going inside. He's a leg lock fella.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08281249724328518,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5403.46,
+      "end": 5441.2,
+      "text": "Okay, he tries to get the knee inside to generate some back explosion. What do you think he's going to want to do? A shoulder roll. As he goes, shoulder roll. As he wants to go back into that shoulder roll, we find ourselves in a situation where we get leg explosion. Okay, he wants to turn away from us. Center chest. He goes for his turn out. Very difficult. Now we're in the perfect position to finish. So there you have it. An excellent way to defend.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08257885458313416,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5441.2,
+      "end": 5473.71,
+      "text": "the arm bar from guard. Now we're looking at escaping Jujukutami from realistic sparring and competition settings positions in other words. Let's look at the rear mount position and our opponent decides he's no longer interested in strangling us perhaps time is getting tight he doesn't have time for a strangle or he's just a guy who favors arm bars one of his favorite moves and he decides to go from rear mount strangling position to rear mount arm bar position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13783481443414883,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5474.38,
+      "end": 5502.98,
+      "text": "from a situation where our training partner is in here behind us and he elects to switch off into a grip like so. Once they take their strangle arm from one side across to the other, it's pretty clear what's happening. He's no longer interested in strangling you, okay? To strangle me, he needs a strangle arm here over the shoulder. The minute he elects to go to this side, you know what's up. He wants an arm bar.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03150390509516001,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5502.98,
+      "end": 5530.9,
+      "text": "If he locks a Kimura and controls my arm, it's an easy thing for him. Take the foot across, then from here, bring your leg into place, use it as a crossface, and then convert into Jujukitami for the win. Okay, it's a very popular and very effective transition, one of the best in the sport. So, as I'm in here and he's working, presumably he has my wrist, from here, the second I feel him come over, we already know ahead of time what's going on.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1302309837030328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5530.9,
+      "end": 5558.34,
+      "text": "I know which one of his legs is going to be the cross-faced leg. It's going to be this one. I know that he has to get this foot to my hip and this one across the head. So all I'm going to do is put my hand up. I'm going to put my hand inside my own bicep, like a figure four. As Placido comes over, I'm going to catch it right here. Now, instead of grabbing my bicep, I'm going to grab my own wrist. As he converts to Judy Gutami,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07708333612730106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5558.34,
+      "end": 5592.16,
+      "text": "he finds to his horror that he has no cross-face leg. As he tries to push the cross-face leg into place, that grip will stop him in his tracks because you're holding the end of the lever. I don't grip down here somewhere. We don't control the end of the lever. I grip here. Okay. As he tries to force me into the juji, it's impossible. Okay. Now we're going to turn into our opponent to take away his angle. I'm going to bring my palm back towards myself. I'm going to push his cross-face leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07938507884260147,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5592.16,
+      "end": 5620.24,
+      "text": "And I'm going to elbow slip inside. Watch my right elbow go inside his hip by turning like so. He wants this kind of thing. I want my arm going the opposite way. So I turn out like so. Going to separate my arms. It's impossible. It's in the wrong place. Now I just slip the elbow inside. The second we get the elbow slip, I build to height.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06789434213368666,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5620.37,
+      "end": 5648.99,
+      "text": "As Placido goes to recover, he finds himself in situations where he can attack either leg. As we pass the foot across, you know what he wants to do. He wants to turn out. So our whole thing is get the whole blade of his foot right there on our chest. As he goes into a turn out, we can switch our legs across our training partner. We can come through and put our forehead down on the mat. From situations like this, wherever we go now,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07990408356827085,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5648.99,
+      "end": 5676.7,
+      "text": "you're in a position to follow him as he tries to race away from him just lock through and hold there's a danger now he might back step if that occurs make sure your belly down with the top shoulder ahead of the bottom shoulder so if he goes into a back step he'll break his own leg if you feel you're a little late for the back step it's important you follow over",
+      "source": "SPEECH",
+      "asr_logprob": -0.04494628771208227,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5676.7,
+      "end": 5711.28,
+      "text": "and get your knee and shoulder down to the mat, so your inside shoulder is down to the floor. If he goes after your feet, there's nothing for him to work with. You, on the other hand, have an excellent ability to finish him. So once again, we start off, rare mount situation. He currently has a grip associated with strangleholds. When I see the arm come across, no secret what he wants, I'm already positioning my hands.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07760682238303886,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5711.28,
+      "end": 5742.38,
+      "text": "I know this is going to be the cross-faced leg. As it comes over, I'm ready to catch it. Boom. There's the catch. Now I bring it through and I lock the figure of four. As he goes to finish me, very, very difficult. His leg's in a mechanically very weak position. Now I line up with him. I turn my hand back and put it over his shin. As he tries to separate my arms, almost impossible. Now I shut inside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.032902643586007446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5742.38,
+      "end": 5770.96,
+      "text": "I can stay in this position. I can attack either leg by shrimping out. I have a straight ashi on one side. If he denies me this leg, you have a cross ashi on the other side. Once we bring our feet into the cross ashi position, he's always going to want to turn out and away from the cross ashi. So we do a good job of controlling the blade of his foot in center chest position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07309674233832258,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5771.31,
+      "end": 5801.17,
+      "text": "He goes to turn out, finds it a difficult thing to resist. As I see him turning, we get opportunities to throw our legs over. Why is that safe? If I just put my foot over here, there's foot exposure, ankle exposure. He can go after me. If he goes to turn out, it's completely safe for me to throw my foot over the opposite side. He's facing the wrong way to heel hook me. That makes for a very safe transition to lock.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028813427480140534,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5801.17,
+      "end": 5834.46,
+      "text": "both of my shoelaces on his hip from here he wants this foot in front of me so as he goes to rotate his foot stays safe what i want is his foot behind me so we're always looking to build up and getting our head between his legs so as we rotate through we're in good position to attack from here he wants to be able to back step through and expose my elbows i want to prevent that by going belly down so when my",
+      "source": "SPEECH",
+      "asr_logprob": -0.05604619415395934,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5834.46,
+      "end": 5862.06,
+      "text": "top shoulders in front of my bottom shoulder if he ever goes to a back step he'll shred his own leg if i'm too late for that and i pass like a bit of a booboo and i want to turn and get my inside shoulder down to the floor that way when we're locked onto his hip when he tries to uh come forward and intercept my hands and get to my head do all those things that people do we're going to get very strong finishes down the mat",
+      "source": "SPEECH",
+      "asr_logprob": -0.07597257691074391,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5862.42,
+      "end": 5895.47,
+      "text": "So there you have it. An excellent way to not only get out of the position, but go into very strong counter-attacks after the escape. Now, we're looking at getting out of jiu-jitsu from realistic sparring and competition situations. These are the various positions of jiu-jitsu where jiu-jitsu is characteristically employed. We've looked at guard position. We've also looked at rear mount position. Now let's look at turtle position. From a situation where I'm in turtle,",
+      "source": "SPEECH",
+      "asr_logprob": -0.10600630897994436,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5895.47,
+      "end": 5925.63,
+      "text": "and my opponent is going after my right arm. From here, he's going to need his foot across as a hook, and he's going to need a second shin on the back of my head. From here, his intention is to roll me through. What are we going to do to defend ourselves? Our first thing as he goes to lock up on my arm is to take my endangered arm. It's my right arm that's endangered. I'm going to put it inside my own thigh. I don't want my arm getting extended out here. Okay, so it's important.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07278645491848389,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5925.63,
+      "end": 5951.66,
+      "text": "I prevent extension by putting my hand inside my own thigh. Now, from here, this foot that's going across my hip is the one which is most vulnerable to my reach. So I'm going to thumb post it, just like so. And from here, I'm going to start a small tripod action, which enables me to stuff his leg inside my legs. That already has begun to destroy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0872713446435405,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5951.66,
+      "end": 5980.86,
+      "text": "the Jujukitame position, which requires that my opponent keep his knees and hips close together. As a result, when my opponent goes to roll me through, I can safely go through on the roll, knowing full well that his position has been severely compromised. As we come up on the roll, I'm going to come all the way through and up to my knees. Even as his leg comes over my head now, it means very little. We can just come on up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07574219025671482,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5980.86,
+      "end": 6007.26,
+      "text": "and into a situation where the legs are far apart from each other even if he goes in for his cross face you're so in control of the bottom leg that even if he extended my arm out now you can easily turn the elbow in and get a simple elbow slip out now from that elbow slip you're in the perfect position to go into your counter attacks we're going to take our arm and hand pose just like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.05896139670820797,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6007.26,
+      "end": 6034.78,
+      "text": "i'm going to paddle my foot over my training partner's knee this plus it goes to recover position you're going to find yourself in the perfect situation to clamp your two knees and get that cross arshi in place from here we're always looking for center chest foot goes through as he tries to spin away from me you've got that excellent center chest control from here so many ways for us to act as he comes as he goes",
+      "source": "SPEECH",
+      "asr_logprob": -0.10012572010358174,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6034.78,
+      "end": 6063.97,
+      "text": "looking to spin away from us we're always looking to slow him down slow down that spinning turn the best way for me to do this is to put my elbow as an obstacle to the turn okay if my elbows are close to my body and he spins we both spin very readily but if i take my elbow and he goes to spin and i come up to an elbow it slows us down okay it's like a a log of wood",
+      "source": "SPEECH",
+      "asr_logprob": -0.03185614224137931,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6063.97,
+      "end": 6090.93,
+      "text": "that you've cut down a tree and it still has branches sticking out of it. It won't roll freely. Only when you cut the branches off will the log of wood roll freely. Your arms are like the branches on a tree. It won't roll, okay? When I bring everything in close, now you're like a de-limbed log which will roll readily. When I put my elbow out, it functions like a branch. It goes to roll and it slows everything down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0896503724674187,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6090.93,
+      "end": 6119.79,
+      "text": "And creates a great opportunity for us to put that foot in behind us and continue to roll through. Now the foot's behind us. So when we loft, it's great. Okay, very, very strong holding position. You can finish with the inside senkaku. But we know now that inside senkaku is a little weak when we're backside. Because my opponent can straighten the leg and push back into me. So we know our favorite finish from backside situations.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06568138132390287,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6119.79,
+      "end": 6153.2,
+      "text": "is to go inside outside. I've got one foot going to the inside, one foot going to the outside. Now I can push on the back of Placido's knee. So when he tries to drive into me, I can easily control the direction of his knee and go into some of our strongest finishes. Okay, once again, total situation. He's going after my right arm. First things first, defensive responsibility. I bring my hand inside my own thigh.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08021907216494846,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6153.2,
+      "end": 6182.13,
+      "text": "I won't give him an extended arm for free, okay? So I put my hand inside my own thigh. He gets my arm. My hand goes inside my own thigh. Second thing, I want his foot between my legs to reduce his overall juji effectiveness. So from here, I elevate, step, and lock. Now, as Pasida goes into the roll, you find yourself in a situation.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14164806600837482,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6182.13,
+      "end": 6212.24,
+      "text": "where it's hard for him to control you because you're controlling his bottom leg. He wants to come up and continue the roll but finds himself in a situation where the juji is severely compromised. It's very easy for us now to control both legs and then change the angle of our arm to withdraw out. If he stays in this position, back exposure, so what do you think he's going to do? He's going to put his hips on the floor and give us what we're looking for. Exposure of the leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07095170203935017,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6214.13,
+      "end": 6244.32,
+      "text": "From here, he wants to turn in this direction. So we want the blade of the foot right in place. I cast my legs to the inside Senkaku position. From here, the foot is in front of my chest. There's no heel hook from here. He wants to turn. Look how from these situations I put my elbow on the floor. It slows down his turn. Okay, it's like it makes it for an awkward roll, like a log of wood with branches on it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05586316725872095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6244.32,
+      "end": 6269.41,
+      "text": "difficult to roll along the floor. Now as we go and his roll is being slowed down, pulse it through and lock. Inside Senkaku is a great position if he's on his ass, not a great position if he's on his knees. As he pushes into me, he can compromise the inside Senkaku position. So I take inside Senkaku and convert it to a crisscross ashi.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1263626465617224,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6269.41,
+      "end": 6298.42,
+      "text": "or inside-outside, where one foot is in inside position, the other foot is in outside. It's kind of like a compromise between 50-50 and inside Senkaku. It has the virtues of both. It's an excellent position. From here, when he tries to push back into us, that 50-50 leg pushes on the back of his knee, makes it impossible. But the inside Senkaku leg means that if he goes to back step out, I can easily follow the movement and break him, okay? So there's a sense here in which you get the best of both worlds.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07099454246816181,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6298.42,
+      "end": 6307.57,
+      "text": "and that leads to some spectacular successes with leg lock follow-ups to a Jujukitami escape.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2990828856177952,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

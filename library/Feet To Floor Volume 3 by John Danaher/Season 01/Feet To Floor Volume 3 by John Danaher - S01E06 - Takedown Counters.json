@@ -1,0 +1,966 @@
+{
+  "video_file": "Feet To Floor Volume 3 by John Danaher - S01E06 - Takedown Counters.mp4",
+  "chapters": [
+    {
+      "title": "Takedown Counters - A philosophy of takedown counters",
+      "start": 0.0,
+      "end": 272.0
+    },
+    {
+      "title": "Understanding the Rules of Jiu Jitsu with Regards to Takedown Counters",
+      "start": 272.0,
+      "end": 670.0
+    },
+    {
+      "title": "Countering Upper Body Takedowns - Hip Check",
+      "start": 670.0,
+      "end": 1091.0
+    },
+    {
+      "title": "Hip check part 2",
+      "start": 1091.0,
+      "end": 1437.0
+    },
+    {
+      "title": "Hip check to strangle hold",
+      "start": 1437.0,
+      "end": 1685.0
+    },
+    {
+      "title": "Hip check to Armbar / juji gatame",
+      "start": 1685.0,
+      "end": 2039.0
+    },
+    {
+      "title": "Hip check to rear Ezekiel",
+      "start": 2039.0,
+      "end": 2373.0
+    },
+    {
+      "title": "Hip check into arm trap guard pull",
+      "start": 2373.0,
+      "end": 2961.132
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.98,
+      "end": 40.43,
+      "text": "We're entering what I think is one of the great exciting and uncharted areas of jiu-jitsu standing skills. This is the skill of countering takedowns. If you look at most jiu-jitsu instruction in the standing position, you're going to see it's a very limited look at a few standing takedowns. When guys say, hey guys, let's work some stand-up, they typically go in the corner, they practice a couple of takedowns, randomly selected, and then they...",
+      "source": "SPEECH",
+      "asr_logprob": -0.042588495575221236,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 40.46,
+      "end": 71.26,
+      "text": "go off and work the groundwork, which is the core of their class. That's sad, and it's not going to lead to much progress. The truth is, the statistics of international grappling, judo, wrestling, sambo, and jiu-jitsu are pretty clear. The majority of attempted takedowns in international competition on someone your own size and skill level result in failure.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1047628006662231,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 71.26,
+      "end": 95.68,
+      "text": "uh the rules of judo and wrestling favor taking risk because they know that most takedowns fail in competition the success rate of throws in international judo is less than 20 that means more than 80 of the time when you attempt to throw on someone roughly your own size and skill level you can expect to fail in judo the rules will protect you when you fail",
+      "source": "SPEECH",
+      "asr_logprob": -0.06182291726271311,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 95.68,
+      "end": 123.9,
+      "text": "The referee will intervene in a very short time period and come in and protect you, start you back up on the feet, and you resume what you're doing. In jiu-jitsu, no one's going to protect you. You've got to protect yourself. Because other things being equal, most takedowns will fail. Jiu-jitsu takes a very conservative approach to takedowns, and that's why a lot of people don't even do takedowns, they just pull guard, because there is this concern that you're going to get scored on. My point is...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03741939537345417,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 123.9,
+      "end": 150.93,
+      "text": "If you're roughly the same size and skill over your opponent and you know that most of his takedowns are going to fail statistically, this is a golden opportunity for you to score. Think about it. A takedown in jiu-jitsu only scores two points. If you stop your opponent's takedown and expose his back and get your hooks in, you score four points. You get double the score for countering a takedown than you could get by performing the takedown.",
+      "source": "SPEECH",
+      "asr_logprob": -0.038841392423184413,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 150.93,
+      "end": 180.11,
+      "text": "One of the biggest point scoring opportunities in Jiu Jitsu in the standing position is takedown counters. You get double the score, minimum. We're going to look at some strategies, you get more than double the score. The best way to score in the standing position in Jiu Jitsu isn't takedowns, it's takedown counters. It's much easier to counter a takedown than it is to actually perform a takedown. This is an area of study where if you get good at it, you can rack up a ton of points.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05354817643140753,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 180.11,
+      "end": 206.02,
+      "text": "on tough opponents far more than than they could get by trying to rack up points with takedowns on you this is a an uncharted part of jiu-jitsu which could be very very lucrative for you guys out there and i hardly ever see people even talking about this forget about practicing it okay so we can develop the skill of stopping a takedown and exposing your opponents back",
+      "source": "SPEECH",
+      "asr_logprob": -0.05840084802957229,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 206.02,
+      "end": 235.78,
+      "text": "you're going to get yourself in a position to score a ton of points and finish a lot of people with strangle holds. It doesn't take a rocket scientist to see that if I can use some of the methods that we'll be looking at to stop a takedown. You have a man come in a right versus right situation. I hit a simple hip check that we'll be looking at shortly. From situations like this, if I can stop my training partner's initial takedown and expose his back, not only do you have point scoring opportunities, you've got great strangle opportunities as well. And you can come around the corner.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08652490668727043,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 235.78,
+      "end": 264.85,
+      "text": "and get to your wins you can start finishing people from the standing position with takedown counters you can start scoring large numbers of points far larger than the number of points he can score with his takedown and statistically the figures are very clear you've got a higher chance of scoring with your takedown counters than he does with his takedowns other things being equal so this is an area of study that you guys have to take very seriously um don't neglect your takedown counters this is a",
+      "source": "SPEECH",
+      "asr_logprob": -0.02610426714930397,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 264.85,
+      "end": 296.91,
+      "text": "golden golden opportunity for you guys to get to rack up big scores get a lot of submissions it doesn't take a lot of skill okay guys we're going to talk about the notion of countering a takedown let's understand right from the start that takedown counters provide one of the clearest opportunities for us to score and dominate the standing position okay most of the time when we focus on the standing position we look at proactive scoring where you attack the other guy",
+      "source": "SPEECH",
+      "asr_logprob": -0.03484786333222138,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 296.91,
+      "end": 322.37,
+      "text": "a takedown, a submission attempt, some kind of proactive guard pull or what have you. But in truth, half of your opportunities to score are going to come from the other guy trying to take you down. Let's be honest, every time you attempt to take down on him, if he's the same level as you, he's probably going to be trying to take you down as well. So these represent a very significant part of the standing position and your ability to score.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03960937410593033,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 322.37,
+      "end": 349.71,
+      "text": "If you go one for one on takedown attempts and you can score off your takedown and you can also know how to score off his failed takedown, you're going to score a lot of points. But if you don't try to score off his failed takedowns, you're missing a significant number of opportunities. So we need to train our ability to stop a takedown and get to a score. But there's a few things you've got to know right from the start.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0197155075147748,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 349.71,
+      "end": 378.22,
+      "text": "I've said to you on multiple occasions that the sport of judo is significantly different from other grappling styles, such as judo and wrestling. The rules are significantly different, okay? And this affects how we behave in the standing position. In the sport of wrestling, if Giancarlo goes for, say, a double leg tackle on me, goes in, and we sprawl successfully on our training partner, if I hit a go-behind on Giancarlo, I score takedown points.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06805889673817617,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 378.22,
+      "end": 407.76,
+      "text": "He attacked me and I counted with a simple sprawl. I went behind him. That's a score for me. In the sport of jiu-jitsu, that is not the case. Jiu-jitsu and wrestling have a significant difference in their scoring in this scenario. Again, if he initiates the takedown and I go behind him, I do not score. I have to initiate the takedown on him to get a score. So if we were standing,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05457147144445098,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 407.76,
+      "end": 435.86,
+      "text": "And let's say I hit a simple snap down on Giancarlo, okay? We were right versus right, like so. I managed to clip my training pad, get him out of balance, and snap him down to the mat, okay? From this situation, if I went behind Giancarlo, I would score, okay? Under the rules of Judo 2, that's a score because I initiated the take down with a snap. Interestingly, in the sport of Judo, that would score zero, okay? So you see how Judo 2 is different?",
+      "source": "SPEECH",
+      "asr_logprob": -0.14342948055674887,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 435.86,
+      "end": 464.53,
+      "text": "For reactive scoring, when he shoots on me and I score and go behind, that would be a score in wrestling that would score you zero in jiu-jitsu. If I snap him down to the mat and get behind him, that score has two points in jiu-jitsu and would score you zero in judo. This is one sense in which the sport of jiu-jitsu is radically different from other grappling sports. And you must take this into account in the sport of jiu-jitsu as you go to win matches, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.059772361358948825,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 464.53,
+      "end": 485.12,
+      "text": "So let's understand that if I employ a takedown defense, regardless of whether it's a tackle to my legs or a throw to the upper body, I don't get to score if I go behind him and he initiates the action, okay? So let's say, for example, Giancarlo went for a drop-san argument.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11762152891606092,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 485.12,
+      "end": 514.99,
+      "text": "one of the more popular takedown methods in the score report. So let's say because we're right versus right, he was using cross grip method. And from here, he dropped into Sanagi and I stepped outside. Okay. As a result, the drop sailor fails and I go behind my training partner like so. He initiated the action. So my go behind scores nothing. Okay. At this point, I'm not going to get a score until I actually continue the attack on the mat and say, for example, I got hooks in. Then I would score. Okay.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12939050177897304,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 514.99,
+      "end": 544.78,
+      "text": "so it's very important that we understand if the opponent initiates the action and we're defending his takedown you don't get to score by just going behind him you have to take the extra step and get your hooks in and get your score with the rear mount this is very important for you when it's competition time or sparring time in the gym understand what it means to score in the case of takedown counters it's not enough",
+      "source": "SPEECH",
+      "asr_logprob": -0.030670501905810704,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 545.01,
+      "end": 574.72,
+      "text": "Gene Carlos in here and he goes into his double leg tackle. I can't be satisfied with that initial sprawl of just going behind and thinking, oh, I got behind, I'm on top, I should score, right? Nope, you don't score anything, okay? It's not until you start pulling our opponent down and we get, say, for example, hooks in. Now you've scored, okay? You didn't score with a takedown, you scored with rear mount. So we need to condition our minds if we're going to score off",
+      "source": "SPEECH",
+      "asr_logprob": -0.09428418828890874,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 574.72,
+      "end": 604.61,
+      "text": "uh takedown defense we've got to condition our minds to score with position not with the takedown counter okay so takedown counters uh when he initiates the attack and i defend it are a scoring opportunity but it's not with the takedown per se it's with the positional scores usually rare mount that you score off the takedown defense please understand this guys it's very important for your development in the sport of jiu-jitsu",
+      "source": "SPEECH",
+      "asr_logprob": -0.055715458722491014,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 604.61,
+      "end": 630.99,
+      "text": "Please understand that when it comes to scoring of takedown defense, jiu-jitsu is radically different from both judo and wrestling. You typically stop the takedown and then you score with the position, usually the rear mount. And you must condition your mind to actively stop the takedown first and then go to your score. Get your hooks in. Don't just get behind you guys.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06296503126976036,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 630.99,
+      "end": 655.17,
+      "text": "stop this takedown and congratulate yourself you didn't score anything yet he initiated a takedown okay and as a result you must go and condition yourself to physically go in and get to that rear mounted position get your hooks in and get your score interestingly you actually scored twice as much for the rear mount as you for any takedown so it's a good thing okay so that's our first",
+      "source": "SPEECH",
+      "asr_logprob": -0.08043981628653443,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 655.17,
+      "end": 689.57,
+      "text": "element guys conditioning our mind it's not enough to stop the takedown stop the takedown and then go for the position on the floor usually the rear mount and that's how you're going to make yourself a winner out of takedown defense in the sport of jiu-jitsu okay guys if i asked you all um what's the single most common form of counter to any kind of leg tackle double leg tackle single leg tackle what have you you all know the answer sprawl okay um",
+      "source": "SPEECH",
+      "asr_logprob": -0.05353860312378874,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 689.57,
+      "end": 719.49,
+      "text": "nine times out of ten some variation of down block and sprawl is the reaction to uh any form of shot to my legs double leg single leg high crotch etc etc um you might be wondering is there a ubiquitous upper body defense which is kind of like the upper body equivalent of a sprawl for leg tackles the answer is yes it's the hip jack okay jen kawa let's come close to the camera okay um if we're",
+      "source": "SPEECH",
+      "asr_logprob": -0.09907279859532367,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 719.49,
+      "end": 745.31,
+      "text": "in a right versus right situation okay and giancarlo has some kind of grip on my sleeve like so and a power hand set if he goes for any kind of forward throw any kind of hip throw for example you see what he's doing he's drawing my body onto his toes he's bringing my head forward and he's pulling on my sleeve so that he's turning my shoulders and as a result my hips and shoulders are turning",
+      "source": "SPEECH",
+      "asr_logprob": -0.040771484417332846,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 745.31,
+      "end": 773.63,
+      "text": "If he used his right leg to sweep my legs away now, I would fly like a bird. Okay? What Giancarlo is doing is he's rotating my shoulders and hips in the direction of the throw. And his grip and his body movement is designed to do exactly that. So if we're here, Giancarlo, from right versus right situation, he takes a power hand on board. Then he takes a sleeve grip. His whole intention is to rotate my shoulders and turn them like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07137439609731286,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 773.63,
+      "end": 803.25,
+      "text": "And then from there, he can throw me in almost any fashion he wants in a forwards direction. And then as my body rotates under the pull of his upper body and the sweeping of his lower body, I fly into the throw. So his whole intention is for a right-handed throw against a right-handed opponent is to rotate my right hip forward and take me into this position here. And that's where it's so easy for him to throw me. If someone goes to throw you in this fashion, what do you think?",
+      "source": "SPEECH",
+      "asr_logprob": -0.06160407233128854,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 803.25,
+      "end": 829.62,
+      "text": "the first defensive reaction ought to be if he wants to rotate my hips and shoulders in the direction of the throw it stands to reason i want to rotate my hips and shoulders in the opposite direction okay if he wants my right hip and right shoulder to go forward like so then it stands to reason that what i want is the exact opposite i want to turn my left hip",
+      "source": "SPEECH",
+      "asr_logprob": -0.03937922342604882,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 829.62,
+      "end": 862.22,
+      "text": "forward and pull my right arm back. Now when he goes to throw me, you've checked his hip. Okay? So our whole thing when someone goes for a right hip throw is that. You want to come in and check the hip. Boom. Okay? If I don't check the hip, I flop. Okay? So for a right-handed throw, that's what I want. He wants my arm extended so my weight goes onto my toes. He wants my hip rotating.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08374999634921551,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 862.22,
+      "end": 893.22,
+      "text": "so that I fly into his throw. So my whole thing, when he goes for that right-handed throw, is to punch my hips forward and pull my arm back. In extreme cases, you'll even yank your arm out. If you can do that, then you've really shut down his ability to throw you. So when he comes in hard for a throw, that's what we want. We want everything going in the opposite direction. This is the upper body version of a sprawl. Just as when Giancarlo comes in for a double leg tackle,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07198183582379268,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 893.22,
+      "end": 924.42,
+      "text": "we want everything going down and away okay we go in with the hips and the legs go down and away he goes in for his double leg tackle we go boom and down and away we go for an upper body throw we come in with the hips and pull everything back okay this is a hip check now when you first learn a hip check it's like the first day you learn a sprawl okay you know wow that's that's so awesome i'm never going to get taken down again okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.06691918951092345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 924.42,
+      "end": 951.01,
+      "text": "Then just like you learned with the sprawl, that sprawl doesn't guarantee that you're going to stop a takedown. Okay? Giancarlo knows what he's doing in the double leg. He comes in tight. We hit that initial sprawl. Then he ducks underneath my arm. He's like, oh my God. He turned the sprawl against me. Okay? Because he knows what he's doing. He can go from, he can wrestle in chains from move to move to move and stop the initial lines of resistance. So too with hip checks. Okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.1257161443432172,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 951.01,
+      "end": 977.57,
+      "text": "he if he's smart he can use my hip check against me he could fake the forward throw and then step behind me so that as i come forward with my hips now he throws me backwards okay so if we go in fast motion i go in he goes right hip check and he sits behind me and now throws me in a backwards direction and he uses the hip check against me because he's at a more advanced level the same way a good wrestler will use the defensive sprawl",
+      "source": "SPEECH",
+      "asr_logprob": -0.08577474121314783,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 977.57,
+      "end": 1005.39,
+      "text": "uh against the defender and get to the takedown so don't think it's a magic bullet which is going to stop everything okay it's one line of defense against an initial attack in a forwards throw okay think of it like that but it's a good initial line of defense there's one you must know so we're going to start right versus right our training partner comes out and we work from a position like so he gets his second grip on he comes explosively into his throne",
+      "source": "SPEECH",
+      "asr_logprob": -0.05201690153655957,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1005.39,
+      "end": 1034.94,
+      "text": "And we come explosively in with the hips, pulling everything back. He goes, throw me now. It's not easy. And then as he goes to recover his position and go back into his stance, you're going to get opportunities to counterattack. Okay? Different ways to do this. So every time we see an opponent come in on that throw, we come in and hip check. Boom. He goes to recover. And we knock him down in any way he wish. Okay? He can tackle the legs and pick up his legs. He can do all kinds of things. Okay? He comes in for a...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07983398326905444,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1034.94,
+      "end": 1065.14,
+      "text": "Hard hit throw. Stop it. Now from opportunities like this, there's ways for us to get into our chain tightness, legs, up to the man. There's all kinds of things you can do. Okay? But it all starts with a good strong hip check. So he's here. We're right versus right situation. I feel him come in hard on the throw. And we hip check. Okay? He tries to power me over with a throw. It's not easy. Okay? And from situations like this, not hard thrust, you start attacking him with counter attacks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.16980887937151695,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1065.14,
+      "end": 1097.68,
+      "text": "Usually the counter attacks involve some kind of attack on his feet. They can also involve a strong lift over the top. They're all excellent methods of working. But they all have the same beginning. Right versus right situation. We're in here. I see him come in hard on his initial throw. We catch our man and put him out of balance. So this is your first line of defense. The hip check. We're looking at the idea of defending.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07746710432203192,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1097.68,
+      "end": 1127.49,
+      "text": "upper body takedowns. A big part of this is the notion of hip checking. Let's understand that when someone goes to throw us with an upper body throw, there's a certain set of prerequisites that they need in order to get a successful throw. Once you understand what these are, you can prevent them from happening. Once we've stopped the throw, we want to go into counter offense. Let's look at these details now of how to stop the throw and then go into counter offense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.032868304422923496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1127.49,
+      "end": 1151.36,
+      "text": "Okay, first, let's understand what Giancarlo needs to throw me. From right versus right situation, he needs to be able to take his hips lower than my hips and penetrate his hips across in front of mine. If he can do this, then from here he can draw my shoulder forward and get my shoulder rotating. And it's from situations like this that he can easily throw me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04241415747889766,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1151.36,
+      "end": 1181.07,
+      "text": "Can you see, guys, that essentially what Giancarlo wants to do is to force me into a forward roll position. Just as when you go into a forward roll, your weight goes onto your toes, your shoulder rotates through, and you get taken forward into a rolling position. That's essentially what a forward throw is. It's a forced forward roll. So when Giancarlo controls me here, he pulls my shoulder and rotates it. He's forcing me into that forward roll. I want the exact opposite.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0355063380568095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1181.07,
+      "end": 1213.82,
+      "text": "He wants his right hip to beat my right hip. Then he can throw me. So I want to meet his right hip with my left hip. Like so. He wants my shoulder to rotate forward. So I want my shoulder to go the opposite way. He wants his hips lower than my hips. Then he can lift me. I want my hips lower than his. So when he goes to lift, very, very difficult. Then when I tear my arm away,",
+      "source": "SPEECH",
+      "asr_logprob": -0.023010253498796374,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1213.82,
+      "end": 1243.22,
+      "text": "and he commits hard to the throw, it's very easy to put him down to the floor. I want to go immediately to a knee pinch. So if he goes to move along the mat, I'm connected to him at the hips. And from situations like this, it's very easy for me to throw a hook in across my training partner's body. So my foot emerges on the other side. Let's show that from the other side here. So when I first start off, we go in on that knee pinch.",
+      "source": "SPEECH",
+      "asr_logprob": -0.053891783166262835,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1243.22,
+      "end": 1271.6,
+      "text": "I take my foot and it goes through and across to the other side. And this will set up many of the submission hold counters that we'll use to counter a takedown. So once again, step number one, stop the takedown. Step number two, counter with some kind of effective submission hold or positional attack. So again, what does he need? He needs my hips back. If he can get my hips back, he can penetrate with the hips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01956114530259249,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1271.6,
+      "end": 1305.31,
+      "text": "He can get his hips lower than mine. He can get my shoulder rotating. I need the exact opposite. When we come out right versus right, I want to meet his right hip with my left and tear away my arm. Once we get the tear away, we throw into the empty space. The harder he commits to the throw, the easier it is to put him down to the mat. Immediately, I score like so. Now from this position, I go through and across.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01989622786641121,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1305.31,
+      "end": 1337.04,
+      "text": "and we end up in this perfect attacking position ready to go on the attack so one more time step number one stop the takedown with the hips the hip check functions for the upper body the way a sprawl does for lower body attacks i meet his hips with my hips there's going to be a wrestle here for the take down the more he commits and commits and commits to the floor the easier it becomes",
+      "source": "SPEECH",
+      "asr_logprob": -0.04136859858969608,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1337.04,
+      "end": 1368.94,
+      "text": "put him down to the mat realistically guys coming back up it's not going to be like this it's not going to be he comes in and you just kind of put him down to the mat it's going to be a hard contest he's a strong kid he's a world champion okay when he comes in on me here it's going to be your hips meeting his he's going to try hard for the throw there's going to be work here we put him down and we go straight into work from here you're connected through those two hip knees pinching around",
+      "source": "SPEECH",
+      "asr_logprob": -0.05626370607499491,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1368.94,
+      "end": 1399.14,
+      "text": "we're in the perfect position now to throw a first hook in from this position we're ready to go for all of our tacks we'll be looking at shortly this is the notion of the hip check once you get the hip check down and you get used to the idea of wrestling this critical position where he enters the hips and i meet his right hip with my left hip he goes in and i pull the arm short if he pulls the arm he rotates my shoulder and that's when he throws me",
+      "source": "SPEECH",
+      "asr_logprob": -0.04679764999021398,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1399.14,
+      "end": 1429.97,
+      "text": "so our whole thing is hip shoulder hips low so he comes in now the harder he fights to throw me the easier it becomes to throw him into the space and that's where we immediately pinch and connect to our opponent's body okay so those are the key elements behind a good hip check now it's up to us to take this opportunity to attack our opponent his failed throw",
+      "source": "SPEECH",
+      "asr_logprob": -0.06010416805744171,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1429.97,
+      "end": 1462.74,
+      "text": "results in back exposure and that's going to let us go right into our counter offense that we'll look at very very soon okay the hip check is the fundamental body movement that resists most forms of upper body throws essentially what it does is it creates the polar opposite of what he needs in order to throw me in order to throw me he has to be able to force me into a rolling position where my arm gets taken forward my weight goes onto my toes and my body rotates into the throat",
+      "source": "SPEECH",
+      "asr_logprob": -0.03641887641314304,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1462.74,
+      "end": 1493.14,
+      "text": "so we need the exact opposite he needs to get under my hips so i need my hips low my belt should be lower than his belt he needs my arm coming forward and around to rotate my shoulders so i want my arm pulling back he needs space to bring the hips in so i meet his hip with my hip so there's no space and as a result we create a situation where as he comes in for his throw when the more he commits to the throw the harder it becomes for him to work",
+      "source": "SPEECH",
+      "asr_logprob": -0.03375000100582838,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1493.14,
+      "end": 1519.63,
+      "text": "okay and as he fights and fights he gets more and more out of balance his weight goes on to his toes and it's an easy thing now to throw into the open space and put him down to the man and then connect straight to him okay now once you do this you're going to create back exposure and as you guys well know from everything we've done so far together back exposure is a terrible thing for him and a great thing for you so let's look at how we can turn this",
+      "source": "SPEECH",
+      "asr_logprob": -0.05246093787252903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1519.76,
+      "end": 1550.93,
+      "text": "counter offense into a good stranglehold okay he comes out right versus right as we play this position I see him come in hard for his throw and from here the more he fights the easier it becomes to put him down our first thing is to connect at the knees second thing is to go through behind the arm and lock up an initial strangulation grip from here I'm gonna",
+      "source": "SPEECH",
+      "asr_logprob": -0.07442434465414599,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1550.93,
+      "end": 1580.34,
+      "text": "maximize the space between elbow and knee. He wants to close that space. I want to pull and open it so I can take my foot and go across my training partner's stomach. My second hand goes through underneath and we're in the perfect position now to roll on through and create a beautiful roll with our foot going over our training partner's bicep and into a successful strangle. Now, sometimes you will roll your opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06131495786516854,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1580.34,
+      "end": 1607.54,
+      "text": "Other times, he will base out on the floor and you will have to strangle from a prone situation. Let's have a look at that now. Right versus right situation. He comes out and enters the throw. From here, I take him into the empty space as he wrestles the position and we're bracing, bracing, and we send him down and expose his back. I go through, I focus on my grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05842013785408603,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1607.54,
+      "end": 1631.98,
+      "text": "I get that space, and as a result, we're able to bring our foot across our man. From this position, I see him going head down towards the floor. We're going to pass our second foot over our training partner's bicep. As he tries to move away from us now, we just strangle from top position. So whether we go prone finish or supine finish, it doesn't really matter.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0816317502070557,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1631.98,
+      "end": 1661.3,
+      "text": "The main thing is we hook over our training partner's arm and get to a T position across our opponent's body and create a really strong finishing strangle position. So once again, we start off in front of our training partner. This is the right situation. I see him coming hard for the throw and there's that position we're looking for. My hip's lower than his. As he fights and fights for the strangle hold, we throw him into the open space. As soon as we see him go down, we go in and catch.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05278622682115673,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1661.3,
+      "end": 1694.24,
+      "text": "we get our first grip on our training partner like so now the foot goes through our training partner and from this position it's a relatively simple thing for us it's not that rolling action it sends our man through we get the foot over the bicep and scrangle for the finish it's a beautiful way to turn the hip check from a defensive move into a counter offense move now we're looking at the idea of a hip check and something i should be emphasizing to you guys is the importance of",
+      "source": "SPEECH",
+      "asr_logprob": -0.04679764999021398,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1694.24,
+      "end": 1718.83,
+      "text": "exposing your opponent's far hip whenever someone comes in for a forward throw you don't have to do this but it really does help a lot when someone comes in i want to do this i want to catch the hip okay it's that which helps ground me it gets my hips lower than his if i stay on the sleeves that's when it's quite easy for my opponent to rotate me in this position okay so i",
+      "source": "SPEECH",
+      "asr_logprob": -0.04373604999411674,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1718.83,
+      "end": 1745.04,
+      "text": "um guys there's a natural tendency that we all have once we get a grip is to stay with the grip you know you're holding tight you're like that mountain climber on the on the side of the cliff who once he gets a grip he's reluctant to let go but in order to climb you've got to let go of each grip and keep working your way up when you go to grip people don't be afraid to relinquish grips okay this grip is useful for initially shutting down my opponent's power arm so when he goes to rotate",
+      "source": "SPEECH",
+      "asr_logprob": -0.0309332770605882,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1745.04,
+      "end": 1775.07,
+      "text": "if i control the power arm and keep his elbow in close to his body when he goes to rotate it's difficult but if i feel he's beating me here go to the hip okay now from here we know what's next he's going to try and finish everything here so we're going to pull the elbow back and we're going to take him using this hip grip forward and down to the floor okay now we know what our riding position is two knees pinched around our training partner",
+      "source": "SPEECH",
+      "asr_logprob": -0.04085618474197631,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1775.07,
+      "end": 1804.62,
+      "text": "In the previous move, we went in here to the column. This time, we're going to go behind the column and lock in just like so. Again, we expose our foot going across our training partner like so. And then we put a hand down on the floor and we come in elbow to elbow. From this position, we take our shin across. Look tight, buddy. We take our shin across our training partner and fight to get our hip down to the floor into this good attacking position. Now, he will probably be locking his hands.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04376382848857779,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1804.62,
+      "end": 1835.3,
+      "text": "doing all those defensive things that people like to do here. We've got a shin on the back of his head that forces him into a forward roll. We get a hold of our training partners near a leg and we start bringing this man around the corner, lifting him through and creating a situation where we can easily pass the leg over the head and get into a strong flexion position. So once again, we have an opponent in front of us. We come out right versus right situation as we play this game and I see him come in. I meet his...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0773097831269969,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1835.3,
+      "end": 1865.2,
+      "text": "with my hip and i connect his hips to mine through that tight waist grip now he wants to pull my arm forward okay we want to pull back on our arm just like so even if he keeps the grip i can't let him pull the elbow forward so pull i connect my elbow to my own head even if i can't break the grip just stay with your elbow here if the arm gets extended that's when you've got problems okay go to extend okay the harder he commits to the throw the easier it becomes",
+      "source": "SPEECH",
+      "asr_logprob": -0.04668537585191356,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1865.2,
+      "end": 1892.0,
+      "text": "to put him down to the floor now immediately we go in on our training partner i put my hand down to the man and my elbow comes in on his elbow from here if his head is on the floor put your on top of it if the head is up put your leg in front rotate through from here we grip a hold of our training partner's leg we bring his knee towards us and lift him up high",
+      "source": "SPEECH",
+      "asr_logprob": -0.0498399834137365,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1892.0,
+      "end": 1924.14,
+      "text": "From this position, it's a simple thing to expose our training partner to the Judy Gutami in a strong finishing position. Again, it's a very simple and effective way to take a skill that you guys work every day down on the floor and transfer it to the standing position. Guys, remember something very simple. Every time you attempt to take down on an opponent and you're both interested in throwing each other, it's pretty reasonable to expect for every time you try, he's probably going to try himself.",
+      "source": "SPEECH",
+      "asr_logprob": -0.052529763040088474,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1924.14,
+      "end": 1954.11,
+      "text": "If you learn to attack your opponent off your takedowns and attack off his takedowns, you're going to double your attacking opportunities in the course of any given match. If you only learn to attack off your takedown attempts, you're only going to learn to attack off 50% of the takedowns of the match in total. But if you attack off your takedowns and his takedowns, you're going to double your numbers and percentages overnight without spending much more energy than you're already using before.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01581345898867176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1954.11,
+      "end": 1983.5,
+      "text": "So every time your opponent goes to attack you with a takedown, see it for what it is. It's an opportunity to win. Dan Gable was once famous for saying, every time he shoots on an opponent, he scores. And every time his opponent shot on him, he would score. So in other words, he would look at his opponent's shot on him, not as something to be afraid of, something to defend, but as an opportunity to attack. That's exactly the spirit you should adopt with your opponent's upper body takedowns. Don't just be that guy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.015947896161026532,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1984.43,
+      "end": 2018.64,
+      "text": "who when someone comes in to attack them, just runs away. Okay, yeah, you did stop the attack, that's good, but you didn't get anything out of it. Be the guy who when someone comes in to attack, uses that as an opportunity to attack him. Now, with the match just a few seconds old, you're right on someone's back. You're in the perfect position now to start throwing legs in, to start going in elbow to elbow on your training partner.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05817248862163693,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2018.64,
+      "end": 2049.44,
+      "text": "and then from here rotating through getting into your beauty tummy and you're attacking opportunities seen in this light when you see every time your opponents attempt to attack you with a takedown there's an opportunity to counter attack them you're going to suddenly find you double your offense's chance your offensive chances in every match you're in now guys we're trying to change your mindset to identify your opponent's attacks on you",
+      "source": "SPEECH",
+      "asr_logprob": -0.09704442717224719,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2049.44,
+      "end": 2076.78,
+      "text": "it's an opportunity to attack them. In this way, you're going to double the number of offensive opportunities that you get in any given match. So we know that if our opponent comes in for any kind of upper body throw, he's looking to take us onto our toes and take us into a situation where he can throw successfully by getting his hips under our hips, rotating my body and forcing me into a forward roll. We're looking to create the exact opposite. Every time he comes in, I want to present my left to his right hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03403276996274965,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2076.78,
+      "end": 2106.38,
+      "text": "I want to sink my weight and I want to control his far hip just like so. As he tries to extend my arm, I want to contract my arm. And the harder he goes to commit to the throw now, the more his head comes down out of position. We maintain our position, his position breaks. Now we're in the perfect situation to throw him into the open space. And as a result, his posture breaks and we go straight into a good attacking opportunity. Now this time, one of my favorites, we stay behind our training partner's two arms.",
+      "source": "SPEECH",
+      "asr_logprob": -0.024756277091482766,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2106.38,
+      "end": 2135.26,
+      "text": "You don't even focus so much on getting your hooks in. All we're going to do is come up and get a good grip here on our training partner like so. When he goes to move away from us, it's a very difficult thing. You put the hand inside the thigh and you get this good strong grip on your opponent like so. From situations like this, it's relatively easy for us to bring the back of our hand to our training partner's neck and then from here, feed the hand across and go into the powerful rear Ezekiel strangle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02059962574997519,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2135.26,
+      "end": 2164.91,
+      "text": "From situations like this, we move across our training partner's body. We start going through by our man and getting hooks in, just like so. Now from here, when he tries to pull away and defend himself, we just focus on straightening the arms out, and we get a shocking and strong strangle right from the back. Now, why do I believe this one so much? Take it to a position, buddy. If I go over my opponent's arms, like so, even if I have a hook in going across my training partner's body,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09252717546794725,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2165.68,
+      "end": 2193.55,
+      "text": "If I start going over arms and my opponent starts posturing up on me, you start to lose stability. Now, if you get your opponent's head down, that's not a problem. But there's going to be days when a guy springs up from the floor, you've got an explosive, powerful opponent who knows how to defend himself. It's not easy to get these basic moves. But if I go behind my training partner's two arms, and I get that good high lapel grip and a hand inside the thigh.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07239105203829774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2193.55,
+      "end": 2220.35,
+      "text": "this gives us an excellent initial riding position that puts both of our arms behind his arms so let's say for example he went up with his knees off the floor you can easily break him down to the mat and stay in excellent control okay as he recovers back up the turtle position you're still in this excellent riding position now from here we go through and we get a hold of the sleeve just like so bringing my elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.05482536834828994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2220.35,
+      "end": 2249.7,
+      "text": "over his car and we're locked on with something almost like a seat belt now as the strangle hand goes in you've got the beginnings of a strangle before the hooks even arrive i've got the strangle on his right hand side and i just throw my body across to the opposite side when he goes to twist down you have something like a seat belt locked with your kimono now as we throw everything over the top he goes to resist pull away we stretch out and strangle",
+      "source": "SPEECH",
+      "asr_logprob": -0.042131695022084276,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2249.7,
+      "end": 2273.97,
+      "text": "This move, the rare Ezekiel, gives you a huge advantage. You stay behind both of your opponent's arms. This creates a very stable riding platform, much more stable than the traditional juji and sliding collar strangle entries. That's its principal advantage. It's very, very good when you've got a tough, explosive opponent who's trying to scramble out of the takedown you've created. So one more time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06567651098901099,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2275.06,
+      "end": 2305.86,
+      "text": "We have a skilled opponent, right versus right situation. And I ascertain right from the start, this guy's looking to throw me. How do I know that? Because he's trying to grip up two grips on like so, and he's trying to turn my shoulders. Anytime someone's trying to turn your shoulders, you know what their intention is. They want to throw you this way. If he can do it, I'm going to fly in this position. Okay? So as soon as I see this kind of thing going on, that's how we meet him. Left hip to right hip. The harder he commits to the throw now,",
+      "source": "SPEECH",
+      "asr_logprob": -0.058476267564565615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2305.86,
+      "end": 2335.36,
+      "text": "The more the head comes down, the more we just sink our body weight. And now we just take him into the open space. And we get that initial exposure that we're looking for. Because I'm behind my training partner's two arms, it's very hard for him to shake me off. Now I punch through. I bring the back of my hand to his neck. I put my second hand in the thigh. I get my initial grips. When he tries to move away from us, you've got an excellent riding position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02766335259445689,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2335.36,
+      "end": 2365.07,
+      "text": "You can really stay on this guy and cause a lot of problems for him. Now, we go over the top and we get our first grip, locking up like so. Now, as he tries to move away from us, we run across to the other side of the body. We walk through, we get legs in place and strangle out for the finish. A really practical way to use the security of working behind two arms off that scramble after the failed takedown.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0884627490633666,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2365.07,
+      "end": 2395.34,
+      "text": "And another excellent way for you guys to start scoring when your opponent fails with his takedown and you go do counter offense. Now, we're looking at this philosophy that takedown counters are one of the great scoring opportunities in the sport of jiu-jitsu, which is completely underexploited by the jiu-jitsu community. You can literally get chances to double or even triple the scores of takedowns through...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0483450956882969,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2395.34,
+      "end": 2423.71,
+      "text": "through takedown counters remember guys it's a lot easier to stop someone else scoring on you with the takedown than it is to take them down so very often a good strategy against someone who is trying to take you down is to let them come on to you with their takedown counter it and then score off their failure remember the takedown itself only scores two points but if you can get your hooks in and take back that's four points double what they score and there's another strategy you can use too",
+      "source": "SPEECH",
+      "asr_logprob": -0.02356647935537797,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2423.71,
+      "end": 2451.71,
+      "text": "where you actually score nine points on your opponent. Let's have a look at that now. Essentially what we're going to do now, guys, is we're going to use the same hip check that we've been looking at. This occurs against any kind of forward throw. We're right versus right situation with our training partner. We know that he's looking to get our body into a throwing position. So we want to do the exact opposite. I want to come in hip to hip with my hips lower than his. I want to brace against his throat and capture the far hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04358723998690645,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2451.71,
+      "end": 2480.19,
+      "text": "I want to take my arm back to myself. So when he tries to go into the throw, it's very, very difficult. The more he commits to the throw, the more his stance breaks, and I throw him to the open side, and as a result, he goes down to the mat. Now, normally from here, guys, in jiu-jitsu, we put our hooks in, and we get into our favorite strangle position. That's great. It's an effective strategy. It's the one I encourage you to use most of the time. It scores four points, and it puts you in the number one finishing position of the sport.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03407276612128655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2480.19,
+      "end": 2509.78,
+      "text": "But what if you're down by more than four points? And time is running low and we've got to score more than four, okay? In these situations, you might want to do something like this. We're going to come around the corner. I'm going to take a grip on my training partner's collar and belt. So I have collar and belt. I'm going to just turn around here. I'm going to take my foot and I'm going to spear my foot inside my training partner's hip. I'm going to sit.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05639648537284562,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2509.78,
+      "end": 2536.85,
+      "text": "down over my training partner's forearm and I'm going to pull guard on my training partner. But when I pull guard, I capture an arm trap on Giancarlo's right hand side. So when I pull guard, look what happens to Giancarlo's right arm. It gets caught inside my elbow. When he tries to pull that arm out, it's stuck. The more he tries to pull up and play guard with me, the more that arm gets stuck in by my arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04691367618518301,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2536.85,
+      "end": 2565.9,
+      "text": "So I've pulled guard under his turtle position. When Giancarlo tries to resist a sweep, he has no means to base out in his right front corner because that arm is trapped. His only hope is with his feet, but I take his hips higher than his head and elevate him up. So when he reaches for the floor, he can't make it. He tries to use his right arm for base. It's trapped. So he has no ability to stop my sumageshi on his right-hand side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04954001077703227,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2566.54,
+      "end": 2595.98,
+      "text": "And as a result, we get a clean sweep. What have I just scored, guys? Two points for the sweep. I pulled guard and I swept him. So we're two zip up. Now, not only we two zip up, we're in his half guard. I come up and do a fairly standard half guard pass. I put my foot in. I bring my body across. I get how much? Three points for the guard pass. Then I knee drive.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04866868797309545,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2597.39,
+      "end": 2626.27,
+      "text": "Four points for the mount. So I get seven points for the pass and mount, two points for the sweep. You just scored nine points in a very short period of time. Okay? You can use this strategy to really get some powerful, powerful scores. That's more than four times what you would have scored for a simple takedown. Okay? So let's have a roll of this again. My training partner comes in. This is right situation.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07725232348163077,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2626.27,
+      "end": 2656.85,
+      "text": "From here, we meet his takedown with the hip check. Off the hip check, we take everything down towards the floor. From this position, we're looking to get here and belt. I come around and I pass my foot inside as a hook. That becomes my butterfly hook. Now I trap my training partner's arm. As I come in close to my training partner, I pull guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04278049851397434,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2657.39,
+      "end": 2688.69,
+      "text": "Just pull him right onto your lap. From here, he tries to pull his arm out. It's impossible. He can only base out with his feet. So I take his feet up off the mat. He tries to reach for the floor. Can't make it. Now, sumageshi lift. When I come over, I make sure my knee is not trapped in half guard. So when he locks, he locks around my ankle. From here, we know what to do. We come out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.058894230625950374,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2688.69,
+      "end": 2717.84,
+      "text": "And pass. Three points for the pass. Four points for the mount. Okay. That's a massive score in a very short period of time with very little risk. Who would have thought you could score so many points with a guard pull? Essentially what we're doing here guys is we're combining a takedown defense with a guard pull that loads everything in your favor. You're pulling directly to a sweep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07104779552010929,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2717.84,
+      "end": 2750.05,
+      "text": "let's have a quick look at the fine mechanical details behind this method of pulling gun we'll come close to the camera okay first things first grip i need the belt and i grip in here okay almost like we were going to perform a strangle but because we're not strangling my grip doesn't have to be so good i don't have to get all the way up and cover the carotid arteries any old grip will do okay now i come in and i take my butterfly hook now i cover",
+      "source": "SPEECH",
+      "asr_logprob": -0.03134574003371538,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2750.05,
+      "end": 2783.33,
+      "text": "my training partner's arm. So we've effectively tracked the arm. Giancarlo, we'll take this over. Now, my hand transmits from Carla and grabs the cloth right here. So we're in close. Giancarlo, make a strong, resistant body. Now, as he tries to pull away from me, I pull guard and I pull him right onto my chest and body like so. Okay, now I just pull him in close. I use the belt to bring him ear to ear.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1041666655313401,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2783.33,
+      "end": 2813.01,
+      "text": "and I lock an underhook. When he tries to pull away from me, good luck. The underhook and belt make it very, very difficult. Now I take him up off the floor. He tries to reach for the mat. He has no contact with the mat. And so the sumageshi, because he has no ability to base out, is very, very successful. When he tries to lock half guard, it's so difficult. So many ways for us now to go in and start passing. Off that pass.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05845298571092589,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2813.39,
+      "end": 2843.71,
+      "text": "We slide down into the mounted position using any one of the guard passes that we looked at in earlier volumes of go further, faster, et cetera, et cetera. If you use this strategy, guys, you're going to score a bucket load of points in a very short period of time, put you in the mounted position from where you can go into your strangles, et cetera, et cetera. It's a beautiful alternative to taking the back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05354109896427911,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2843.71,
+      "end": 2866.24,
+      "text": "Fellas, I'm not going to lie to you. I put a heavy, heavy emphasis on my students on always pursuing the back relentlessly. But if you're ever in a situation where the back is not enough, you need more points than just scoring the back, and perhaps you've tried finishing from the back and he has very good strangle defense from the back, this might be a nice alternative for you. It really enables you to use pulling guard as an offensive strategy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028172347958039756,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2866.24,
+      "end": 2893.36,
+      "text": "You're not just pulling guard per se, you're pulling guard with your opponent's arm trapped, which loads everything in your favor and gives you an easy sweep. The sweep gives you an easy half guard pass, and the half guard pass gives you the mounted position. So as I said, you rack up a huge number of points at very low risk, and this transforms pulling guard into a very offensive part of your game. Starts with defense, with the hip check.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06523840206185567,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2894.06,
+      "end": 2923.23,
+      "text": "Right versus right situation. My opponent's interested in taking down with an upper body throw. We come in. I see him come in for his throw. We block it. From here, we take him down to the mat. Immediately, we go in and get our first grip. Off that grip, we come around the corner, place the butterfly hook, pull him in, transfer our grips in like so. At this point, you're essentially pulling guard underneath him. As we pull him onto us, we bring him up nice and high.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08847128432076257,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2923.23,
+      "end": 2951.49,
+      "text": "We lock in close. He tries to resist the sweep. Very, very difficult. You get a nice turnover. From here, he tries to hold me in half down. All he has is my foot. We use any one of the methods of passing that we favor. Then we go across into the mounted position. What are you now? You're nine points richer than you were a few seconds ago. You've amassed a huge number of points at very little risk in a very short time frame.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11415351883878985,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2951.49,
+      "end": 2960.14,
+      "text": "As I said, this is a very, very viable alternative to going after the back off a successful blocking of your opponent's takedown.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05361328013241291,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

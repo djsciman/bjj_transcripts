@@ -1,0 +1,1497 @@
+{
+  "video_file": "Leg Locks by John Danaher - S01E05 - Leg Locks - Enter the System.mp4",
+  "chapters": [
+    {
+      "title": "introduction",
+      "start": 0.0,
+      "end": 851.0
+    },
+    {
+      "title": "similarities & differences of straight nd cross ashi",
+      "start": 851.0,
+      "end": 1084.0
+    },
+    {
+      "title": "primary & secondary leg",
+      "start": 1084.0,
+      "end": 1178.0
+    },
+    {
+      "title": "double & single Leg approaches",
+      "start": 1178.0,
+      "end": 1315.0
+    },
+    {
+      "title": "turnout problem",
+      "start": 1315.0,
+      "end": 1588.0
+    },
+    {
+      "title": "double leg approach - ankle lace ashi",
+      "start": 1588.0,
+      "end": 1818.0
+    },
+    {
+      "title": "release problem",
+      "start": 1818.0,
+      "end": 1929.0
+    },
+    {
+      "title": "managing the release",
+      "start": 1929.0,
+      "end": 2206.0
+    },
+    {
+      "title": "alternative achilles grip",
+      "start": 2206.0,
+      "end": 2498.0
+    },
+    {
+      "title": "double heel hook attack",
+      "start": 2498.0,
+      "end": 2706.0
+    },
+    {
+      "title": "lace leg (creating dilemma)",
+      "start": 2706.0,
+      "end": 2879.0
+    },
+    {
+      "title": "splitter hand",
+      "start": 2879.0,
+      "end": 3230.0
+    },
+    {
+      "title": "elbow slicer",
+      "start": 3230.0,
+      "end": 3437.0
+    },
+    {
+      "title": "over under method",
+      "start": 3437.0,
+      "end": 3721.0
+    },
+    {
+      "title": "double elbow",
+      "start": 3721.0,
+      "end": 3861.0
+    },
+    {
+      "title": "double cross method",
+      "start": 3861.0,
+      "end": 4066.0
+    },
+    {
+      "title": "controlling shared spiral",
+      "start": 4066.0,
+      "end": 4548.14
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.5,
+      "end": 34.3,
+      "text": "we looked at the straight ashigurami system in considerable detail it's time now for us to switch our attention into the cross ashigurami system it's my belief that the cross ashigurami system is probably the single most powerful and most controlling of all the leg lock options that we have in all of jiu jitsu let's understand exactly what the position is and start to understand not only",
+      "source": "SPEECH",
+      "asr_logprob": -0.08174886796847884,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 34.3,
+      "end": 66.06,
+      "text": "the position itself but the very nature of the leg lock system as a whole based on some of the considerations we'll soon be looking at across ashikarami refers to any situation where my training partner's leg goes across my center line so my opponent's right leg will go over my right hip now there are a vast number of ways that i can lock my opponent's legs up with mine many different forms of ashikarami it's important now for us to bring in one of the the foundational principles of",
+      "source": "SPEECH",
+      "asr_logprob": -0.05787317823727154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 66.06,
+      "end": 95.84,
+      "text": "uh our leg lock system and indeed jujitsu itself this is the notion of hierarchy if there are a vast number of ways for me to lock up my opponent's legs wouldn't it be useful if we had a way of ranking them from worst to best from least desirable to most desirable well let's have a look in that direction there's a very simple guide as to what is the desirability of any given leg configuration",
+      "source": "SPEECH",
+      "asr_logprob": -0.03749545641936535,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 95.84,
+      "end": 124.88,
+      "text": "in a leg entanglement the two things that always determine our selection and whether or not where some given ashirami stands on the hierarchy of possibilities always comes down to two things how vulnerable does the given ashirami make my legs to my opponent's counter-attacks and how much breaking potential does that of ashirami offer to me as the offensive player",
+      "source": "SPEECH",
+      "asr_logprob": -0.0791807425384586,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 126.03,
+      "end": 155.71,
+      "text": "i could for example walk my legs on the outside of my training partner's legs and yes there's actually considerable breaking pressure which is possible in this position however i've exposed my feet to obvious counter-attacks and there's considerable breaking pressure for my opponent too okay so yes i scored highly in terms of breaking potential but i scored poorly in terms of athlete safety to counter-attacks as a general rule when we work in the cross ashi garami position",
+      "source": "SPEECH",
+      "asr_logprob": -0.10055443868842176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 155.71,
+      "end": 183.68,
+      "text": "the safest place for my feet as the offensive player is always to place my feet inside my opponent's legs of course there are many other options outside of that but the safest place for me as the attacking player is to have both of my feet inside both of my opponent's legs even within this given position cross ashigurami with my feet to the inside there are many many different varieties",
+      "source": "SPEECH",
+      "asr_logprob": -0.047676280713998355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 183.68,
+      "end": 211.95,
+      "text": "options for me to work with for example here i've chosen a foot-to-foot position where one foot steps over the other and forms a connection one foot to the other foot this makes it difficult for my opponent to move and manipulate my feet but of course there are many other options too i could for example lock a semi or half senkaku or half triangle where i lock my feet in just like so i could go further and lock a fall inside senkaku",
+      "source": "SPEECH",
+      "asr_logprob": -0.054523027649051266,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 211.95,
+      "end": 241.54,
+      "text": "I could take the inside synkaku as my opponent's hips rise switch my feet across to the other side and from here we have many other ways that we can work okay so you can see that even within our most preferred ashi grammar position is many varieties all of which have the good and bad points as a general rule I like to see my students work with what we call closed wedges where one leg reinforces another",
+      "source": "SPEECH",
+      "asr_logprob": -0.16451670853204506,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 241.54,
+      "end": 270.98,
+      "text": "and probably for most athletes the strongest form of closed wedge will always be a senkaku so if I'm going to place my feet to the inside position the apex of the ashigurami system will be both of my feet on the inside and my legs locked in the tightest possible closed wedge a senkaku so usually I encourage my athletes in situations like this to get their opponents hips up and then from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.09650735294117647,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 270.98,
+      "end": 298.66,
+      "text": "lock a tight senkaku like so now we have a very strongly closed wedge around our opponent's hips and knee when he goes to move from a position like this it's awfully awfully difficult regardless of which direction the senkaku is in so for example if my foot was inside same thing here it's very very difficult for my opponent to go to move around and avoid the the obvious",
+      "source": "SPEECH",
+      "asr_logprob": -0.0474509216653995,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 298.66,
+      "end": 327.46,
+      "text": "pressure that i can put on my opponent if he goes to step over the strength of the senkaku will hold him in position here and now we can exert very very strong breaking forces upon the leg wherever he goes at this point you have that strong inside senkaku a closed wedge my feet are very difficult for my opponent to attack we've got tremendous breaking pressure and so that forms as it were the height of the hierarchy it has maximal safety",
+      "source": "SPEECH",
+      "asr_logprob": -0.040755208747254475,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 327.46,
+      "end": 357.17,
+      "text": "both of our feet in the inside position it offers tremendous breaking potential one of the strongest of all the breaking locks the inside heel hook which transmates translates most of its breaking potential into the vulnerable mcl joint and requires very little range of motion in order to get significant breaks and it offers the benefit of a closed wedge which is very difficult for my opponent to dislodge to to break apart and move away from that is as it were the highest point",
+      "source": "SPEECH",
+      "asr_logprob": -0.026367188120881718,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 357.17,
+      "end": 387.25,
+      "text": "in the uh in the leg lock system whenever my athletes come up against tough physically demanding opponents and the lesser versions of a leg lock game are not working i always encourage them to work towards inside heel hooks for maximal breaking power feet on the inside cross ashigurami and closed wedges and so typically i always drive them towards the idea of some variation of inside senkaku",
+      "source": "SPEECH",
+      "asr_logprob": -0.06969572339010865,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 387.25,
+      "end": 421.34,
+      "text": "cross ashigurami inside heel hook if you can get all those together you're going to put your opponents under severe pressure and submit a lot of people with the leg lock game now there are other benefits which push this cross ashigurami to preferred status as it were in the leg lock system whenever we go to work with an opponent regardless of the ashigurami we choose we're always going to find that we have",
+      "source": "SPEECH",
+      "asr_logprob": -0.07201867935986354,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 421.34,
+      "end": 450.9,
+      "text": "on the part of our opponent a primary and a secondary leg the primary leg is always the leg which is bound up inside your ashigurami regardless of the ashigurami that you use here in the case of a cross ashigurami my opponent's right leg is inside my ashigurami that's the primary leg the secondary leg is the one which is outside my ashigurami okay if I work in a straight ashigurami situation regardless of type I'll demonstrate it from an outside ashi",
+      "source": "SPEECH",
+      "asr_logprob": -0.10458431856812171,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 451.12,
+      "end": 481.28,
+      "text": "here we have a straight ashi grammy situation i've chosen an outside ashi variation here the primary leg is right there in front of me but the secondary leg is behind me difficult to access as a result i have to do a hundred percent of my work on one leg a very important principle in the leg lock game is the idea that almost all of your opponent's resistance to any given leg lock will come from the secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.08001077534823582,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 481.28,
+      "end": 516.1,
+      "text": "this is the principle of double trouble if my opponent's secondary leg is not monitored it can become a very strong part of his resistance so for example my opponent could pommel his leg over the top and as i try to work for a heel hook here he could roll across my body without exposing me in various ways to his own counter attacks okay all this changes when we get into a cross ashigurami position in cross ashigurami both primary and secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.06064967050364143,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 516.1,
+      "end": 545.47,
+      "text": "directly in front of me that means at any given time i can almost always access both legs and we can use this very very profitably if we understand that the majority of my opponent's defense in situations like this comes from the secondary leg one of the things that's very much to our interest is to tie up that secondary leg as well now my legs are tying up the primary leg but i still have two free hands to catch and control",
+      "source": "SPEECH",
+      "asr_logprob": -0.048251066441563045,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 545.47,
+      "end": 573.66,
+      "text": "my opponent's secondary leg and tie it up i have two great options i can use what we call over wrap grips where i take a two-on-one go through and lock up rather like an achilles lock although here i have no interest in the achilles and i'm just holding the leg and i over wrap my opponent's ankle notice that we never refer to this as an over hook when we talk about over hooks that's a grip on my opponent's upper body",
+      "source": "SPEECH",
+      "asr_logprob": -0.07963053532876074,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 573.66,
+      "end": 603.02,
+      "text": "i don't want ambiguity in my terminology when i'm coaching people so when i talk about an over hook we use it in the same sense that wrestlers do referring to a hook over my opponent's arms if we're in a situation grappling here and i start calling for over hooks i don't want my students to be ambiguous as to whether i mean this or this okay every time i give a command it should be unambiguous so let's call this an over wrap okay i'll get in just like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.04001061712364549,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 603.02,
+      "end": 632.5,
+      "text": "now the second option we have here are variations of scoop grips i can also go underneath my opponent's leg and bring it up to the side of my neck and hold my opponent like so this too is another fine example of the the principle of double treble once again the secondary leg is completely controlled when he goes to turn around move etc etc it's so difficult whether you choose over abs or",
+      "source": "SPEECH",
+      "asr_logprob": -0.04664963932755666,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 632.5,
+      "end": 662.67,
+      "text": "scooping up to the neck you're going to find you get tremendous control of your opponent in this position now one of the great benefits of locking up both of your opponent's legs is it inhibits motion essentially when we pin both of our opponent's legs in this fashion whether it be with an over wrap or with a scoop up to the neck essentially what you're doing is you're shackling your training partners two feet together if you want to",
+      "source": "SPEECH",
+      "asr_logprob": -0.04973958436813619,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 662.67,
+      "end": 689.71,
+      "text": "prohibit a human being from moving you can't do better than shackling their ankles together that destroys whatever athletic potential they have and that's exactly what we do here as long as my opponent can move his legs independently he has a lot of athletic potential he can be a serious problem to me but the moment i catch my opponent's ankles and shackle them together whatever athleticism he has has been robbed from him he can go to twist turn move stand up etc he's not going anywhere",
+      "source": "SPEECH",
+      "asr_logprob": -0.017219386937818965,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 689.81,
+      "end": 717.87,
+      "text": "this is as effective in immobilizing pin as any chest to chest upper body pin i can hold someone in this position for minutes at a time just as i could from say for example mountain position or cross side i consider this pin to be fully the equivalent of say for example mount or side control or north south in terms of an ability to inhibit movement and stop my opponent from doing what he wants to do",
+      "source": "SPEECH",
+      "asr_logprob": -0.05864138674081826,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 717.87,
+      "end": 746.1,
+      "text": "just like those upper body pins this lower body pin can hold people for long periods of time and set up a process towards submission so we've seen that the cross ashi grami system has a special ranking in the overall hierarchy of our leg system it is as it were in the upper echelons and in fact certain varieties of it are the highest point",
+      "source": "SPEECH",
+      "asr_logprob": -0.06065538256532616,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 746.1,
+      "end": 773.9,
+      "text": "okay we've seen that we measure it according to a certain kind of fashion the first is the safety of my feet if i have any generic form of ashigurami there's some degree of foot exposure to my opponent and he can start going after my feet here okay that's never a good thing but the moment we put our feet to the inside our feet are relatively safe the actual braking mechanism used here the inside heel hook is in my opinion the strongest and fastest the easiest to use",
+      "source": "SPEECH",
+      "asr_logprob": -0.04448341825330744,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 773.9,
+      "end": 806.08,
+      "text": "out of all the various ways of breaking the human leg at the same time not only do we have tremendous safety on the part of our of our own feet tremendous breaking potential but it works well in accordance with the principle of closed wedges because from here a certain variation of inside foot position enables us to start locking up full synkakus on our training partner in many different directions doesn't matter whether my foot's outside inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.05019077034883721,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 806.08,
+      "end": 834.93,
+      "text": "semi full they're all immensely strong breaking positions and they are examples of reinforced wedges so that when my opponent tries to move my legs and physically use his hands to push he's not going anywhere those wedges are locked in place one leg is reinforcing the other leg in addition this is one of the very few ashiguramis that places both the primary and the secondary leg directly within my control one is controlled with my legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.07535428675108177,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 834.93,
+      "end": 870.11,
+      "text": "the other with my arms either with over ramps or scoops in either case this is going to lead directly into many of the leg lock finishes that we'll be looking at shortly in this series on cross ashigurami we've seen that the leg lock system is really an amalgamation of three very separate and yet linked subsystems the straight ashigurami system the cross ashigurami system and the reverse ashigurami system",
+      "source": "SPEECH",
+      "asr_logprob": -0.04095262064728686,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 870.11,
+      "end": 895.34,
+      "text": "let's look now at the cross astrogrammary system and start to understand some of the similarities and differences between it and other systems that we work with a placido is sitting in front of me and his leg goes across my centerline his right leg across my right hip this will be obviously a cross astrogrammary situation as a general rule we like to work with our feet",
+      "source": "SPEECH",
+      "asr_logprob": -0.183300775103271,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 895.34,
+      "end": 922.27,
+      "text": "inside our training partner's legs it is possible in situations like this to work your feet on the outside but now there's increasing vulnerability and on my part to my opponents attacks and a general listening and control and an ability to switch off into other options that we want to avoid so as a general rule we much prefer to have our feet in the inside position just like so now you guys are familiar",
+      "source": "SPEECH",
+      "asr_logprob": -0.0814873387541952,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 922.27,
+      "end": 949.78,
+      "text": "with uh some of the concepts we worked with regards the straight ashirama system let's look at some obvious similarities between straight ashirama and cross ashirama one thing that doesn't change is the notion of knee and knee line okay regardless of what kind of heel hook i'm going to attempt one thing always remains unchanged i have to keep my opponent's knee inside my knee line we're defining the knee line as a straight line that joins my left and right knee and placido's knee must remain within that line",
+      "source": "SPEECH",
+      "asr_logprob": -0.08958333560398647,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 949.78,
+      "end": 978.27,
+      "text": "okay so a very important thing in situations like this is i'll be able to maintain that knee line relationship one of our favorite ways to work in this situation is to control the secondary leg like so if i see placido begin to to move out of this position i will take my arm and i will put an extra wedge underneath my training partner's primary leg and lock in just like so okay when he tries to shuffle out now that extra wedge means that at any given moment i can always bring his knee",
+      "source": "SPEECH",
+      "asr_logprob": -0.06868811969709869,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 978.27,
+      "end": 1008.18,
+      "text": "back inside my knee line and lock up more securely so if you're in this situation across ashigurami and you feel your opponent is doing a good job of slipping his knee and you feel distances increasing between you this is the time to take your arm go elbow deep around your training partner's knee to put that extra wedge in so when he tries to go further out it's very very difficult and now i can use that extra wedge to draw him back inside my knee line and go back into work so this obviously is a similarity with the",
+      "source": "SPEECH",
+      "asr_logprob": -0.09496846275592069,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1008.27,
+      "end": 1034.54,
+      "text": "previous ashiguramis that we look at in a straight ashigurami system nonetheless there are also some very important differences one of the more noticeable differences when we get into a cross ashigurami situation is that for the first time we now have two legs in front of us in a straight ashigurami situation we always have regardless of the ashigurami one leg in front of us okay and one leg behind us",
+      "source": "SPEECH",
+      "asr_logprob": -0.13938209939409385,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1034.54,
+      "end": 1063.25,
+      "text": "all that changes in a kosha ashi garami situation where now for the first time we have two legs in front there's going to be many advantages to that this is one reason why we we strongly favor this position we also find the nature of the heel hook itself the inside heel hook is substantially different and an inside heel hook the primary stress on my training partner's body when i go into a heel hook is going to be on the mcl as opposed to a straight ashi garami system",
+      "source": "SPEECH",
+      "asr_logprob": -0.12461324729541741,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1063.86,
+      "end": 1097.1,
+      "text": "where the primary stress is on the lcl on the outside of the leg so we tend to get slightly more catastrophic breaks on our opponent's leg so in heated situations where you need to maximize braking power we generally have a preference for inside heel hooks out of a cross ashigurami so you see there's some similarities some differences when we go to this position we're looking at the cross ashigurami system let's add in some some preliminary thoughts that will be very very important as we go through this video",
+      "source": "SPEECH",
+      "asr_logprob": -0.08375901657228287,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1097.81,
+      "end": 1127.02,
+      "text": "we said earlier that when we work in any cross ashi garami situation we've got two legs in front of us let's make a very very important distinction between a primary and a secondary leg let's define the primary leg as the leg which is actually held by my ashi garami that's the one that's caught between my two legs okay we call it the primary leg because ultimately what we want to do is we want to get to the strongest heel hook in the entire sport of jutsu okay which is the inside heel hook ultimately we're looking to get to this grip",
+      "source": "SPEECH",
+      "asr_logprob": -0.07210010763699726,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1127.02,
+      "end": 1154.62,
+      "text": "okay um however we have to understand that around 90 percent of my opponent's escape potential comes from his secondary leg that's what's going to enable him to pull his foot inside my feet and then from here going to attack me with counters that's what's going to enable him to start turning and spinning in this direction to get away from from my ashi garami so most of his escape potential comes from the secondary leg whereas most of my submission potential comes on the primary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.09570312414628764,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1154.62,
+      "end": 1182.85,
+      "text": "okay so when we get into this position the primary leg is one we're going to be attacking the secondary leg is the one we typically use to bind up to get control over a difficult unmanageable opponent okay so let's always keep that in mind as we work when we talk about a primary leg that's the one that's held inside our ashi gurami and the secondary leg is the other leg which usually generates most of our opponents escape potential we're looking at the",
+      "source": "SPEECH",
+      "asr_logprob": -0.09294458517094248,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1182.85,
+      "end": 1211.06,
+      "text": "cross ashi garami subsystem within the general leg lock system i'm going to talk now about a very very important distinction in how we go to operate in this position there's a basic split in two methods that i can work out of any cross ashi garami situation um i i would like it very much between proficient in both i do have a preference but that doesn't mean that you should only specialize in one or the other okay um there are",
+      "source": "SPEECH",
+      "asr_logprob": -0.12138777073993477,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1211.06,
+      "end": 1236.99,
+      "text": "there are absolutely going to be times where you have to work with the other option even if you have a preferred option so it very much pays to be proficient in both let's have a look at the distinction whenever i work in a cross ashi ground me system we've seen there's two legs in front of us okay how i go to operate in this situation i it will come down to two fundamental choices will i work attacking both of my opponent's legs or will i work with one leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.09953124850988387,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1236.99,
+      "end": 1264.78,
+      "text": "okay single leg versus double leg options essentially okay my preference is always to control both legs okay i like the control that comes with this i like the fact that i can slow the match down and limit my training partner's movements um but i would be a liar if i said to you you're always going to be able to get two legs okay you're going to have many opponents who do a good job of splitting their legs and suddenly moving away and now i have to work with one leg and i should still be able to be successful under those circumstances",
+      "source": "SPEECH",
+      "asr_logprob": -0.06821733137423341,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1264.82,
+      "end": 1291.31,
+      "text": "we're going to coach this position as though there were a split between those two options okay because how I go to operate is entirely dependent upon which of those two options is open to me okay I'm going to coach first my preference which is to work with the principle of double trouble and lock up both of my opponent's legs okay then we're going to come back later to the idea of working with a single leg and still being able to get to a successful submission",
+      "source": "SPEECH",
+      "asr_logprob": -0.07787566433878655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1291.31,
+      "end": 1314.13,
+      "text": "uh without the use of the second leg but our first line of direction and investigating the cross archivariant position is going to be to work with two legs the double leg scenario okay working with double treble where we bind up our training partner's legs like so then later on we'll come back to the single leg situation where the other leg the secondary leg is too far away from me and now i have to go to work on one leg to get the submission",
+      "source": "SPEECH",
+      "asr_logprob": -0.10290658313740966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1317.71,
+      "end": 1345.38,
+      "text": "you guys know that a central tenet of my teaching philosophy in jiu jitsu is what we call central problem theory that for any given scenario or position in the sport of jiu jitsu regardless of what it is there's always at least one central problem that motivates both me as the person performing the action and my opponent as the person resisting the action if you show me any given position or scenario in the sport of jiu jitsu i can always identify at least one",
+      "source": "SPEECH",
+      "asr_logprob": -0.1034342439379543,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1345.38,
+      "end": 1373.71,
+      "text": "central problem that will motivate the actions of the two athletes let's look at how this occurs in the case of cross ashi run whenever we're here the fundamental problem that we face in this situation is what i refer to as the turnout problem let's see how the turnout problem materializes and uh and how it how it drives the action in a given direction once the athletes get into this position if my opponent were naive",
+      "source": "SPEECH",
+      "asr_logprob": -0.11411830374882334,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1373.71,
+      "end": 1403.26,
+      "text": "and he turned into me that would be a terrible mistake on his part because essentially what he's done is he's exposed his own heel to my inside heel hook here placido starts in a neutral position but by turning into me he's clearly exposed the heel without me having to do any work even if he high legged over and stepped over it would not help because his high leg will never be the power of a closed wedge inside senkaku i can return him to the mat into the heel hook",
+      "source": "SPEECH",
+      "asr_logprob": -0.066328897039489,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1403.26,
+      "end": 1433.68,
+      "text": "or if he's so physically strong he maintains his position we'll just break him right here okay even his entire moving body weight won't break the strength of my sincapula around his leg so that would be a terrible mistake on his part another common mistake is people will move backwards in straight lines okay you know what they're trying to do it's not a bad idea on their part they're trying to take their knee outside of my knee line but i have a closed wedge around their legs and when he moves back it's so easy for me just to stay stuck to him",
+      "source": "SPEECH",
+      "asr_logprob": -0.08519665948275862,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1433.68,
+      "end": 1463.52,
+      "text": "and as he moves back he's doing nothing to hide his heel and as a result we can easily go in and get the break okay so movements straight backwards are ineffective movements into me are worse than ineffective actually positively hazardous so what's the right thing for him to do it's always to begin an action of turning out in this direction okay even if i had a heel hook coming back basito he would fight my hands split my hands slip his heel and then begin to turn out okay once placido",
+      "source": "SPEECH",
+      "asr_logprob": -0.14249999687075615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1463.52,
+      "end": 1493.55,
+      "text": "engages in the turnout interesting things start to happen let's look at the first come back from here as long as my head is inside my training partner's legs i can access the heel the moment my head goes outside his legs it's very very difficult for me now to start accessing the heel by turning in this direction that's exactly what placido is doing he's putting my head outside of his legs and as a result it's getting harder and harder for me to access his heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.06693522407052417,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1493.87,
+      "end": 1523.7,
+      "text": "the only way i can try is to try and come down to an elbow and that unweights my leg makes me very vulnerable to a simple thumb post and now placido can easily slip his legs out and not only escape he can actually start countering me in this position now i can end up in my own cross actually around me have to fight my way out of that okay so this is always the problem associated with the turnout escape okay whenever someone goes to turn away from me it does a good job of first hiding their heel and then unweighting",
+      "source": "SPEECH",
+      "asr_logprob": -0.09179687566523041,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1523.7,
+      "end": 1551.92,
+      "text": "one of my major ashigurami legs the outside leg and from here it's an easy knee slip i've no longer controlled the knee line and he's gone the heel gets lost okay so the smart thing for him to do whether i have the heel or not is always to turn out in this direction okay that simple insight will motivate both his actions and my actions in this position everything we do in the cross ashigurami position and everything you will do as a student will be motivated",
+      "source": "SPEECH",
+      "asr_logprob": -0.06956281475346497,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1551.92,
+      "end": 1577.98,
+      "text": "and given direction by this simple insight the whole cross ashigurami system which I teach is essentially a response to this one central problem we will soon see that the central problem the turnout problem creates spin-off problems which we will have to confront as we go further into the system but whether I choose to work with a single leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.12150186722847953,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1577.98,
+      "end": 1610.54,
+      "text": "or whether i choose to work with a double leg is essentially a response to this problem how i go to act will be an attempt to overcome this turnout problem we're looking at the cross ashi garami system let's get further into it now in a situation where i'm locked up with placido and a cross ashi garami we've seen there's a central problem that we're always trying to overcome the turnout problem okay my personal favorite response to the turnout problem",
+      "source": "SPEECH",
+      "asr_logprob": -0.09860197713500575,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1610.54,
+      "end": 1636.88,
+      "text": "always comes back to the principle of double trouble i know in order to turn out his secondary leg the knee must go away from me and point away it has to happen okay so my number one thing that i favor above all others is to go into a different form of ashigurami and seize my opponent's secondary leg you will often see my students make use of this principle all of them do extremely well and all of them have had tremendous success with it okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.06077789026562885,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1636.88,
+      "end": 1659.25,
+      "text": "the first issue that i face here is not the issue of breaking my opponent it's of controlling his movement his movement is designed to get him away turning out in this direction and i've got to do something to address that i have to address this okay i can't go fishing for a heel hook when the question of movement and control hasn't been resolved yet okay this is not the time for heel hooking this is the time for stopping movement okay so",
+      "source": "SPEECH",
+      "asr_logprob": -0.050309067080309106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1659.25,
+      "end": 1689.15,
+      "text": "as soon as i get into the position like this and i see any kind of movement away my number one thing is to straighten my leg get a two-on-one grip and snatch my opponent one above the knee and one below the knee now let's be very careful how we grip here okay do not go in superficially with your fingers i need to go wrist deep around my opponent's leg that means both of my wrists have to bend at least 90 degrees okay i'm looking not to grip the leg i'm looking to grip the knee tendon underneath here",
+      "source": "SPEECH",
+      "asr_logprob": -0.042759486041697006,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1689.15,
+      "end": 1718.56,
+      "text": "i want to take four fingers and lock in here four fingers here so once again as he goes to turn away i reach and grip once i get my grip i draw everything back and lock it up with an achilles hold here now i'm not trying to put any heat on his leg at this point not trying to hurt him with this look i just hold him in place okay now when he goes to turn in this direction only the upper body can turn i don't care about the upper body in this situation i care about the lower body his upper body can turn here absolutely",
+      "source": "SPEECH",
+      "asr_logprob": -0.04310462131448414,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1718.56,
+      "end": 1747.71,
+      "text": "but the part that counts isn't turning anywhere he won't be able to complete a turnout i can hold someone here for long periods of time we've seen even if you lose the knee line in this situation you can recover here very very easily by putting an extra wedge in and drawing him back if i want my opponent to move in any given direction i can do it if i want him to fall this way it's an easy thing for me to do if i want my opponent to roll over in this direction it's an easy thing for me to accomplish i control someone here at this point",
+      "source": "SPEECH",
+      "asr_logprob": -0.03565280900289446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1747.71,
+      "end": 1775.97,
+      "text": "okay um this is absolutely one of the most controlling positions that i know of in the sport of jiu jitsu i i have the same amount of control over someone here as i would in say the mounted position or the rear mounted position i completely control the direction and capacity for movement that my opponent has you can see what what's behind this essentially what you've done is you've shackled your training partners two ankles together it's like you know if you want to control an unruly prisoner what's all",
+      "source": "SPEECH",
+      "asr_logprob": -0.0766838622614018,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1775.97,
+      "end": 1806.3,
+      "text": "great thing to do is to handcuff his two ankles together he's not going to run away at all he's completely controlled that's essentially what i've done here whatever athleticism my opponent has is destroyed by the fact that his two ankles are shackled together by this grip okay so essentially my response my favorite response i should say to the turnout problem is to make a switch to a new form of ashigurami i had a basic bare bones cross ashigurami and i went across and i took a lace leg or ankle lace",
+      "source": "SPEECH",
+      "asr_logprob": -0.06576117763825513,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1806.3,
+      "end": 1841.07,
+      "text": "ashigurami where i took a hold of my training partner's leg and laced his two ankles together the moment i get to this position i know i control my opponent's movement in a way which no other ashigurami can do we're looking at the cross ashigurami position we've seen that there's a fundamental problem here a central problem the turnout problem we've seen my favorite response to that is to switch to a new form of ashigurami the ankle lace ashigurami which more or less prevents the turnout now we know something here",
+      "source": "SPEECH",
+      "asr_logprob": -0.07684536984768407,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1841.14,
+      "end": 1868.91,
+      "text": "ultimately we want to push ourselves to the top of the breaking hierarchy and we know the top of the hierarchy for breaking and leg locking is this the inside heel hook as good as the ankle lace ashigurama is for controlling people there's an obvious problem here if i hold on to the secondary leg how am i going to heel hook the primary leg at some point i've got to release this leg and that's when things start getting interesting",
+      "source": "SPEECH",
+      "asr_logprob": -0.07439431313718303,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1868.91,
+      "end": 1896.51,
+      "text": "now we get a new derivative problem the the central problem we faced was always the turnout problem we solved that by switching to a new form of ashigurami the lace leg or ankle lace ashigurami at some point if i want to heel hook this man i have to release the secondary leg the moment i go to release the secondary leg the whole turnout problem emerges in you and now there's a race to get to the heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.09321733259341934,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1896.51,
+      "end": 1924.8,
+      "text": "okay i often refer to this as the release problem when i go to release my opponent's leg the turnout problem re-emerges okay so here i've stopped the turnout now i want to get my heel hook i release and it's gone again okay learning to overcome the release problem is one of the keys to success to this position and it's something you will have to become highly proficient at we're going to look now in considerable detail at how we manage the release of the secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.030224116500278914,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1924.8,
+      "end": 1954.34,
+      "text": "and get through to a successful submission now we've been looking at the idea of a cross ashirami position we've seen there's a central problem the turnout problem and we've seen our first method of managing the turnout problem or overcoming it is to lock up switch to a new form of ashirami and lock up our opponent's secondary leg and prevent him from turning out but this creates a new problem a follow-up problem as it were the release problem when i go to",
+      "source": "SPEECH",
+      "asr_logprob": -0.11976481712970537,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1954.34,
+      "end": 1982.54,
+      "text": "perform a heel hook i have to release my opponent's secondary leg and then it can turn out again so we're going to look now at managing the release of our opponent's secondary leg so we can get through to some successful breaks the first recommendation i'm going to give you the first method of overcoming the release problem is don't release a leg just don't there's ways to attack your opponent's legs that don't require you to release it okay let's look at some of those right now once i get a hold of my training partner's leg in this position",
+      "source": "SPEECH",
+      "asr_logprob": -0.07819353240100961,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1982.54,
+      "end": 2009.28,
+      "text": "one excellent way for me to operate is to perform a very strong version of the achilles lock on my training partner's secondary leg at the ankle okay so from here i'm going to lift my training partner's secondary leg and i'm going to pass my arm inside and underneath my right arm do not put your free forearm in front rather go through underneath and behind as a result",
+      "source": "SPEECH",
+      "asr_logprob": -0.06995271695287604,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2009.28,
+      "end": 2038.24,
+      "text": "my thumb is very very close to my training partner's ankle which should be for any good achilles lock i don't want my thumb halfway down the shin where you're going to have a very poor breaking potential i want to make sure that as my second or free hand comes in it locks it's right there underneath my training partner's ankle that means that when i lock a reverse figure four grip on my training partner we're right down where we can put extreme pressure on our training partner's anterior tibialis tendon on the front of the ankle",
+      "source": "SPEECH",
+      "asr_logprob": -0.06668777884663762,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2038.24,
+      "end": 2065.86,
+      "text": "from here i'm going to lock up on my training partner and point my elbow in this case my right elbow in towards his hips do not just go back in this direction and split the legs i want to bring one leg down on top of the other and as a result we can put tremendous breaking pressure through this achilles lock it's very very intimidating for my opponent his only real recourse to this situation is to go forward and fight my hands",
+      "source": "SPEECH",
+      "asr_logprob": -0.05134548768401146,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2065.86,
+      "end": 2094.3,
+      "text": "okay the moment i see someone engage in the hand flight i just turn my wrists he thinks hey i'm going to get my leg out the secondary leg starts to pop out and it leads me right into the second horn of the dilemma it's such a short transition into the inside heel hook that you're almost guaranteed to get it okay let's have a look at that again we start off cross ashigurami situation we transfer it into an ankle lace ashigurami to prevent the turnout okay from this situation",
+      "source": "SPEECH",
+      "asr_logprob": -0.08722693885414345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2094.3,
+      "end": 2118.21,
+      "text": "my opponent is uh i feel if i go to release the secondary leg he's going to quickly spin out and escape so i'm going to go with a strategy of simply not releasing the leg okay the key is that i feed my free hand inside and underneath so that when it emerges it's below my training partner's ankle do not have your thumb above the ankle the whole key is to come in here below so that when i lock",
+      "source": "SPEECH",
+      "asr_logprob": -0.044562681053561724,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2118.21,
+      "end": 2145.94,
+      "text": "my uh my figure four grip it's going to be operating right and putting tremendous tension on the interior tibialis tendon as opposed to just generic pain or discomfort on my opponent's foot now from here when i lock up watch my right elbow my right elbow does not go across the leg it goes pointing in towards my training partner's hips and my right shoulder goes down towards my opponent's primary foot and as a result you get",
+      "source": "SPEECH",
+      "asr_logprob": -0.11045258363773083,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2145.94,
+      "end": 2173.76,
+      "text": "truly intimidating tension on the leg your opponent will have to address this at the expense of his anterior tibialis tendon if he does it as he goes forward to fight the hands he has no capacity to turn out so that as i lose one grip i just let it go and the distance i have to travel is so short that by the time he goes to turn out there's just not time and as a result we get the break we always wanted all along this is a classic example of the principle of dilemma in operation",
+      "source": "SPEECH",
+      "asr_logprob": -0.06867559523809524,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2173.76,
+      "end": 2202.77,
+      "text": "i create a dilemma between my opponent's secondary ankle and the primary knee okay so here we are we lock up my opponent's doing a good job of putting tension in this direction so i know if i just release the leg he's going to be gone okay so from here i feed the hand in making sure i go in below the ankle when i lock up we get a very very strong submission he has to address the submission when i see him addressing it he's got to go down to withdraw his foot my ankle's so close this there's simply not time for my opponent to turn out",
+      "source": "SPEECH",
+      "asr_logprob": -0.07256355869062876,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2210.93,
+      "end": 2234.27,
+      "text": "we're looking at the whole cross ashi garami position we've seen the central problem the problem of turnout we've seen that when placido is in this position his number one method of working in this situation is always to turn away so that he prevents his heel from being exposed to my attacks okay we've seen one great way of dealing with the turnout problem is to lace up my opponent's ankles",
+      "source": "SPEECH",
+      "asr_logprob": -0.12413194150100519,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2234.27,
+      "end": 2249.23,
+      "text": "and in the uh ankle lace ashigurami that more or less prevents my partner from turning out this creates a new problem the release problem that if i want to get into a heel hook at some point i got to release placido's leg okay the moment i do that now is free to turn out a second time",
+      "source": "SPEECH",
+      "asr_logprob": -0.19627403846153846,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2249.23,
+      "end": 2275.42,
+      "text": "okay so i have to learn to manage the release of this second leg in some way i have to have some kind of strategy for releasing this leg and the first strategy we're looking at is just don't release it okay attack the secondary leg in itself we just saw a reverse figure four lock where i came through and locked like so this is not the only method of locking this position another one which is very very useful is a more standardized achilles grip but a very different way of placing my opponent's foot",
+      "source": "SPEECH",
+      "asr_logprob": -0.0624617067183934,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2275.42,
+      "end": 2304.26,
+      "text": "to maximize damage on the anterior to be honest tendon as my opponent works in this position i'm going to feed my hand through just like so okay so i have a free hand that goes through it my training partner's knee my second hand soars down to my opponent's ankle i don't want to be around here i bring the elbow back in line with his ankle as a result i can shrug my hips back at the same time thrust my elbow in front of me this does something very very interesting",
+      "source": "SPEECH",
+      "asr_logprob": -0.10527536863147623,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2304.26,
+      "end": 2341.76,
+      "text": "it places my training partner's heel right here on my rib cage i'm going to change my position so you can see this more clearly on the camera watch very clearly the sole of placido's heel will be placed on my floating rib here i punch my hand through i saw my hand in place and then i place his heel right there on my floating rib this does something very important a standardized counter to most forms of achilles locks involve",
+      "source": "SPEECH",
+      "asr_logprob": -0.07466264450075952,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2341.76,
+      "end": 2365.66,
+      "text": "pushing your foot through often referred to as putting the boot on replacidae will push his legs through and make it very difficult for me to apply any kind of breaking force to my opponent's ankle when i place the sole of my training partner's foot on my floating rib it makes putting on the boot or pushing through extremely difficult in addition it creates some very interesting grip variations",
+      "source": "SPEECH",
+      "asr_logprob": -0.07046669672586416,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2365.66,
+      "end": 2395.02,
+      "text": "the grip variation i'm going to demonstrate here is a variation on figure four grips here i grab a hold of my own bicep and my own shoulder now i point my elbow at my training partner's hips and it puts direct pressure on my training partner's anterior tibialis again it's a very very painful lock which will actually do genuine damage to your opponent as opposed to merely cause pain you actually are attacking a an actual tendon in the leg rather than just a generalized pain to the back of the back of the leg so once again",
+      "source": "SPEECH",
+      "asr_logprob": -0.09197442829608918,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2395.02,
+      "end": 2427.41,
+      "text": "my opponents in here we have his secondary leg well bound up i bring my arm in i punch my training partner's heel right there the sole of the heel onto my floating rib so when he goes to push his leg through it's exceptionally different this runs right into my torso from here i grab the bicep my own shoulder and i drive through into the lock now having seen that detail of the heel we're going to relocate so you can see the follow-ons that come from this move from here same as before",
+      "source": "SPEECH",
+      "asr_logprob": -0.04546130952380952,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2427.41,
+      "end": 2456.16,
+      "text": "we tie up our training partner's secondary leg i want to stay on the leg so that my opponent can't simply turn out the moment i release it we've seen that from here by punching through on my training partner's leg i can now come down to the ankle and then push the sole of his heel right onto my floating rib then we lock up a figure four grip ordinarily i'm not a big fan of this grip for achilles locks but this particular variation it works extremely well from here i push my elbow forward",
+      "source": "SPEECH",
+      "asr_logprob": -0.0481026794229235,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2456.16,
+      "end": 2479.28,
+      "text": "my opponent has to fight my hands just as before and just as before we created a dilemma so too we're going to create a dilemma here as i lose the grip and he starts pulling his foot free like so fighting to save himself that's exactly when we just fall straight back we've got a short distance to cover and as a result we can successfully transfer into the inside heel hook once again i start off",
+      "source": "SPEECH",
+      "asr_logprob": -0.03882431434240283,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2479.28,
+      "end": 2511.54,
+      "text": "lock in and i get that heel into a perfect breaking position you'll break a lot of people in this position here it's a difficult thing to get away from he has to fight my hands now when i see him fighting the hands look how i just pull on the outside of the heel and even as he goes to turn it up we've got the catch and we're in a winning position we're looking at the cross astrogramming position we're looking at the response to the central problem that motivates and directs this entire position the so-called turnout problem from a situation where placido is in",
+      "source": "SPEECH",
+      "asr_logprob": -0.0775486686434902,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2511.54,
+      "end": 2538.9,
+      "text": "across ashi garami we know the direction of his escape is always out in a way we've seen a very good response to that is an ankle lace ashi garami that prevents the turnout okay unfortunately a new problem starts to emerge at some point i've got to release the secondary leg if i want to get a heel hook on the primary leg and that gives a second chance my opponent to to to move away from me um another way we can stop our opponent from uh from getting out",
+      "source": "SPEECH",
+      "asr_logprob": -0.08301767405837474,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2538.9,
+      "end": 2567.44,
+      "text": "using the same strategy of not releasing the secondary leg involves a double heel hook one of my favorite things to do here is to get a wrist deep grip around my training partner's calf muscle and start turning down on my opponent's calf so that i start to expose the heel of the secondary leg okay from here i'm going to take uh my hand i'm going to punch through and lock what looks like a rather weak looking heel hook on my opponent's secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.0610719092430607,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2567.5,
+      "end": 2597.98,
+      "text": "once i get that initial bite on the heel i'm going to lift and we're going to go into a figure four reverse figure four grip with a heel hook on the secondary leg that's interesting i put my elbow inside the ankle of the primary uh sorry inside the primary ankle and then i start applying a very strong outside heel hook on the secondary leg watch how i apply the heel hook pressure it's a little different from normal",
+      "source": "SPEECH",
+      "asr_logprob": -0.06785974123103675,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2597.98,
+      "end": 2624.88,
+      "text": "watch my right elbow as i have the reverse figure four i point my right elbow at my training partner's hips i'm not lifting across my body remember i want my elbow to stay close to what i'm really thinking about all along the ankle the primary leg so i push my ankle in almost like i'm performing a figure four toehold but with a heel hook grip this puts tremendous breaking pressure on my training partner",
+      "source": "SPEECH",
+      "asr_logprob": -0.06118222945425884,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2624.88,
+      "end": 2655.44,
+      "text": "the only way he can react to relieve pressure is to turn in the direction of the heel hook and that's a disaster because the moment he turns that way he's exposed what i really wanted the inside heel hook now i simply cleared his foot out of my path when he tries to go back to resist it's done if he tries to turn over my inside senkaku will always be stronger than his turnover and we can just break in this position let's have a look at this double heel hook attack again",
+      "source": "SPEECH",
+      "asr_logprob": -0.07295496016740799,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2655.76,
+      "end": 2683.98,
+      "text": "we get ahold of our training partner's secondary leg from here i do a turning action of my wrist to expose my training partner's heel first i put in a conventional heel hook grip i lift and feed to a reverse figure 4 grip much tighter i put my elbow over placido's primary foot and from here i put tremendous breaking pressure on by pointing my elbow at his hips",
+      "source": "SPEECH",
+      "asr_logprob": -0.09878700795142274,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2683.98,
+      "end": 2719.92,
+      "text": "it's going to force a defensive reaction i lock the senkaku with my legs i clear one heel hook and injure another as a result it's an easy thing for me now to make the switch into the strongest of all heel hooks the top of the food chain so to speak of the leg locking game the inside heel hook we're looking at the cross ashi grounding situation and we're looking at one of the great problems associated with the turnout problem we've seen our favorite response to the turnout problem",
+      "source": "SPEECH",
+      "asr_logprob": -0.10010722776254018,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2719.92,
+      "end": 2748.8,
+      "text": "is always to tie up our opponent's secondary leg into an ankle lace ashigurami once we get here the question is always how are you going to operate are you going to stay on the leg and control him forever or are you going to make a transition to actually break the guy when you make the transition at some point you're going to release the secondary leg okay and when that happens now you've got the release problem one strategy to deal with the release problem is just don't release the leg attack the secondary leg itself we've seen how to do that with various forms of achilles logs",
+      "source": "SPEECH",
+      "asr_logprob": -0.09531249801317851,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2748.8,
+      "end": 2779.71,
+      "text": "and even heel hooks let's look now at a different way of operating a lace leg attack from here as i go to work on my training partner i'm going to control my training partner's knee and we're going to punch through on our training partner's leg so that my arm which is currently controlling the secondary ankle punches between my training partner's ankles and goes elbow deep around our training partner's achilles tendon it is extremely important when you employ this move that your hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.07800164442313345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2779.71,
+      "end": 2809.18,
+      "text": "lines up with your opponent's toes the further my hand from my opponent's toes the more leverage i lose and power will bleed out of the technique i want my hands up here at the end of the lever now from this position i don't take this hand and bring my right to my left again i'm losing position i want my left to come to my right and we cross wrists and lock up now my hands come to my heart everything goes across onto my center line",
+      "source": "SPEECH",
+      "asr_logprob": -0.05784574479974331,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2809.18,
+      "end": 2833.55,
+      "text": "this puts tremendous breaking pressure through your opponent's legs okay done properly he will feel this as an actual knee bar attack on his primary leg if it's not done so well it'll still feel immensely painful to your opponent and is a truly intimidating lock we will often use this to gauge the mental toughness of our training partners and opponents in competition",
+      "source": "SPEECH",
+      "asr_logprob": -0.08469202898550725,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2833.55,
+      "end": 2863.15,
+      "text": "it's very very difficult for my opponent to extract himself in both legs completely controlled if he tries to turn out in this direction it's just simply not going to happen if he tries to spin over in this direction that's not going to help at all and from here we can put tremendous breaking pressure on our training partner once again we start off with an ankle lace ashirami from there we're going to go into a lace leg break i go through punching in and locking up lining my hand up with my opponent's foot i bring my free hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.06977982995184985,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2863.15,
+      "end": 2893.3,
+      "text": "to the breaking hand not the other way around and from here i bring my hands to my heart i like to pitch over onto my side from here i push with both feet and i pull one leg across the other for a punishing punishing walk now let's go further into the cross ashi run situation we've looked at one strategy for dealing with the release problem which is don't release the leg stay on it",
+      "source": "SPEECH",
+      "asr_logprob": -0.0649294945888403,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2893.3,
+      "end": 2923.09,
+      "text": "put pain and suffering into the secondary leg and then as our opponent reacts to that only then do we make a switch to the primary leg and the inside heel hook let's go to another strategy now where we do start intentionally releasing the leg but we're going to release that leg under our conditions not under his what does that mean what does it say to me i'm going to release it under my conditions it means i'm going to release my opponent's secondary leg only when i have a hold on his heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.05759804049397216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2923.09,
+      "end": 2954.0,
+      "text": "remember ultimately this whole battle is a battle over heel exposure i want to expose his heel and obviously he wants the exact opposite the whole reason why he turns out is to hide his heel from me what i want is this an exposed heel with my head inside his legs so i can go into the strongest lock in the sport in the entire leg lock system that's what i want that's what he wants okay now for me to",
+      "source": "SPEECH",
+      "asr_logprob": -0.07063419047523947,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2954.0,
+      "end": 2983.07,
+      "text": "have a control over the release of the secondary leg essentially means this i have to have one arm at the wrist around his heel if i have that absolutely i can release my opponent's secondary leg and be very confident of a successful break so let's start looking now at how we can do this from a situation where i have a hold of my opponent's secondary leg i'm going to place what we call a splitter hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.053584560576607196,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2983.07,
+      "end": 3012.32,
+      "text": "in between my training partner's two legs i'm going to lift the secondary leg and i'm going to place a forearm between my training partner's two legs it functions as a splitter splitting his two legs apart as opposed to here where the legs are in contact with each other so i lift and place the splitter hand in the moment i get the splitter hand in i'm going to take my free arm i'm going to go around the corner i'm going to lock up right here this creates an interesting situation push your foot in ready",
+      "source": "SPEECH",
+      "asr_logprob": -0.05845039987235988,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3012.32,
+      "end": 3044.78,
+      "text": "push it in okay this creates an interesting situation i have my opponent's heel if my opponent were naive and he thought hey there's nothing holding my secondary leg in place i'll take it out and go to turn out he'll break himself because i already have the heel up in place okay let's have a look at that again i'm in position i lift and i insert the splitter hand i go through and lock up",
+      "source": "SPEECH",
+      "asr_logprob": -0.05482536834828994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3045.2,
+      "end": 3075.39,
+      "text": "my opponent's been telling himself this whole time if i turn out i'm going to be safe that's no longer true because my hands are locked in the heel hook if my opponent extracts his foot now and goes to turn out i didn't have to do any worse his turning motion will break his leg and when i add my force to it i'll double back this is where things get interesting we now run into the third big problem associated with cross ashigurami once i get my opponent's heel locked in place like this",
+      "source": "SPEECH",
+      "asr_logprob": -0.09243575030955199,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3075.39,
+      "end": 3106.69,
+      "text": "a new problem emerges i often call this the interference problem or the two foot problem in order to break someone's leg in an inside heel hook i must have one foot inside my armpit to get a satisfactory break if there are two feet inside my armpit one foot forms a kind of interference upon the other and you never get truly satisfactory breaks yes you can hurt people in this position yes you can cause pain but at world championship level people aren't going to tap to pain or discomfort",
+      "source": "SPEECH",
+      "asr_logprob": -0.06278189678782041,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3106.69,
+      "end": 3135.22,
+      "text": "you're going to tap only because there's the threat of a severe break and it's very very hard for me to severely break someone's leg when there's two feet in my armpit one foot characteristically interferes with the breaking of the other so if i have a knowledgeable smart opponent someone who knows the legal game pretty well and i put a splitter hand in and i come in here and lock he's not going to turn out he's going to realize that's suicide at this point instead he's going to push his foot into my armpit",
+      "source": "SPEECH",
+      "asr_logprob": -0.0996093783926751,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3135.22,
+      "end": 3164.64,
+      "text": "to amplify the interference okay how we deal with this i'll show you right now i'm going to pitch over onto my side as placido thrust the foot in watch my left knee i'm going to place my left knee just inside his knee so i repositioned it over his hip to the knee once my knee goes inside i can use that as a pushing force i pitch over onto my side and i push with my left knee",
+      "source": "SPEECH",
+      "asr_logprob": -0.03432561088910048,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3164.64,
+      "end": 3194.7,
+      "text": "into his left knee and as a result the secondary leg pops out like a champagne call but leaves the primary leg in place and as a result i can fall back now and go into a very very strong break okay essentially what i'm doing is i'm using my legs to remove the secondary leg when i already have a heel hook in place okay don't make this call no mistake i see this all the time people put a splitter hand in and they push too much too strong and both",
+      "source": "SPEECH",
+      "asr_logprob": -0.08123405589436998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3194.7,
+      "end": 3224.48,
+      "text": "see come out that's a disaster obviously okay don't make this mistake i see people walk up and then just try to use their arm to move the guy's leg you'll never move someone's leg with your arm okay i have to use my legs to move him i must pitch over to the side and then position my knee and now i hold the heel hook tight and my left knee pushes his secondary leg out when he goes to turn out now no i've already got the heel hook in place",
+      "source": "SPEECH",
+      "asr_logprob": -0.06593749858438969,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3224.48,
+      "end": 3259.23,
+      "text": "my knees go against it and we get the break let's go further into the cross ashi barami system we've seen that the big problem the big picture that we're dealing with here is the turnout problem my opponent at any given moment can start turning out and then hide his heel and eventually escape okay we've seen one category of responses to this involves the use of two legs double leg uh solutions where we lock up a secondary leg and from here prevent turnouts",
+      "source": "SPEECH",
+      "asr_logprob": -0.08768284320831299,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3259.23,
+      "end": 3287.87,
+      "text": "this takes us to a new problem the problem of the release how am i going to manage releasing the leg so we can get to an inside heel from the primary leg okay we've seen that we can put in a splitter hand and split our training partner's legs apart in this situation okay this creates a new problem in itself now my opponent can run interference with the secondary leg by thrusting it into my armpit so that two feet go into my armpit and create unsatisfactory breaking conditions okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.04853805766837432,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3287.87,
+      "end": 3318.93,
+      "text": "whenever i see someone running interference with a secondary leg one of our favorite strategies here is the elbow slicer as i see my opponent pushing in i'm going to take my hand and i'm going to grab a hold of my training partner's ankle like so from here as my opponent puts that interfering leg and pushes it into my armpit i know it's going to be very very difficult for me to get a clean break so i'm going to take my elbow and i'm going to position it right between my training partner's ankles do not just try to push with the strength of your elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.03683035626631825,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3318.93,
+      "end": 3348.5,
+      "text": "if he makes two strong legs locked together i will never use elbow strength to push through use your body weight as he locks his ankles close together i'm going to lean over my opponent's ankles and body weight will enable me to slice my elbow between his two ankles now i simply arch back and split now if we can just bring the camera to angle in on this this is a very important detail currently his heel is on the floor i'm going to position",
+      "source": "SPEECH",
+      "asr_logprob": -0.08894230883855087,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3348.5,
+      "end": 3374.13,
+      "text": "my forearm on the floor next to his heel i have my hand on the heel in order to expose my opponent's heel we're going to use the lifting method think of your forearm as being rather like a hurdle over which you must make your opponent's heel jump i'm simply going to lift so that his shoelace is going to my armpit and his heel jumps over the top of my forearm",
+      "source": "SPEECH",
+      "asr_logprob": -0.037446952896353636,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3374.13,
+      "end": 3401.9,
+      "text": "the moment we make that contact my hands long my knees point back and we're in perfect breaking position that's how we finish the elbow slicer so once again we start off with good control over over our opponent i put in a splitter hand just like so my opponent recognizes the danger and starts pushing running interference his secondary leg is now interfering with the primary and as a result breaking him here is going to be very difficult so from here i'm going to seize the ankle",
+      "source": "SPEECH",
+      "asr_logprob": -0.06554276409902071,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3401.97,
+      "end": 3432.13,
+      "text": "i'm going to bring my elbow as a slicer between his ankles and i'm going to use body weight to punch and separate my training partners two feet now his heel is currently in a position where i cannot get my forearm around it so i use a lifting method and i take my opponent's heel over the hurdle of my forearm and lock it in place the moment that occurs my bottom knee faces my top knee and we're in the perfect position",
+      "source": "SPEECH",
+      "asr_logprob": -0.07868923669060071,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3432.13,
+      "end": 3466.82,
+      "text": "to go in and get the break let's go further into the cross ashi grammy system and look at some of the key elements of dealing with the problems that we're looking at we've seen there's a central problem the central problem is always the turnout problem the overwhelming majority of my opponents high percentage defenses to this situation involve turning out so that he hides his heel and from here ultimately unweights my leg so to start to free his knee from my knee line okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.12858072528615594,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3466.82,
+      "end": 3495.95,
+      "text": "we've seen that one of our favorite ways to stop this kind of process from having a solution to the turnout problem is to switch to a new form of ashi durami the ankle lace ashi where i go through on my training partner and tie up the secondary leg now the lower body cannot turn that direction only his upper body can turn okay we've seen however this creates new problems at some point i want to perform an inside heel hook on the primary leg that means at some point i have to release the secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.06127232086090814,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3495.95,
+      "end": 3521.73,
+      "text": "and now the whole turnout problem re-emerges as i release the secondary he gets freed now to turn out and start his escapes we've seen also a new problem has started to emerge that when we put splitter hands in and go to attack my opponent can run interference with the secondary leg and put two feet in my armpit in a way it makes it very very difficult for me to break my opponent's primary leg okay so these are the three problems we deal with here there's the",
+      "source": "SPEECH",
+      "asr_logprob": -0.07812500331136915,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3521.73,
+      "end": 3550.5,
+      "text": "the grand problem the one that starts at all the turnout problem there's an extrapolation of this the release problem and now there's the interference problem there's one way that i can operate that overcomes all three this is the over under method from a situation where i start off like so i'm going to take my hand and i'm going to put it here on my training partner's calf muscle i'm going to bring my training partner's two knees together and close my knees and i'm going to put my elbow down tight to his ankles",
+      "source": "SPEECH",
+      "asr_logprob": -0.06923738696159573,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3550.5,
+      "end": 3578.99,
+      "text": "this creates an incredible locus of control around my opponent's legs and hips essentially what you've done here is you've created a five point wedge you have one two knees around your opponent pinching in and wedging on the outside of the legs you have your hips as a wedge a third wedge pushing up from underneath on your legs you have a hand pushing down sorry pulling down on top of your opponent's legs and you have an elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.07426313937387684,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3578.99,
+      "end": 3610.16,
+      "text": "wedging down over both ankles so when my training partner placido tries to pull out of here go you are stuck to him like an anchor wherever he turns you will stick to him and the knee line will be preserved it's an incredibly tight controlling position okay five points of wedging around your opponent's legs and hips we can go the extra distance now i'm going to move my head away and i'm going to make my hand into the shape of a knife",
+      "source": "SPEECH",
+      "asr_logprob": -0.08497143656976762,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3610.16,
+      "end": 3639.58,
+      "text": "i move over and i spear the knife edge through my opponent's ankles and connect a sixth wedge the shoelaces to my neck when my opponent goes to pull away from me now you have a six point wedge from here it's almost impossible for your opponent to pull roll or move away at the same time you now have an exposed heel behind you i can tilt my opponent over by planting a foot and using my cross buttock position to take my opponent over and expose his heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.04534471772380711,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3639.58,
+      "end": 3668.34,
+      "text": "i lock in inside senkaku with my legs creating even stronger wedging effect and now i use a reach back to go in and secure my training partner's heel there's no reason now why i can't go through the legs and lock wherever he goes now it doesn't matter the inside heel hook is locked and we've got the finish in place let's have a look at this whole sequence again from a situation where placido is locked up in my cross ashigurami",
+      "source": "SPEECH",
+      "asr_logprob": -0.09238080142699566,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3668.34,
+      "end": 3697.82,
+      "text": "we know the direction of his escape is out here we tie up the secondary leg now i bind his legs together secure with my two knees and create a five point wedge one two three four five we convert this to a six point wedge by sparing the hand through and locking the shoelaces to our neck from the six point wedge it's almost impossible for your opponent to pull away now from here we have an exposed heel to work with",
+      "source": "SPEECH",
+      "asr_logprob": -0.043168500446799124,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3697.82,
+      "end": 3732.82,
+      "text": "i can tilt my opponent in any number of different directions i can tilt him to my left and expose his heel i can keep him where he is and expose the heel i can roll face down and still expose the heel for the finish the over-under method okay let's look now at another method of controlling the situation at a cross ashigurami and getting through to a successful inside heel hook we've seen",
+      "source": "SPEECH",
+      "asr_logprob": -0.09257341687937817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3732.82,
+      "end": 3761.23,
+      "text": "from here ultimately we want to release the secondary leg and get through to an inside heel the strongest of all the heel hooks in this situation again going back to the idea of a hierarchy out of all the various locks we can use the inside heel hook is the top of this food chain the best one or the one we prefer so we want to find ways to be able to control our opponent's leg manage the release problem and get through to a break in the previous move we looked at the over under method let's look at a variation of that now which i strongly favor the double elbow method",
+      "source": "SPEECH",
+      "asr_logprob": -0.07905191037867029,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3761.23,
+      "end": 3791.01,
+      "text": "from a situation where we start off laced in like so we go to a five point wedge we've seen once again we have one two my hips three my hand four and my elbow five five points of wedge around our opponent's legs and hips so when he goes to move it's extremely difficult we can convert this into a six point wedge by making a knife hand going through my opponent's ankles and locking it up and using my neck as a sixth wedge okay when he tries to tear out of this position",
+      "source": "SPEECH",
+      "asr_logprob": -0.0679381104807059,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3791.01,
+      "end": 3820.14,
+      "text": "it's awfully awfully difficult okay now one potential problem with this situation is my opponent can start taking his foot and moving it in this direction so that it takes a long time for me now to access the heel hook when we see this i point one elbow at placido and then i take my second elbow through underneath and i physically hold his heel and pull his shoelaces to my armpit so now both my elbows point at him when he tries to move from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.043051861186927935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3820.14,
+      "end": 3848.64,
+      "text": "it's shockingly difficult and now because his shoelaces are in my armpit the transition to the inside heel hook is incredibly quick and we get very strong breaks as a result once again from an ankle lace ashi garami i go through and we take a five point wedge from the five point wedge we convert to a six point wedge when he tries to hide his foot from me one elbow is pointing at him i take the second hand through and connect",
+      "source": "SPEECH",
+      "asr_logprob": -0.06479279551169147,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3848.64,
+      "end": 3884.72,
+      "text": "so both my elbows pointed him double elbow from the double elbow position it's such a quick transition straight into the inside heel hook and a maximal break let's go further into the cross ashi barami system and look at the double cross method of dealing with the release problem here we have placido in the cross ashi barami situation we know the general course of his escape is away turning out and we know that one great solution to this is to lock up the secondary leg okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.10043492022248887,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3884.72,
+      "end": 3911.62,
+      "text": "in the previous moves we saw the idea of creating what we call a five point wedge where i lock in wedging with two knees hips hand elbow from there we perform a knife hand we go through and we convert to a six point wedge which is extremely difficult for my opponent to pull away from okay everything we did so far involved coming back directly to the heel another option is to take my opponent's secondary leg and make that cross my center line",
+      "source": "SPEECH",
+      "asr_logprob": -0.08369908506950635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3911.62,
+      "end": 3940.67,
+      "text": "so that both of my opponent's legs cross my center line in opposite directions the way we do this is we move our head backwards as the head goes backwards i physically pull my opponent's leg across and i take a v grip on my training partner's achilles tendon as a result i can quickly push across the body and wedge over both of my training partner's ankles as he goes to pull away from me from here both ankles are well wedged in place i don't care whether you just go down with the arm",
+      "source": "SPEECH",
+      "asr_logprob": -0.04172926568067991,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3940.67,
+      "end": 3969.49,
+      "text": "or physically lock and achilles lock they're both good options okay once we get this grip when my opponent tries to turn his foot out in this direction it's so difficult for him to prevent me using a reach back i take my thumb and i go back and i touch my own back here's a common problem sometimes i coach athletes who say they have a difficult time securing the heel in this position it's usually because their head and body are leaning too far back and as a result they cannot get to the heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.06056583918703413,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3969.49,
+      "end": 3998.82,
+      "text": "whenever you see this problem simply sit up and forward by employing a forward shift so that my head goes to the same height as your training partners head as a result i can always reach back and secure my training partners heel if i have to i will use the strength of both legs to draw him back so his knee line goes back and i have the heel in place then from here we go over the top release and finish an interesting corollary to this position",
+      "source": "SPEECH",
+      "asr_logprob": -0.05073924811296566,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3998.82,
+      "end": 4030.14,
+      "text": "where both legs go across is that if you should lose your opponent's knee line in the course of the action and ultimately lose the leg and the leg comes out don't worry you're in the perfect position to renew your attacks simply by throwing your legs over the top you can go right back in on the other side anytime i take my opponent's arms through in this situation and bring the leg across my body anytime i lose my opponent's primary leg his secondary leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.08173723150325078,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4030.14,
+      "end": 4059.18,
+      "text": "will simply become your new primary leg and you can make effortless switches from one leg to the other okay let's quickly review the move as a whole we start off as we did the others we get a hold of our training partner's leg like so from here we go immediately to a five point wedge then we convert it to a six point from the six point wedge we move the head back past the foot across the center line and v-grip it to hold it in place we put a wedge on top",
+      "source": "SPEECH",
+      "asr_logprob": -0.11058859440308173,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4059.18,
+      "end": 4093.87,
+      "text": "and we sit up and forward to access the heel and from here you get a tremendously strong break we're looking at the cross ashigurami position and the method of breaking from there the inside heel hook so far everything that we've looked at has involved the use of both of our opponent's legs we're appealing to the principle of double trouble this is my personal favorite way of operating anytime we're in cross ashigurami it's incredibly controlling and essentially converts your ashigurami into a method of pinning your opponent's movement",
+      "source": "SPEECH",
+      "asr_logprob": -0.09418004833230186,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4093.87,
+      "end": 4122.67,
+      "text": "as i said earlier you'll see all of my students using this repeatedly in top international competition and they are able to hold some of the biggest strongest and most talented opponents for long periods of time and work their way methodically for the break it's an incredibly effective way of controlling people's movement out of ashigurami however there are always going to be times where you cannot access the secondary leg and you're going to have to go directly on the attack with one leg only under your control",
+      "source": "SPEECH",
+      "asr_logprob": -0.08396464330379409,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4123.18,
+      "end": 4152.77,
+      "text": "this substantially changes the way we operate in the position in this position because it means now i don't really have a method of stopping my opponent from turning out so instead of stopping the turning out i have to learn to control the turnout essentially when i say control the turnout it means controlling the speed or the pace of the turnout let's have a look at what i mean by this we've seen the central problem",
+      "source": "SPEECH",
+      "asr_logprob": -0.055497332816807236,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4152.77,
+      "end": 4180.4,
+      "text": "and any cross ashi around me is the turnout problem i would love to have heel exposure and get an inside heel hook on my opponent he knows that so of course he starts to turn when he starts to turn he positions my head in the one place that will make me ineffective in this position my head is now outside his legs to be effective in this position i need my head inside my opponent's legs only then can i easily access the heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.05073736088999202,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4180.4,
+      "end": 4208.45,
+      "text": "the happiest times are when your opponent turns into you because then he actually physically puts your head inside the legs and gives you the heel okay but smart opponents know that and so they're always turning away from you if i had the secondary leg then we could use all the methods that we saw previously to go in and successfully complete the attack but if i don't have the leg what do i do now well essentially what i have to do is i have to get my head back inside the legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.05751753731497696,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4208.45,
+      "end": 4238.46,
+      "text": "and i have to slow down the pace of my opponent's turn so that ultimately my turn is faster than his i have to play catch up so that i can get to the heel the problem is most of the time he goes first he's the escaping guy he bolts off and you have to play catch up a very very important concept whenever we work in this position is very simple to state essentially what's going on here is a race",
+      "source": "SPEECH",
+      "asr_logprob": -0.06335308890918205,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4238.46,
+      "end": 4268.82,
+      "text": "it's a race for my head position inside his legs if i can win that race i can access the heel let's understand something there's two ways to win a race of any kind i can make myself faster or i can make the other guy slower hussein bulk is the fastest man in the world i'm a fifty one year old cripple with a hip replacement if we get into a hundred meter race of course i'm going to lose very very badly",
+      "source": "SPEECH",
+      "asr_logprob": -0.05655570591435484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4269.39,
+      "end": 4298.03,
+      "text": "but if you let me shackle hussein bolt's legs together and tie his hands behind his back even i can win in a race of that nature it's not because i got faster it's because i made the other guy slower most of jujitsu is built along those lines it's about making your your opponent slower rather than yourself faster how does this work in this case how do i make placido slower so that i can control the pace of the roll let's look at that right now",
+      "source": "SPEECH",
+      "asr_logprob": -0.06843750111758709,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4298.7,
+      "end": 4328.59,
+      "text": "whenever I'm in this position and I see my opponent's getting away the first thing I like to do is put on a handbrake where I put my left hand around my opponent's knee and I physically hold the knee tendons don't just put your hand here superficially that's not going to slow anybody down I put my fingers all the way through and I bend my wrist 90 degrees so that it functions as a handbrake I close my elbow so when placidor goes to turn it won't stop him but it will slow him down",
+      "source": "SPEECH",
+      "asr_logprob": -0.07523930019086546,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4329.07,
+      "end": 4361.22,
+      "text": "the next thing i do is i take my elbow and i put it here in the inside position okay so i have a handbrake and an elbow break now the next part is in my opinion the most important this is a head post as we move over i'm going to put my head on the floor this creates a barrier for my opponent to roll over and slows everything down dramatically the fourth ingredient is my left foot",
+      "source": "SPEECH",
+      "asr_logprob": -0.07482328771480493,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4361.22,
+      "end": 4390.99,
+      "text": "it hooks here inside my training partner's left knee when he tries to pull his body around and continue his turn the combination of my head my leg my hand and my elbow dramatically slows him down so that when i start turning i get to the heel every time because my turn was faster than his not because i'm fast but because i slowed him down",
+      "source": "SPEECH",
+      "asr_logprob": -0.03805803582072258,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4391.25,
+      "end": 4428.0,
+      "text": "let's have a look at that again essentially here we have a race the race is for him to move in this direction and put my head outside of his legs knowing that if he can succeed in doing so i'll never access his heel okay so what i need to do is slow things down so i take my hand and i go in here and lock okay i put my elbow in place then as we go into the turn i put my head on the floor",
+      "source": "SPEECH",
+      "asr_logprob": -0.07158628073723419,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4428.0,
+      "end": 4457.82,
+      "text": "and my second foot locks in here at the knee when he goes to complete the turn it slows him down dramatically it means that i can get my head inside and access the heel so that as we emerge on the outside of the roll i have a heel in place and a potential break essentially what we're doing here is we're identifying the problem in the single leg situation as a shared spiral just as it was with the outside heel hook",
+      "source": "SPEECH",
+      "asr_logprob": -0.05235273091272376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4457.82,
+      "end": 4489.94,
+      "text": "we share the same spiral we're spiring in the same direction and i have to control the speed of the spiral in other words my spiral has to go faster than his i don't rely on my speed to get it done i rely on my ability to slow him down let's have a look one more time at this important sequence once we get into a situation like this and i don't have my opponent's secondary leg the first thing i'll do is that i'll put in a handbrake the second thing i'll do is this",
+      "source": "SPEECH",
+      "asr_logprob": -0.044043866456101796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4489.94,
+      "end": 4516.35,
+      "text": "so even as he begins to turn it's not as fast as he wanted to be then I put my head down on the floor and my leg goes across so that even as we emerge out the other side the heel hook is on now from here my hands connect and we get to a successful break this is my favorite way to deal with the cross ashi garami in situations where we have only one leg under our control",
+      "source": "SPEECH",
+      "asr_logprob": -0.13134191877701704,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4516.35,
+      "end": 4544.45,
+      "text": "essentially i put a series of basic simple mechanical breaks on my opponent my hand my elbow position my head post on the floor and my interfering foot in his leg this slows my opponent down sufficiently that i can win the race for head position get my head inside my opponent's legs and therefore access the heel so that as we share the spiral and roll through i come out at the end of the spiral ahead of my opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.06146460870303303,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4544.45,
+      "end": 4547.12,
+      "text": "with a fully locked in inside heel hook",
+      "source": "SPEECH",
+      "asr_logprob": -0.2160373263888889,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

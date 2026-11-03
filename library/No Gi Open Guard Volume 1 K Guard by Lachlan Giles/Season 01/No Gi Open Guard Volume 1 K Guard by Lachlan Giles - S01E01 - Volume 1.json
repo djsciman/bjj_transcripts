@@ -1,0 +1,863 @@
+{
+  "video_file": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E01 - Volume 1.mp4",
+  "chapters": [
+    {
+      "title": "Open Guard Overview - Intro And Overview - Introduction",
+      "start": 0.0,
+      "end": 157.398
+    },
+    {
+      "title": "Navigating The Series",
+      "start": 157.398,
+      "end": 361.793
+    },
+    {
+      "title": "How To Train This",
+      "start": 361.793,
+      "end": 493.515
+    },
+    {
+      "title": "Open Guard Positions",
+      "start": 493.515,
+      "end": 907.915
+    },
+    {
+      "title": "Gi Vs No Gi Open Guard",
+      "start": 907.915,
+      "end": 1030.241
+    },
+    {
+      "title": "Most Complicated Guard",
+      "start": 1030.241,
+      "end": 1156.108
+    },
+    {
+      "title": "Finding The Right Content",
+      "start": 1156.108,
+      "end": 1225.163
+    },
+    {
+      "title": "A Congruent Game",
+      "start": 1225.163,
+      "end": 1491.885
+    },
+    {
+      "title": "Inside Position Pros And Cons",
+      "start": 1491.885,
+      "end": 1595.011
+    },
+    {
+      "title": "1 In 1 Out Pros And Cons",
+      "start": 1595.011,
+      "end": 1725.766
+    },
+    {
+      "title": "Outside Position Pros And Cons",
+      "start": 1725.766,
+      "end": 1986.011
+    },
+    {
+      "title": "Sticking To This Style",
+      "start": 1986.011,
+      "end": 2069.266
+    },
+    {
+      "title": "Context And Strategy - Positional Hierarchy",
+      "start": 2069.266,
+      "end": 2314.921
+    },
+    {
+      "title": "Where Guard Retention Fits",
+      "start": 2314.921,
+      "end": 2365.809
+    },
+    {
+      "title": "Leg Across Body",
+      "start": 2365.809,
+      "end": 2450.097
+    },
+    {
+      "title": "Knee Line And Leg Locks",
+      "start": 2450.097,
+      "end": 2539.207
+    },
+    {
+      "title": "Careful Entering Leg Locks",
+      "start": 2539.207,
+      "end": 2685.095
+    },
+    {
+      "title": "If You Dont Want To Leg Lock",
+      "start": 2685.095,
+      "end": 2710.846
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 20.4,
+      "end": 50.58,
+      "text": "Before we get started with the instructional, I first want to say, please don't pirate this material. Athletes in Jiu-Jitsu, one of the few ways that we can actually make money is through instructionals like this. So if you could please get this the proper way and don't support pirating, that'd be great. So this series is on open guard offense and, or it could be that you've got a particular subset of this series, which is focused on a particular type of guard, for example, K guard or De La Riva and waiter.",
+      "source": "SPEECH",
+      "asr_logprob": -0.057641807912277576,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 50.58,
+      "end": 75.97,
+      "text": "position right so this is the this first chapter you're looking at now is a general chapter that will cover whether you're getting the whole open guard series or whether you're getting those individual uh instructionals now when i say open guard what i really mean is open guard playing with outside leg positioning i think open guards a term that gets thrown around a lot people who play butterfly guard often call that open guard for me i don't call that open guard i call that butterfly guard similar to",
+      "source": "SPEECH",
+      "asr_logprob": -0.03481394851330629,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 75.97,
+      "end": 103.6,
+      "text": "shin to shin where we're playing inside leg positioning i don't consider that an open guard for me open guard is having trying to get your feet in front of your opponent having outside leg positioning guards such as k guard and de la jiva obviously have your feet on the outside for outside leg positioning we also have reverse de la jiva and waiter which you do actually have one leg on the inside but i consider this part of the open guard system that links really well with our entry points",
+      "source": "SPEECH",
+      "asr_logprob": -0.05098054805124293,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 103.6,
+      "end": 131.34,
+      "text": "and then some getting further through into leg entanglement. It's a little bit on single leg x-guard, some on the 70-30 position, the backside 50-50, and the baron baller. What we're not covering in this is guard retention. Guard retention is a huge other topic, and I've got an instruction on that with Ariel Tabak, the guard retention anthology. So check that out if you're wanting to focus on guard retention. In this first chapter,",
+      "source": "SPEECH",
+      "asr_logprob": -0.10816141008173377,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 131.34,
+      "end": 166.19,
+      "text": "I'll very briefly touch on guard retention. But otherwise, it's really going to be about offense, which when I say offense, within each position, there's a little bit of retention. Like once you have De La Riva, there's a little bit of guard retention within De La Riva to keep you on the front foot. I will be covering that. What I won't be covering is when, for example, you lose De La Riva and someone's in your open guard trying to pass and you no longer have control of the grips. The idea of this first chapter is we're going to give you an overview of",
+      "source": "SPEECH",
+      "asr_logprob": -0.037259614668213405,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 166.19,
+      "end": 196.11,
+      "text": "open guard series and also try to set you up so you're able to learn the rest of the components really well because we kind of it's really segmented into positions so it's segmented into the k guard de la jiva waiter and so on there's about seven different positions covered within this and they go quite deep into that but this first chapter is to give you an idea a general idea of what those positions are how they fit together and i'm also going to",
+      "source": "SPEECH",
+      "asr_logprob": -0.053426106460392475,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 196.11,
+      "end": 221.55,
+      "text": "provide a little bit of a basic game plan i think one of the critiques i've had on some of my instructionals i tend to go quite deep show a lot of detail i probably aim this really almost at a i aim it as in like what would i myself have liked to learn maybe three or four years ago as a black belt so i'm putting a lot of detail in and i expect people to be using this series over you know it should be over a couple of years and you keep coming back to it and",
+      "source": "SPEECH",
+      "asr_logprob": -0.0376068688226196,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 221.55,
+      "end": 251.65,
+      "text": "identifying new little bits and problems you're having and how to solve them. It's not something you're meant to watch all at once. So because of that and because of the depth of information there, it can be hard to just sit in and figure out the general idea behind it because I'm putting a lot of detail in. So this first chapter is to give you kind of a broad overview and the main things we're looking for and then the individual chapters start to go into more depth on those. I suggest that you look at the",
+      "source": "SPEECH",
+      "asr_logprob": -0.0245916189964522,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 251.65,
+      "end": 276.56,
+      "text": "primary attack so i have the have the techniques labeled if you don't have the labels for the technique then you need to be watching it online on the website because on the website you should be able to see the name of the of the the technique or the topic of the thing you're watching and by doing that you should be able to look for the primary attack that's the first thing that you want to learn or be good at in the position so when i get to for example the 50 50 position",
+      "source": "SPEECH",
+      "asr_logprob": -0.04799659594450847,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 276.56,
+      "end": 304.74,
+      "text": "what's the main move i'm going for learn that first get good at it and then you can start going off counters to counters the other thing you're going to want is to understand the concepts behind what's happening and i think that's something you can probably you can often with the concepts watch through that once and get a really good understanding of what we're trying to do in the position and how the controls work and what your opponent's looking for so i suggest when you go to a chapter in a particular chapter watch through the concepts and do that primary attack",
+      "source": "SPEECH",
+      "asr_logprob": -0.01054341853719897,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 304.74,
+      "end": 333.12,
+      "text": "Try that out from there, have problems, things are going to work, things are not going to work, things that aren't going to work. You can then start to look through the instructional and build a game based upon that. The order that I recommend you approach this is first go through the two biggest chapters, which are KGuard and De La Hieber. These are the main entry points. And then from there, you can start working through the layers. So if you're doing KGuard and you're ending up in...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0926339250457074,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 333.12,
+      "end": 369.33,
+      "text": "for example 70 30 or single leg x then you can go to that section now you don't have to go all the way through k guard you can just kind of do the primary attacks and then if you find that from there you're working out into these other positions then you can start exploring those as well i tend to talk a little slower than i perhaps should because i'm trying to get the make sure i say the right thing but if you wanted to you can put it on 1.5 speed and it'll make me talk a little quicker talking about how to",
+      "source": "SPEECH",
+      "asr_logprob": -0.047423245091187324,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 369.33,
+      "end": 398.03,
+      "text": "like talking about using this series so how to drill and how to best learn the content in terms of actual application so i recommend drilling first and specific training the positions too so at first you want to be good at the movements obviously first you want to understand what you're doing so you can watch the concepts and so on then you want to be good at the movements and not have to think about them when you're rolling so if i was going to do this kayak let's say it's k guard i would be maybe drilling my entry into into backslide 50 50.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06229619435642077,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 398.03,
+      "end": 427.18,
+      "text": "and we can do reps of this okay it's good first just the base movement maybe our primary attack to start going close guard okay guard backside 50 50 and i might put a five minute timer on and repeat that that movement over and over again just to really solidify what i'm doing once i've got that then we want to do specific training and you can do that at various stages throughout the movement so i've got higher again",
+      "source": "SPEECH",
+      "asr_logprob": -0.10569324781154764,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 427.25,
+      "end": 457.46,
+      "text": "For specific training, it might be that at first I want to start getting good at when I'm in the kega position, getting the leg up and getting it on top. So we're going to start here. Kai is going to get back. We might start here. Kai is going to resist. We shake hands and we go from here. I'm going to try and get to my position. He's going to try to escape. If he escapes, okay, cool. I'm going to reset, go again, start from here and we go again. And this is a great way to learn. And you just troubleshoot the area that you're having.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10789233881191615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 457.46,
+      "end": 485.73,
+      "text": "difficulty with and start from there so if i'm finding it hard to get to k guard then i might i might work from you know this position where i've got control of i've got my feet under the armpits i might work a little earlier if i'm finding that more difficult if i'm finding it difficult once i get to the backside 50 50 position we might start from here and i'll do my training from here so you can really hone in based on your areas you're having trouble with and that's how the instruction was laid out you should be able to find that the solution to the issue you've",
+      "source": "SPEECH",
+      "asr_logprob": -0.051568799261604584,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 485.73,
+      "end": 518.98,
+      "text": "you've got and you can train that position. I recommend starting from there, going for a good five minutes just on repeat and anytime you're out of position, reset. So I just want to go through the guards that we're going to be playing in this series. So when we're against a kneeling opponent, so the first guards are our entry points into getting control. So the first one we're going to look for against a kneeling opponent is going to be K guard. So I'm going to be looking",
+      "source": "SPEECH",
+      "asr_logprob": -0.11236857142403861,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 518.98,
+      "end": 558.21,
+      "text": "which is where my foot's on the outside, knee's on the inside, and that lets me get into the K guard position here. So I'm officially in the K guard position now, foot on the outside, knee on the inside, holding onto the leg, and this can start to set me up to get into some of the deeper guards. If I'm against a standing opponent, I'm usually looking to get to De La Riva. So my foot comes around the leg as a hook, gripping onto the ankle. So this is our other entry point.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08253205077260987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 558.21,
+      "end": 597.89,
+      "text": "De La Jiva. K guard when they're kneeling, De La Jiva when they're standing. The one extra one, which is based on my opponent's reaction, if they go to do a cross knee through, is reverse De La Jiva here. So I get my inside hook now. So if you went back before, De La Jiva was when my foot here went from the outside and hooked Mikhail's leg. Reverse De La Jiva is now going to be when my foot goes from the inside and hooks Mikhail's leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09735054140505583,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 597.89,
+      "end": 634.11,
+      "text": "I really only use this one. This reverse De La Riva is used only as a reaction to him going in for this. I don't look to attach to reverse De La Riva from the start. So if I've got someone standing, I look for De La Riva. Only if he goes for the kneecap when he's standing will I go to reverse De La Riva and play from here. So from these primary entry points, we have some secondary guards that you don't immediately get to, but you can get to from these guards that we first entered.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05458818830675998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 634.11,
+      "end": 701.58,
+      "text": "One example would be waiter where I start to reach towards the far leg. Mikhail drops down to his knee and I swing my hips back. This is the waiter position. Another example is the single leg X guard and X guard where we can start to attach into the leg here. So this would be single X if I've got an overhook here and X guard if I'm hooking onto the far leg like this. The other...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05966689642314073,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 701.58,
+      "end": 747.68,
+      "text": "secondary position that we'll work from is the 70-30 where we've passed the leg across the body okay so this could be 70-30 where i've got essentially like my feet um hooked in front of the the body here or it could be 50-50 if i thread my leg across mccall's leg here okay so we're working with all sorts of fractions so what you'll find is each of those secondary positions can be found from those primary positions so from de la java",
+      "source": "SPEECH",
+      "asr_logprob": -0.08453124806284905,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 747.68,
+      "end": 775.57,
+      "text": "K guard and from reverse de la jiva you can often get into 70-30 into single leg X or into the waiter position. From there we have entries to our really like end stage positions where we're looking to either finish take the back or potentially sweep. Example of that would be the backside 50-50 where I chop Mikhail's knee down and I've got 50-50 here with the leg pinned where I can start to look for a heel hook.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11726887819046776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 781.87,
+      "end": 830.5,
+      "text": "we've got the berambolo if we can knock our opponent's hips to the ground we can look to a back take from here and we've got what i'll call like a standing crab ride where i've spun out the back and i've pulled my feet behind here looking to take the back from here another finishing position that we can look for is to attack the upper body where i can start to go for essentially what we call a choiba or a prone arm lock here",
+      "source": "SPEECH",
+      "asr_logprob": -0.07216494599568475,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 830.5,
+      "end": 869.33,
+      "text": "and look to get the finish from that so this will often come when someone's really going upper body heavy against us trying to attach to the legs so again each of these finishing positions can often be found from those secondary positions or from those primary entry points as well so within this you're going to find that if you can link these positions together that creates a really good open guard and no matter where your opponent goes you can keep them within that system so you really got systems within a system that work together",
+      "source": "SPEECH",
+      "asr_logprob": -0.02798190026885212,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 869.33,
+      "end": 939.94,
+      "text": "until we either get a sweep a back take or the leg lock finish talking about the difference between gi and no gi in in terms of open guard and whether i would actually play this this same style in the gig i mean so there are first off there are some big differences in open guard for the gi and no gi the main difference is the ability to control posture and control the upper body so kaya's standing up let's say i've got open guard here",
+      "source": "SPEECH",
+      "asr_logprob": -0.07862903193760944,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 939.94,
+      "end": 969.55,
+      "text": "In Nogi, it's very difficult to control the upper body. If I'm trying to reach for the head, first off, that's far away. And second, even if I do, I can't really hold that long. You can easily like clear that grip and I don't have the head anymore. Same with the, I can hold the arm, which can be okay, but it's not, it's very hard to actually break Kaya's posture down and it can probably reasonably easily circle that grip. We still use that grip, but it's not as good as what we can get in the Gi. I don't have a Gi on, but in the Gi, you know, I've got a collar grip, which I can.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0630544372143284,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 969.55,
+      "end": 994.72,
+      "text": "Cool. Sorry, I won't wreck Ureshi, so just go with it. So I can break guy's posture. I can put things like lessos in, and these really tie up our opponent in open guard. Okay, so that's the big difference. We now, once I've got that, I've got ability to attack the upper body really well. In the gi, I can shoot omopladas, triangles. The upper body attacks are good. Really, in no gi from open guard,",
+      "source": "SPEECH",
+      "asr_logprob": -0.13612913354387823,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 994.72,
+      "end": 1018.5,
+      "text": "it's predominantly we're just getting to the legs okay which absolutely works in the gi as well in fact i would play the same game that i'm playing no gi in the gi i'd probably add a few um lassos and some things which help with the guard retention but you can you can definitely still have predominantly leg based entanglements and working to get into de la java k guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.10791015708819032,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1018.5,
+      "end": 1052.98,
+      "text": "single leg x7030 all these positions that we're going to cover so for me I would actually have pretty much the same game gi and no gi at the moment except for the ability to control the upper body grips and posture all the styles of guard to play I think open guard is probably the most complicated to learn it's the reason is there's a lot of variables at play and you've got to deal with a lot of things and the timing and the speed everything happens a bit faster so",
+      "source": "SPEECH",
+      "asr_logprob": -0.11320312768220901,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1052.98,
+      "end": 1082.7,
+      "text": "Because of that, it takes a long time to learn. So if Kaya's up, I'm on bottom. If I'm trying to play open, guys, especially in this open position here, I've really got all four of my limbs that could be engaging on Kaya, and he similarly could be using his feet to be turning left, right, forward, back, and his arms could be controlling my legs and my hips. There's a lot of different directions he can go. He can try and pass through, around, under the legs. It's all quite open.",
+      "source": "SPEECH",
+      "asr_logprob": -0.061490887062003216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1082.7,
+      "end": 1108.1,
+      "text": "As I said, the complexity in that makes it very difficult to learn, but I also think that makes it the most effective because when you get good at this, you can become very good at timing and dealing with each limb. It takes longer to get good at, but once you get good at these things, it's harder for your opponent to have the tools to develop defense to that. It requires more out of them as well to actually be able to defend. So once we start...",
+      "source": "SPEECH",
+      "asr_logprob": -0.052890623733401296,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1108.1,
+      "end": 1137.66,
+      "text": "getting good at timing and pummeling and having all these different options that we can throw at our opponent, we have a really effective guard. If we compare it, for example, to half guard, so kind of down on his knee, here it's a lot slower, so things happen, you have more time to react. Also, it's not completely, there's battles that will be going on with our legs, but they're a lot smaller and a lot slower, and we're really kind of anchored down with our lower body. So it starts becoming,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09234775666497712,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1137.66,
+      "end": 1173.18,
+      "text": "There's less options, less variables at play in a position such as half guard, which obviously I like half guard. It's a good guard to play and I think it's a great one to start with because you can learn to be good at it reasonably quickly. Open guard I do think is probably more effective, but it takes a longer time to get good at it. So when navigating this instructional, where should you look for entries? So obviously if you're looking at a section on, for example, the waiter position,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07740162037037036,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1173.18,
+      "end": 1202.58,
+      "text": "then in the waiter section, I'll show some entries in there, but if the entry is from De La Riva, for example, so it's De La Riva to waiter, the more detailed explanation will be found in the De La Riva section. So I'll be showing kind of, I want you to think about like we're in De La Riva, what's my options from there? And I'll go through in a lot of detail about what to do from when you're in De La Riva. One of those options would be to branch out into the waiter position, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.04265372980866702,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1202.58,
+      "end": 1237.9,
+      "text": "then you've got the section of now we're in waiter what do we do from there okay and in that waiter section i will just briefly recap some of the entries and so to give you context of how we got there but if you're looking for info on how to get into detailed info on how to get into the waiter or any of the other guards that you're that you're looking at then go to the section where you're getting there from i think it's really important that your game is congruent in that the guards that you play fit well with each other you can choose",
+      "source": "SPEECH",
+      "asr_logprob": -0.014201536324759156,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1237.9,
+      "end": 1267.89,
+      "text": "some types of guards that don't fit with other types of guards. And if you're trying to structure a game like that, it won't really work. So I tend to break it down into three main subtypes of guard player. There is inside positioning. This would be putting my feet on the inside. I could use something like shin to shin here. It could be if Michael's on his knees. I use butterfly guard. Or even something like half butterfly. So you can see in each of those scenarios, my feet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08281249844215133,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1267.89,
+      "end": 1298.67,
+      "text": "have gone to the inside. There's half guards. So this is where one foot's on the inside and one foot's on the outside. So we've got half guard here. Mikhail stands up. I might be in a sit-up guard. This tends to be something people will play when they're being quite aggressive, coming forward, trying to attack by attaching to a leg, like a wrestling style of attack. Even within that, you've got deep half guard. So Mikhail comes down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11778846125190075,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1299.06,
+      "end": 1326.61,
+      "text": "Here, one leg is trapped between both my legs. I've got one leg inside, one leg outside, and reverse De La Riva. I would consider similar to that. One foot's inside, one foot's outside, like this. Lastly, we've got outside positioning guards. De La Riva, K guard here. I'd even put close guard into that too. And these link together really well, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.132543100365277,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1326.61,
+      "end": 1355.95,
+      "text": "Generally, what you'll find is that if you're playing with outside league positioning, other outside league positioning guards will link really well with that K guard, fits really well with a game based around De La Riva or Close Guard, for example. If you're playing inside league position, if you're playing Shin to Shin, then you're probably going to suit well to play something like Butterfly Guard. If you're playing Half Guard, you're probably likely to work well with things like Sit Up Guard, Deep Half Guard, Reverse De La Riva, and so on.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05527836284717592,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1356.05,
+      "end": 1385.41,
+      "text": "The main reason is usually when you start your match or when you have some opponent coming towards you, one of the first choices you make is, what am I doing with my feet? Do I want them on the inside? Do I want one in, one out? Or do I want them on the outside? You can link one in and one out reasonably well. So a half guard or a reverse de la jiva, for example, can work quite well with an outside positioning guard. You see we cover reverse de la jiva in this instructional. Similarly,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04701087118490883,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1385.41,
+      "end": 1413.71,
+      "text": "if you're playing half butterfly so an inside leg positioning guard that can link in quite well with a half guard what doesn't link too well is playing butterfly and something like k guard where my feet are on the inside and then i'm trying to take both feet out to the outside so my car's on his knees here you'll see trying to play butterfly here and then trying to like take my feet out to the outside here it's kind of often too big of a movement and it won't fit well very congruently",
+      "source": "SPEECH",
+      "asr_logprob": -0.0538399172419647,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1413.71,
+      "end": 1442.83,
+      "text": "congruently as a game similarly to when i was playing k guard and then trying to put my feet back into a butterfly you'll see how awkward that looks and it's going to give your opponent big opportunities to to counter attack you if you're trying to mix things that don't work together well there is one other type of guard that i would categorize and i think this is almost always an upgrade to do this which is to get into a leg entanglement okay so leg entanglement being where essentially i get underneath",
+      "source": "SPEECH",
+      "asr_logprob": -0.03605067326086704,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1442.83,
+      "end": 1470.53,
+      "text": "Mikhail's hips and I'm attached to one of his legs. So we could say single leg X is a leg entanglement. We've got that 70-30 position. We've got 50-50. You could probably slightly classify even waiter to some degree as part of a leg entanglement or at least a great entryway into the leg entanglement. The reason why this is good is we've now got our opponent's weight on top of us. We can start spinning out towards the back. We can start to attack leg locks on the...",
+      "source": "SPEECH",
+      "asr_logprob": -0.054216056034482756,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1470.53,
+      "end": 1501.81,
+      "text": "on the leg we've attached to we can off balance them really well because they're they're sitting right on top of us we've got their weight that we can adjust and move all right so each guy any guard style you play whether you play inside leg positioning outside leg positioning or uh one in and one out any of those half guard variants if you've got the ability to go to a leg entanglement it's generally an upgrade to do so so even though my legs are protected what",
+      "source": "SPEECH",
+      "asr_logprob": -0.06999684509002801,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1501.81,
+      "end": 1530.0,
+      "text": "does start to become vulnerable by playing inside leg position is I have to start bringing my upper body forward. This exposes me to the chance of upper body attacks. My car could potentially look for my neck, he could look for Kimuras and arm locks and upper body attacks from here. Another big issue is I've given up my first layer of the guard. So you can definitely have good retention if you play inside leg positioning but I've given up my strongest",
+      "source": "SPEECH",
+      "asr_logprob": -0.1099567802504022,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1530.0,
+      "end": 1558.26,
+      "text": "attack for guard retention which is my ability to step and push away as a stomping action okay so if you're against someone big then you want your strongest muscles your quads and your hamstrings and your glutes able to kick and push away to make distance as soon as you put your feet on the inside you've taken away your ability to do that well now i'm relying more on my my shin and my upper body to start making space and this",
+      "source": "SPEECH",
+      "asr_logprob": -0.032757301612392715,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1558.32,
+      "end": 1587.9,
+      "text": "means that Mikhail's one step closer to passing my guard and I'm having to start to use a bit more strength to actually keep him off. So we have given up one layer of the guard and that can mean it's more likely that you get your guard passed if you're playing this style of guard. So an issue there is that if you're playing inside league positioning, I don't feel like it scales up really well against bigger opponents. Of course you can play inside league positioning against someone who's bigger, but if they're bigger and quite skillful...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06037850382513013,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1587.9,
+      "end": 1621.94,
+      "text": "Personally, I would not be trying to play this guard. I'd be much more likely to be playing an open guard with my legs on the outside. Let's talk about the pros and cons of using a half guard style or one in, one out. One of the pros of this is that I feel like it's quite an aggressive style. I'm coming at my opponent moving forward. So we're here. I'm usually sitting forward, trying to force the action here, trying to attach to the hip. Mikhail's standing. Then I'm trying to attach to the leg and start to come up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06756250023841857,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1622.19,
+      "end": 1652.11,
+      "text": "For me, I would often use this style, trying to attach to the leg and work up for a single, especially in a scenario where I had a short amount of time that I had to get ahead. Another benefit is you don't need a particular body type. If you're really inflexible, really stiff, then you can still play half guard really well. Whereas some of the other guards, if you're really stiff, you're going to struggle to lift your hips up or even some people struggle to do too much of a sit-up. You can play variants of half guard where you don't even need to sit up. You can sweep your opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034443430221863906,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1652.11,
+      "end": 1679.01,
+      "text": "by almost lying flat and rolling over from there. Okay. So I really like half guard. It slows the game down. You can incrementally improve your position and anyone can do it. On the downside for half guard, we are at close range again. So I've given away my layers again. I no longer have a foot in front of my opponent. So Mikhail's got a good chance at actually squashing and closing the gap on me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06888440507714466,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1679.01,
+      "end": 1708.08,
+      "text": "It doesn't scale particularly well against big opponents as well. So if Mikhail starts to put his weight on me, a lot of what's keeping him off is potentially my upper body or a knee shield, which can be strong and get a knee shield, which is strong. I think you have a little better ability to keep them off you than from an inside position where I don't actually have that knee shield available. But the knee shield can be strong, but not as strong as actually getting our feet in front like we would with outside leg position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03809458017349243,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1708.08,
+      "end": 1739.46,
+      "text": "And I also, similar to the butterfly, I do expose my upper body to attacks. Often Makai can start to reach for my head, start attacking upper body attacks such as the Kimura, the front headlock position, and potentially arm locks from here as well. Now let's talk about outside leg positioning, which is really having your feet in front of your opponent or hooked on the outside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08141196991612272,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1739.46,
+      "end": 1768.48,
+      "text": "Pros of this, it's great for getting to leg entanglements. We can start using these open guards to get in towards the leg, set up leg attacks. It's probably the best for chasing the back or exposing the back as well. Because we're starting to make an angle around the outside, we're actually starting to turn towards the back where we can start to look to take the back. There's almost no threat of upper body submissions. So because both feet are always engaged and either",
+      "source": "SPEECH",
+      "asr_logprob": -0.034486061875142304,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1768.48,
+      "end": 1793.71,
+      "text": "on the outside or in front of Mikawa, it becomes very difficult. If he wants to attach to my head, it's very difficult to get through that, especially when we've got our arms in front as well to defend. Similar, it's very hard for Mikawa, so he could have gone for the head, could go for the upper body anywhere, arm locks, kimuras, very difficult to dive in because the legs are always in the way. Because we have this extra layer, I would say open guards are the hardest guards to pass.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07209429693849463,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1794.32,
+      "end": 1823.74,
+      "text": "Whenever I think of someone throughout my years of training, people who I found the hardest to pass, they always played outside league positioning. There's some lightweights, people much smaller than me that I've rolled with before, and I've come away going, geez, that's a really good guard and really hard to pass. And there's always been someone who's playing with their feet with outside league positioning because we've got that extra layer. We've always got two feet working that we can pummel to start to make space and make distance. And going with...",
+      "source": "SPEECH",
+      "asr_logprob": -0.044070513839395635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1823.74,
+      "end": 1852.64,
+      "text": "that having our feet in front, our strongest weapon being available to attack our opponent, it's the best, in my opinion, the best guard to use if you're going against someone bigger. If you want your jiu-jitsu to scale up against bigger opponents, playing outside league positioning guards is probably the best way to do it. Obviously, I used it at ADCC, being in the openweight division. Look at guys who have had success at larger weight divisions. Look at Mikey Musumeke in...",
+      "source": "SPEECH",
+      "asr_logprob": -0.040094340922978686,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1852.64,
+      "end": 1882.18,
+      "text": "in the gi that was, but he's able to, you know, as a rooster weight. Rooster weight? He can make rooster weight. Okay. Sometimes rooster weight. And going against enormous opponents in the gi, he's playing outside league positioning. You don't really see that for people who are playing half guard or inside league positioning at the highest level. So outside league positioning is probably, in fact, almost certainly the best guard to play if you want to have a game that scales up against bigger people. The other advantage of",
+      "source": "SPEECH",
+      "asr_logprob": -0.10135508955052469,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1882.18,
+      "end": 1914.7,
+      "text": "open guards is the type of leg entanglement that we can get to. So generally by having my feet on the outside, we'll talk about this a little more, but when I enter the leg locks, there's less risk of a back take because I've got my feet starting from the outside and they can block that entry. Often when we go from the inside to enter, we start risking our opponent rolling through for back takes and can potentially expose our back. The downsides of playing outside leg positioning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07072172846112933,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1914.74,
+      "end": 1939.81,
+      "text": "Well, obviously our upper body is safe. We do have to be aware of what we're doing with our legs. There's chance that our opponent sits back for leg locks. Because we're leading with our legs more, there's more chance of that. So we need to be really good at leg lock defense if we're going to play this style of game. We discussed this earlier, but it's probably the guard that takes the longest to learn to play outside leg positioning because of the amount of variables available. There is some...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06995412734670377,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1939.81,
+      "end": 1968.4,
+      "text": "flexibility component to this definitely you can play open guard if you're not particularly flexible but it's going to be easier and more effective if you do stretching as well and are able to to pummel back with your feet and potentially use invert based movements as well being able to spin along the ground is going to help you get angles to start to attack so in summary outside league positioning guards the focus of this series it's a low risk high reward game to play so we can",
+      "source": "SPEECH",
+      "asr_logprob": -0.02843338764811817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1968.4,
+      "end": 2002.06,
+      "text": "the high reward is we can get into leg entanglements we can get the finish from the leg locks we can go to sweep or to take the back and the low risk part is it's very hard for your opponent to pass your guard or to get any attachment to your upper body so it's a really good game to play especially for the smaller athlete we talked about having a congruent style and guards that mix together well and really this open guard series the open guards we're presenting here all fit together as a",
+      "source": "SPEECH",
+      "asr_logprob": -0.029710036183062654,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2002.06,
+      "end": 2029.12,
+      "text": "as a system and I want you to I think ideally actually I think this is the best way to do it is just playing these guards don't actually go to other guards and try to play from there there are ways you could make other guards work you could link half guard in with this you could link butterfly in with this but in some ways you're going to be breaking some of the rules that we're that we're thinking about for good guard retention to do that so for example one of the",
+      "source": "SPEECH",
+      "asr_logprob": -0.051171876601874826,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2029.12,
+      "end": 2052.69,
+      "text": "the major things in playing this outside positioning style is that we don't want our legs going inside okay this is we're considering that a bad thing we don't want to play guards where we put our legs in and start to attack from there so not that you can't be good from here but you're now potentially opening up a big gap in the style of guard you're playing and it could work against you it's better if you're playing",
+      "source": "SPEECH",
+      "asr_logprob": -0.028906250476009317,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2052.69,
+      "end": 2098.03,
+      "text": "from outside positioning to stick to outside positioning. And any time, for example, if Kaya forces my leg between his legs, then I need to be thinking about getting that leg back onto the outside and keep going for those guards that we're working. K-guard, De La Riva, reverse De La Riva into those leg entanglements and working from there. Positional hierarchy in the system that we've got going here and what we're considering an upgrade in position. All right, so we've got the end points of the system.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1180862831858407,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2098.03,
+      "end": 2126.22,
+      "text": "If I can, in the end, I want to get to either backside 50-50. I want to get to backside 50-50 here. This is obviously an excellent point to finish or to sweep and come on top. I want to get to that standing crab ride. So beat out the back here. If we can get to here, I can look to take the back or, again, enter leg entanglements. Or I want to get to the bear and bowler position. So knocking Kaya's hips to the ground and looking to take the back from here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07103466574384384,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2126.22,
+      "end": 2153.26,
+      "text": "the other one was the prone arm bar position where we can start to attack this arm so the idea is that we can get to from any of the guards that we cover we could end up in immediately in those end stage positions and we should look to do that as a part of our positional hierarchy otherwise there's a general progression from uh non-leg entanglements into leg entanglements which is which is an improving position okay so what i mean by that",
+      "source": "SPEECH",
+      "asr_logprob": -0.0655751294119561,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2153.55,
+      "end": 2182.74,
+      "text": "Our main entry points, you can't just start in a leg entanglement. You've got to get there. And to get into the leg entanglements, we've got positions such as the K guard. So you see here, Kaya's, my leg's in front of Kaya. His leg's behind my leg. So I'm not really in a leg entanglement. I can work though to start to bring his leg in front of me. So you can see now his leg's in front of me. I've upgraded the position. I'm now in a leg entanglement. His hips are on top of me. It's a great...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09521132857679464,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2182.74,
+      "end": 2211.42,
+      "text": "position now for me to start to further advance my position or get the finish. So we're looking to get to these leg entanglements. We've got K-Guard and De La Hiba as our main ways we're looking to get there. Taking a step back, the position we don't, out of all the positions we cover, the least good position is reverse De La Hiba. So if the kayak comes in for a knee cut, why is this the least good out of the positions we cover? My leg's been put to the inside. I'm not actually playing outside leg position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09431249690055847,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2211.42,
+      "end": 2238.53,
+      "text": "positioning technically i'm in a little danger that the kaya actually starts to come in and get good positioning here so even though we do cover quite a few attacks from reverse de la jiva one of our main things is it's a positional upgrade is actually just to take my leg back out okay so then i can continue with k guard or or go to de la jiva and continue to attack from there in terms of leg entanglements so again that's when the legs come in front of my leg i'm not in one now i'm in de la jiva",
+      "source": "SPEECH",
+      "asr_logprob": -0.06084994509302337,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2238.53,
+      "end": 2268.26,
+      "text": "there's a there's a positional improvement here as well okay so the first one i'm going to talk about is the waiter position all right where i'm here i actually i technically don't think this is a leg entanglement because technically kaya's legs behind my leg although we're getting pretty close to that he is still he's starting to hover over the top of me i've underhooked the leg i am starting to isolate it it's not far off from being what i would consider a leg entanglement which would be single legs if you just watch it i bring the the leg in front of me",
+      "source": "SPEECH",
+      "asr_logprob": -0.06367807232198261,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2268.26,
+      "end": 2297.41,
+      "text": "So now it's in front of my left leg. I've actually got the leg entanglement, single leg X. So that would be a positional upgrade. I've improved my positioning going here. Even better if we have a leg entanglement and leg across body. We talk about why leg across body is really good later, but when you've got the leg across body, this will open up a greater chance to attack. So we get to leg entanglements, leg across body, and then from there, really the positional upgrades from here are either sweeping, getting into the leg lock, or...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07301919526002539,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2297.41,
+      "end": 2344.99,
+      "text": "towards taking the back for those finishing positions. So where does guard retention fit into this? Okay, so if you've got your grips, then there's retention within the position and we're okay, we can keep attacking and that's what we're covering. I want you to think of guard retention as kind of a shell that you're going to go into when things go wrong. So let's say Mikhail frees his leg and now he's like starting to get around. Here's where I want to go into my guard retention postures. Okay, so I'm still",
+      "source": "SPEECH",
+      "asr_logprob": -0.09235963755744998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2344.99,
+      "end": 2378.64,
+      "text": "I might have outside leg positioning technically, but I want to be focusing on guard retention right now because Mikhail is controlling the grips and I don't have an established guard. So that's when all the stuff that we cover in the guard retention anthology is important to get back to control. Okay, now I've controlled the grips, I'm into the open guard game that we're playing now. So an important concept to understand throughout this series is getting the leg across the body. It's generally an upgrade.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06008184381893703,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2379.5,
+      "end": 2408.7,
+      "text": "With the leg on the outside here, so saying it's like the same side here, for example in single leg X, then it's going to be harder for me to do something like a back take. Mikhail's leg's in the way of me actually getting towards his back. If I'm able to pass his leg across my body, I now start to threaten the ability to come out the back. So whenever we can, we want the leg to go from the near side and take it to the far side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04066880757563582,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2408.7,
+      "end": 2437.44,
+      "text": "The other advantage of, well, some other advantage of this as well, Mikhail will find it more difficult to face me. Almost by definition, because the legs now cross the body, it's much harder to get his upper body facing me and use his grips to start dealing with my upper body or my legs. When his legs back on this side, he's facing me, he can start dealing and control my grips a lot better. And we also get to expose the most powerful.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05125000029802322,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2437.44,
+      "end": 2472.74,
+      "text": "leg lock which is the inside heel okay so now that the legs across the body at any point that i can start to expose the heel then i've got a really strong finish available an important thing to consider because we're going to be looking for leg locks and we're also looking to not get leg locked is just the concept of your knee line okay so if i can manage to capture kaya's knee line past my hips then i've got a chance a good chance at actually finishing a leg lock",
+      "source": "SPEECH",
+      "asr_logprob": -0.05356590494070903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2472.74,
+      "end": 2500.08,
+      "text": "Okay, so if I connect my grip, let's say we're going for an inside heel hook and his knee's up around the line of my hips, I have a great chance of getting the finish. If his knee is below the line of my hips, chances of actually finishing here are low. Okay, so if you're looking to enter leg locks, especially from on top, so now Kaya's come up on top and I'm playing guard, K guard, we're here. I'm going to want to be making sure my...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10546875359224421,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2500.08,
+      "end": 2530.5,
+      "text": "I capture his knee line and I don't let his knee line free past the line of my hips where I'd be missing the leg lock. And the same thing is going to apply in reverse. Now, maybe we'll go a waiter. So if I'm going to step out here. So if I'm worried about Kaya leg locking me, I want to be keeping my knee below the line of his hips. If he tries to leg lock my foot now, you're going to find that really difficult to get any leverage. If you start to shoot your leg up too deep and he's starting to get the line of my knee past his hips, now I have to be worried.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05939716142965547,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2530.5,
+      "end": 2564.88,
+      "text": "Okay, so just be aware of what's happening with your knee line, particularly in areas where you could be vulnerable to leg locks. I just want to talk about being careful on the way that you enter for leg locks. Because as I get really, my current thoughts nowadays, just about every leg lock entry is really an opportunity for your opponent to take your back. So you need to be very careful about how you approach entering the legs. In fact, think about, let's go back to like when I first.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07709315854985758,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2564.88,
+      "end": 2594.58,
+      "text": "started doing leg locks I'd be happy to do this one leg coming over one under and reach for the leg okay and here I am exposing so much by doing that having having a leg inside and just shooting the other leg over the top this is really dangerous to do something like that and you see people still doing some variants of those entries these days and I think once people get good at countering them you're going to stop seeing those those entries you want one leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.07172539687537133,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2594.58,
+      "end": 2622.54,
+      "text": "to really work as a block or a frame as you enter. That's why I like K-Guard so much. When I've got my leg here blocking his hips and blocking access to my back, I can start to enter into the leg without risk of the back take occurring. Okay, so we're gonna want to be looking for having structures in place like this so that when they go for a back take, they won't be able to get it. Similarly, looking to enter something like the saddle against someone who's",
+      "source": "SPEECH",
+      "asr_logprob": -0.08007812720757944,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2622.54,
+      "end": 2649.22,
+      "text": "who's standing when i look to reap like this it usually means i've got one leg i'm trying to thread through and the other one i'm linking up all right this is a terrible example of the saddle but in doing this this reap mccall has a chance to then spin over the top and look for a back take on this right because it's my outside leg going in if i instead focus on my inside leg coming up something like a 50 50 here",
+      "source": "SPEECH",
+      "asr_logprob": -0.05913397495416885,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2649.22,
+      "end": 2679.79,
+      "text": "You can see my foot will become a block and my outside leg blocks my car. So he tries to do the same thing now. So having my other leg on the outside will be blocking that. By shooting your leg over, you really give your opponent a chance to start to counter attack this way. So two things that I want you to consider on entering leg locks. Try to achieve a K-guard like position with the shin across if you want to attach to the same side or try to thread your outside leg through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13149824933470966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2679.79,
+      "end": 2710.67,
+      "text": "like 50-50 and you will limit your ability of your opponent to take your back off the entry. So what if you got this series and you don't actually like heel hooks you don't roll with heel hooks and you're seeing all these entries into heel hooks well you can actually just come on top as well so any any of the backside 50-50 entries although we can look to catch the heel hook you can also be looking to just grab the leg and start getting on top and establish top position as a sweep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06721698450592328,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

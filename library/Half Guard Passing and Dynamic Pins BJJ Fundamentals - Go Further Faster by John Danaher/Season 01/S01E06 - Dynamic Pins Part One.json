@@ -1,0 +1,2279 @@
+{
+  "video_file": "S01E06 - Dynamic Pins Part One.mp4",
+  "chapters": [
+    {
+      "title": "Introduction to Dynamic Pinning",
+      "start": 0.0,
+      "end": 542.0
+    },
+    {
+      "title": "Definition of a Pin",
+      "start": 542.0,
+      "end": 754.0
+    },
+    {
+      "title": "Location of Wedges",
+      "start": 754.0,
+      "end": 1070.0
+    },
+    {
+      "title": "Base of Support",
+      "start": 1070.0,
+      "end": 1238.0
+    },
+    {
+      "title": "No Pin is Perfect But There is Perfect Pinning",
+      "start": 1238.0,
+      "end": 1522.0
+    },
+    {
+      "title": "The Main Directive of Dynamic Pinning",
+      "start": 1522.0,
+      "end": 2035.0
+    },
+    {
+      "title": "The 3 Golden Rules of Dynamic Pinning",
+      "start": 2035.0,
+      "end": 2447.0
+    },
+    {
+      "title": "Understanding The Scoring Criteria for Pins in Jiu Jitsu",
+      "start": 2447.0,
+      "end": 3443.0
+    },
+    {
+      "title": "The Battle for Inside Position",
+      "start": 3443.0,
+      "end": 3930.0
+    },
+    {
+      "title": "A Theory of Wedges, Inside Position, & Base",
+      "start": 3930.0,
+      "end": 4861.0
+    },
+    {
+      "title": "Static Pinning",
+      "start": 4861.0,
+      "end": 5475.0
+    },
+    {
+      "title": "Pushing",
+      "start": 5475.0,
+      "end": 6050.0
+    },
+    {
+      "title": "Shrimping",
+      "start": 6050.0,
+      "end": 6370.0
+    },
+    {
+      "title": "Bridging",
+      "start": 6370.0,
+      "end": 6694.0
+    },
+    {
+      "title": "Knee Escapes",
+      "start": 6694.0,
+      "end": 6916.908
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.94,
+      "end": 35.39,
+      "text": "Welcome to Go Further Faster, Dynamic Pinning. This video covers what is perhaps one of the least talked about skills in all of jiu-jitsu, the skill of pinning. Now when most people think about a pin in grappling sports, they think about holding someone's back down on the floor for a period of time. It's normally a skill associated with wrestling or judo. But pinning in jiu-jitsu is a very different animal. Pinning represents what is probably the single greatest",
+      "source": "SPEECH",
+      "asr_logprob": -0.04683744047696774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 35.39,
+      "end": 66.1,
+      "text": "point scoring opportunities in all of jiu-jitsu. The highest scores in the sport come from pins. If we are to excel in pinning skills, the first step is to understand the nature of pinning in jiu-jitsu and see how it is very different from other grappling styles and what is required for excellence in this crucial skill. The foundational insight behind the pins of jiu-jitsu is to create asymmetries in attacking potential.",
+      "source": "SPEECH",
+      "asr_logprob": -0.037192488089203835,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 66.26,
+      "end": 94.13,
+      "text": "A pin allows you to control and attack an opponent while he cannot attack you in return. There are two main elements behind the idea of pinning in Jiu-Jitsu. First, you must clear your opponent's legs. If you are on top of your opponent and he entangles you with his legs or can bring any part of his legs between your body and his, there is no pin. If you are behind your opponent,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03582899326251613,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 94.13,
+      "end": 122.22,
+      "text": "your legs must be hooked in above and inside his legs so that he cannot form any kind of effective entanglement upon you with his legs. Second, the value of the pin will be assessed by the potential for striking and submission in a combative situation while denying an opponent the ability to strike or submit you in return. These considerations allow us to distinguish",
+      "source": "SPEECH",
+      "asr_logprob": -0.02598741381532616,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 122.22,
+      "end": 151.58,
+      "text": "the fundamental five pins of jujitsu and the scoring hierarchy they represent there are five pins in the sport two of them are non-scoring these are side pins and north south pins then there are three scoring pins neon belly scores two points the mounted position scores four points and the rear mount position also scores four points note immediately that the mount and rear mount",
+      "source": "SPEECH",
+      "asr_logprob": -0.06922742817550898,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 151.58,
+      "end": 181.28,
+      "text": "at four points, scores substantially more than almost all other movements in the sport. You can clearly see that the notion of pinning in jiu-jitsu is very different from the other major grappling sports. Unlike wrestling, you must free yourself completely from your opponent's legs in order to be considered a pin. In the sports of judo or wrestling, a pin can end a match if held for a certain length of time. In jiu-jitsu, a pin never ends a match.",
+      "source": "SPEECH",
+      "asr_logprob": -0.047143076455184056,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 181.28,
+      "end": 209.41,
+      "text": "In Judo and wrestling, a pin is a pin. They all have the same value. In Brazilian Jiu-Jitsu, the value is determined by asymmetry and striking and submission potential. Unlike wrestling and Judo, Jiu-Jitsu allows chest-to-back pins. In Judo and wrestling, pins require you to pin an opponent's back to the floor and maintain a chest-to-chest position. In Jiu-Jitsu, your own back can be on the floor and your chest lock to your opponent's back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03076604061422095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 209.41,
+      "end": 239.94,
+      "text": "So long as you have your legs hooked in and above your opponent's legs, you are considered to be pinning him. Understand then that the very nature of pinning in the sport of jiu-jitsu is substantially different from most of the other major grappling sports. The value of pinning in jiu-jitsu is enormous. Pinning offers probably the single greatest reward to effort ratio in the entire sport. It's a relatively low skill, low effort pathway.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03620328485351248,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 239.94,
+      "end": 270.08,
+      "text": "to the biggest and easiest scores in jiu-jitsu pins enable you to exert tremendous tactical pressure on an opponent pressure is the basis of all submissions the more pressure you can put an opponent under the more likely it is that eventually he will break both physically and mentally and enable you to enter into your submission holds so there is a tremendous link between your pinning skill and your submission success rate pinning enables you to access the whole body for submissions arms legs and neck",
+      "source": "SPEECH",
+      "asr_logprob": -0.02838264685124159,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 270.08,
+      "end": 301.12,
+      "text": "If you can't get past your opponent's legs and into pins, you can only attack the lower body. Once you get past those legs and into your upper body pins, you can go down the body to the legs, attack the arms, and attack the neck. It is your ability to hold on to and go from one pin to another, which enables you to access the best of all submissions, strangle holds. Jiu-Jitsu offers two main approaches to submission, joint locks and strangle holds. It is very clear...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04634232913905924,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 301.12,
+      "end": 330.58,
+      "text": "that strangleholds are the more high percentage of the two and only when you go from one pin to another and transition around the body can you access the enormous potential of strangleholds pinning skill enables you to shut down your opponent's ability to attack you it gives you this the ability to attack without being attacked in return and this is the basis of good jiu-jitsu the main themes of this video let's start with the three",
+      "source": "SPEECH",
+      "asr_logprob": -0.04572860127233941,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 330.58,
+      "end": 359.5,
+      "text": "golden rules of pinning we're going to be looking at pinning in enormous detail but you can summarize the main ideas behind pinning in jiu-jitsu in a very very short and easy to remember fashion the three golden rules of pinning are these stay on top stay behind and stay away from your opponent's legs everything we do in this video is designed to get you working in those three fashions if you're on top you want to stay on top",
+      "source": "SPEECH",
+      "asr_logprob": -0.033408715772001364,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 359.5,
+      "end": 387.54,
+      "text": "if you're behind your opponent you want to stay behind them and as you do these two things you want to continuously stay away from your opponent's legs if we can do these three things you're going to be a strong and powerful pinner the three skills that you must master to become a great pinner first you have to be able to hold on to a given pin second you must be able to move from one pin to another in order to",
+      "source": "SPEECH",
+      "asr_logprob": -0.029904513205919,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 387.54,
+      "end": 417.26,
+      "text": "to take advantage of the enormous point scoring potential of dynamic pinning and third you must be able to extract a foot remember your primary concern is to stay away from your opponent's legs if he wraps up even a foot with his legs the pin is broken so those three skills again we've got to be able to hold a pin we've got about a move from one pin to another and we have to be able to extract a foot these three skills and developing mastery in them",
+      "source": "SPEECH",
+      "asr_logprob": -0.029584704221863496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 417.26,
+      "end": 446.16,
+      "text": "is the core subject matter of this video the key to holding a pin is to use multiple variations of a single pin to thwart the various counter escapes that your opponents will attempt upon you understand that every pin has multiple variations each has its strengths and weaknesses by going from variation to variation you can exploit the strengths and avoid the weaknesses of those variations in the pins that we use",
+      "source": "SPEECH",
+      "asr_logprob": -0.03861979196468989,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 446.67,
+      "end": 477.15,
+      "text": "The key to moving from one pin to another is to maximize connection to your opponent while minimizing the momentum as you move from one position to another. We need to seek a successful compromise between tightness and flexibility. You want to be tight enough to your opponent to hold someone down with control, yet at the same time you want to be loose enough to move fluidly and freely around the body. The general rule which we employ throughout this video",
+      "source": "SPEECH",
+      "asr_logprob": -0.021791608313496195,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 477.15,
+      "end": 503.33,
+      "text": "is that we want to be tight and rigid when we have broken our opponent's stance and posture by getting control of the elbow. And we want to be soft and fluid whenever our opponent has a strong defensive stance and we feel we don't yet have control of their head and elbow. The key to the third skill of extracting a foot is to understand the notion of minimizing loss when pinning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03149413885548711,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 503.33,
+      "end": 524.11,
+      "text": "Whenever a pin has been broken, we want to give up as little of the pin as possible. And using the same techniques that were shown in the half guard passing video, we will extract the trapped foot and recover a lost pin. These are the subjects of this video. If you follow the details, you will become a devastating pinner.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0333984373403447,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 524.11,
+      "end": 558.43,
+      "text": "and this will open a whole new world of scoring potential in the sport not only will you become a better scorer and run up scores that you never dreamed possible but you'll also be a better submission artist as you put your opponent under more and more tactical pressure from pins so too your submission rates will increase now let's start you off with a general theory of pinning what is a pin okay whenever someone is down here we want to immobilize them let's understand what a pin is and what a pin isn't",
+      "source": "SPEECH",
+      "asr_logprob": -0.0348586292493911,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 558.43,
+      "end": 580.91,
+      "text": "Most of the time, people will tell you a pin is the use of body weight to control an opponent. But let's understand something right from the back. Your body weight actually does very little to control your opponent. Giancarlo and I are roughly the same weight. If I go chest to chest on Giancarlo's body with nothing around him but my body weight,",
+      "source": "SPEECH",
+      "asr_logprob": -0.050324674550589026,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 580.91,
+      "end": 610.85,
+      "text": "The only thing touching the floor now is my toes. So you can see that the majority of my body weight is on him in a chest-to-chest position. Look how easily Giancarlo just puts me back in guard from here. It's so easy, it's a joke. Okay, now that's odd. I had close to 100% of my body weight on him and it took him no more effort than moving a child to put me back in guard. Why? Why was such a high percentage of my body weight ineffective?",
+      "source": "SPEECH",
+      "asr_logprob": -0.052576015057327515,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 610.85,
+      "end": 634.59,
+      "text": "for the purpose of stopping and putting me back in guard. It's because I had no wedges set around my opponent's body. Now let's contrast this with a situation where I have my knee wedged into his hip here. And I have my elbow wedged into his hip here. And I have my bicep wedged into his head here, like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04697646200656891,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 634.59,
+      "end": 655.15,
+      "text": "Now, I'm going to take my chest off Giancarlo's chest. You can't really see this because I'm wearing a gi. So I'll take my gi jacket off. And you'll see that my chest is not making contact with his chest. So in other words, there is currently zero body weight on top of Giancarlo.",
+      "source": "SPEECH",
+      "asr_logprob": -0.046847874091731176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 655.15,
+      "end": 686.27,
+      "text": "My chest makes no contact with his. So I have an elbow and a knee wedged in here, my knee wedged in tight to his shoulder, my knee, my hand and bicep wedged to his head. But you can currently see my body is not touching him chest to chest. When he goes to put me back in guard, it's very difficult, okay? Now, isn't that the oddest thing? When I had a very high percentage of my body weight on top of him, he easily put me back in guard when I had no wedges. But when I had 0% of my body weight on him,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04468513113644087,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 686.27,
+      "end": 709.12,
+      "text": "but with wedges set in place it was very hard for him to put me back in guard that should tell you everything you need to know about wedging sorry about pinning pinning is the science of placing wedges around your opponent's body at strategic points that prevent him from escaping the only function of your body weight is to reinforce the wedges that you've set",
+      "source": "SPEECH",
+      "asr_logprob": -0.04505208243926366,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 709.12,
+      "end": 739.18,
+      "text": "But please understand that the majority of the work of your pins is done by wedges you put around your opponent's body, not by your body weight. Again, I put a big, big percentage of my body weight on him, and he moves so easily to put me back in guard. And when it stands in contrast to a situation where I have none of my body weight on him, and he goes to put me back in guard, just the presence of those wedges stops him in his tracks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.020213895233221424,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 739.5,
+      "end": 772.54,
+      "text": "Please understand this, that when it's time to go to pin people, where and how you place your wedges is far more important than what your body weight is. This is the basis of a theory of pinning. Now, I just gave you a spiel about how pinning was essentially the science of placing wedges around your opponent's body and reinforcing those with either a grip or your body weight, depending upon the pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0206285109010975,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 772.54,
+      "end": 802.85,
+      "text": "wedging and start talking about the location of wedges because ultimately your ability to precisely locate those wedges is what's going to enable you to pin someone successfully so when someone lies down let's understand the various targets of the wedges okay the main points of focus will always be our opponent's head our opponent's shoulders our opponent's elbows and our opponent's hips okay um we want to be able to block",
+      "source": "SPEECH",
+      "asr_logprob": -0.04365116878446326,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 802.85,
+      "end": 832.11,
+      "text": "near side hips as much as possible to prevent our opponent bringing knees in and elbow escaping. I want to be able to block far side hip to prevent my opponent from shrimping and moving away from me. So understand that when his hips move away, he creates space to bring knees inside. So I want my knee wedged tight here to his hip and my elbow wedged tight here to the other side of the hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08094113580016203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 832.11,
+      "end": 861.42,
+      "text": "So when he goes to put us back in guard, it's quite difficult. So that would be one form of wedging. Another critical form of wedging is the idea of head control. When we go to control our training partner's head, the main choice we have is between cross-face variations, where my bicep goes into my opponent, and we lock in so that if he tries to turn into us, there's a wedge right there in his jawbone. The other is reverse cross-faces, where I place the wedge here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044270832418349754,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 861.42,
+      "end": 890.69,
+      "text": "on the other side of his head so when he tries to shrimp and move away from him move his head away he's well blocked okay so when it's time to control the head cross face variations and reverse cross face variations are the main methods when it's trying to control our training partner's shoulders the main method of operation is always under hooks and over hooks like so and these provide excellent control",
+      "source": "SPEECH",
+      "asr_logprob": -0.03968057809751245,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 890.69,
+      "end": 923.87,
+      "text": "of our opponent's shoulders another excellent method of working is to control our training partner's elbows okay and the control of your opponent's elbows is strongly related to the shoulders so much so that you can almost it's difficult to almost pull them apart the methods of control are identical over hooks and under hooks anytime i can take my opponent's elbow out and away from his body and up towards the shoulder line that's money in the bank when it's time to pin people the hardest people to pin",
+      "source": "SPEECH",
+      "asr_logprob": -0.052096620468156676,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 923.87,
+      "end": 948.26,
+      "text": "are people who do a good job of keeping their elbows close to their body okay that enables them to bridge strongly and it enables them to elbow escape strongly what we're always looking to do is to get their elbows out and away up towards the shoulder line and even beyond from here it's very difficult for your opponent to bridge successfully and even harder for them to elbow escape successfully",
+      "source": "SPEECH",
+      "asr_logprob": -0.03289062549670537,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 948.26,
+      "end": 977.9,
+      "text": "Okay, so regardless of where we are, we're always looking to control our opponent's elbows. So one method of control of the elbows is to bring the elbows out and away from the body towards the shoulder line. If I cannot do this, a second method of control of the elbows is to bring the elbows in towards the center line, like so. So I either want elbows towards the center line to control people or I want elbows out and away towards the shoulder line to control people. That's my basic choice with regards",
+      "source": "SPEECH",
+      "asr_logprob": -0.0360871794346337,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 977.9,
+      "end": 1009.5,
+      "text": "controlling my training partner's elbows when we go to control our opponent that placement of your of your wedges around your opponent's body will always focus on the hips the head the shoulders and the elbows okay please understand this placing wedges in any other position is of limited value when it's time to place those wedges",
+      "source": "SPEECH",
+      "asr_logprob": -0.03750610345741734,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1009.5,
+      "end": 1038.62,
+      "text": "i will give you the insights required to know when to block one side of the hip versus another side one elbow rather than another when to bring an elbow towards the center line when to bring it towards the shoulder but your first step is to understand the basic idea of where do we place our wedges and you're going to find it's always the same places around the hips around the head underneath the shoulders or around the shoulders and at the elbows so",
+      "source": "SPEECH",
+      "asr_logprob": -0.03036024272441864,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1038.62,
+      "end": 1079.46,
+      "text": "When it's time to hold a strong man down, look how he work at the hips, or at the head, or at the shoulders, or at the elbows. Every wedge you use will be a variation of one of those various points of the human body. Hips, head, elbows, and shoulders. Now, if wedging is the foundation of pinning, another classic foundation,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06718749720603227,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1079.46,
+      "end": 1109.41,
+      "text": "is that a base of support if i have an opponent down in a position where i can go and depend a natural question for you to be asking is where should my base of support be and understand there are variations in this okay as a general rule the wider my base of support the less effective my wedging will be and the tighter my wedges are the narrower my base of support will be and so ultimately it's up to you to find a satisfactory compromise between the width of your base",
+      "source": "SPEECH",
+      "asr_logprob": -0.040058991738728116,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1109.41,
+      "end": 1139.34,
+      "text": "and the tightness of your wedges so for example if i melted on my training partner and i take my knees and wedge them very tightly to his body so there's no space whatsoever between us that means that if my opponent should go into a quick and sudden bridge i have very narrow base of support and i fall very very easily on the other hand if i widen my base so that the wedges are much further from my opponent's body when he goes to bridge me it's a lot more difficult",
+      "source": "SPEECH",
+      "asr_logprob": -0.04648824434469242,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1139.34,
+      "end": 1170.67,
+      "text": "But now it's very easy for him to elbow escape inside and start to escape by a different route. Similarly with the upper body grips. When I'm across my training partner's side, I could, for example, have a wide base with my hands by taking a cross face with one and a hand out wide on the mat with the other. But this would make it relatively easy for my opponent to pommel into an underhook and then start to turn up into me and cause some problems. This stands in contrast.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06586371693346235,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1170.67,
+      "end": 1200.13,
+      "text": "with a very tight top head and arm grip with my training partner where i take the wedges and lock them in tight to his body and start driving into the man that means that when he goes to pommelen for that underhook it's almost impossible but it makes it quite easy for my opponent to turn and push and come up into a propping escape which takes me over very very easily so you can see what's happening here the tighter i set my wedges the narrower my base becomes and the more expansive my wedges become",
+      "source": "SPEECH",
+      "asr_logprob": -0.052143062336729204,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1200.13,
+      "end": 1226.62,
+      "text": "the wider my base of support, but the easier for my opponent to get inside my wedges and put me back in guard. Learning to find a satisfactory compromise between tight, compressed wedges versus base of support is a big, big part of your success with pinning. You have to be able to flow from one to the other. When it's time to be wide, get those arms out wide. When it's time to narrow and create very strong wedging around your opponent,",
+      "source": "SPEECH",
+      "asr_logprob": -0.028073706711181486,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1226.62,
+      "end": 1256.19,
+      "text": "then do so. But what you can't do is just have a one-size-fits-all approach, where you just go wide and stay wide, or narrow and stay narrow. That's when it's easy for your opponent to find a way around your pins. Now, let's go into what is probably the single biggest theme of this entire video, the one that I want you paying most attention to. It could be said in a single sentence, this critical idea that's so important for your progress. There is no such thing as a perfect pin,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04127038179532341,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1256.19,
+      "end": 1287.12,
+      "text": "But there is perfect pinning. Now that sounds like a paradox. What the hell does that mean? Every pin has its strengths and weaknesses. Let's look, for example, at the most popular form of side control pin, where I'm square to my opponent with the so-called top head and arm grip. I have the head and one arm locked up like so. I'm just going to demonstrate this from the direction. This has one great virtue associated with it, and that is stability. If my opponent goes to bridge, I feel very stable.",
+      "source": "SPEECH",
+      "asr_logprob": -0.054550437354727796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1287.12,
+      "end": 1315.6,
+      "text": "because my chest is square to the floor. However, it has an obvious weakness. There is a gap between my hip, which can be exploited by my opponent's knee. So that if my opponent brings his knee inside my hip, he can easily put me back and down, and we've lost the pin. Okay? So that's the weakness of this method of pinning. It presents an open space for my opponent to get inside position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05395775926964624,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1315.6,
+      "end": 1346.37,
+      "text": "and defeat my pin. Now, I can cover that. If that's the weakness of the pin, I can cover that by switching to another pin. In this case, a forward sit-out, okay? So Placido exploits the weakness of my pin, so I turn my hips away from my opponent and I sit out. Now, when he tries to bring the knee in, no way, my hip is on the floor. There's no way to get inside position. My hips are inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.10329026750360544,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1346.37,
+      "end": 1374.96,
+      "text": "my training partner sets. The new weakness of this new pin, the forward sit-out, it has tremendous strength in this direction because my feet are pointing that direction. Placido tries to pull me in that direction. I won't move, but it has no base backwards over my shoulder. So if Placido sits up, I can be taken backwards. So that's his weakness. So when I see Placido trying to exploit that weakness, my foot comes through, I lift the head, and we return back to the initial pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07363108196089753,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1374.96,
+      "end": 1397.07,
+      "text": "Now, the weakness of this pin, as we saw earlier, is that my opponent can gain inside position. But what if I took my second arm over the top, locked up his elbow, and then put my hand here inside his hip? Then I could hit a sit-out in the opposite direction, a reverse sit-out. Not only he tries to bring his knee in, my knee blocks his hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07316176540711347,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1397.46,
+      "end": 1427.89,
+      "text": "Now, we already saw that these pins are very strong in the direction that the feet are pointing. If Placido tried to push me down his body, it's impossible. But if Placido bridged, he might take me in that direction of weakness. So if I feel my opponent bridging, it's up to me to return back to a square position. Then I use my arm to block the hip. So my elbow is inside his hip when he tries to put me back in guard. Very, very difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.038811639498133176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1427.89,
+      "end": 1457.74,
+      "text": "So you can see I've used three pins to dominate one pinning situation, the side pinning situation. We had one pinning situation, side pin, and three forms of pin, a forward sit-out, a rear sit-out, and a square kneeling position. So I went through three different pins to maintain one overall pinning position, the side position in general.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06358781381498409,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1457.74,
+      "end": 1484.19,
+      "text": "of those three pins to cover up the weaknesses of the other pins. So as the square pin was weak in one direction, I used a forward sit-out to cover that weakness. But then when my opponent tried to exploit the weakness of the forward sit-out, I had to go back to the original pin and vice versa. Used in this way, you can see the key to pinning people is movement. And in particular, movement towards the strengths of certain pins.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06539948207815897,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1484.19,
+      "end": 1508.22,
+      "text": "and away from the weaknesses of those pins used in combination in this fashion you can hold strong resisting opponents down don't think you can ever hold someone down with a single pin every pin has its weaknesses and if your opponent's smart knows what he's doing he will eventually find those weaknesses and exploit them so it's up to us to be able to switch from one pin to another",
+      "source": "SPEECH",
+      "asr_logprob": -0.033537211435797964,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1508.22,
+      "end": 1540.19,
+      "text": "Each one of those variations of the various pins has its good points and its bad points. We have to look to exploit the good points and use movement to avoid the bad points. If we can work like that, you can be very successful pinning people. Now, when it's time to actually pin a resistance opponent, there's a prime element involved in this whole idea of dynamic pinning. And this is the compromise between tightness and looseness.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03139700940860215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1540.19,
+      "end": 1569.62,
+      "text": "I want to be tight enough to immobilize people, but I want to be loose enough to be able to move around them. And finding that compromise between tightness on the one hand and looseness on the other is essentially the story of your mastery of pinning. I can't just be completely loosey-goosey with my training partner. Okay, he's down. I can't just hold on to him in a weak, indecisive fashion. He's going to pommel in and easily escape.",
+      "source": "SPEECH",
+      "asr_logprob": -0.020928898604091153,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1569.62,
+      "end": 1599.46,
+      "text": "But on the other hand, I can't be locked on with a death grip to my opponent because then I can't move. If I just lock on with everything I've got, I don't care how tightly you squeeze someone, eventually he's just going to work his knees in and his legs are stronger than your grip and you get put back in guard. So you can see there's two ways for you to fail with dynamic pinning. You can be too loose and you're just not effective holding someone, or you can be so tight that you actually immobilize yourself as well as the other guy. Remember, the idea is to immobilize him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05089614006197628,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1599.46,
+      "end": 1628.03,
+      "text": "Not to immobilize yourself. You want to move around his body. The understanding is you're never really going to be able to fully immobilize a strongly resisting opponent who knows what he's doing. It's just unrealistic, especially if he's bigger and stronger than you. So we want to use movement to pin people. And that requires a certain amount of looseness and flexibility on your part, but not so much looseness and flexibility that you're just not effective. That just pushes you off and says to hell with you and walks out of your pins.",
+      "source": "SPEECH",
+      "asr_logprob": -0.033691405511364854,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1628.03,
+      "end": 1657.28,
+      "text": "So it's up to you to find this compromise between enough looseness to move around your opponent's body in a fluid, efficient fashion, but enough tightness to actually hold someone. Now, a natural question for you guys to ask is, okay, what is the ideal compromise? How should I be loose or when should I be loose and when should I be tight? Well, obviously, I can nearly just give you a complete guide to this. There has to be some degree of experience on your part where you learn over time what is the ideal.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03220063553447217,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1657.28,
+      "end": 1682.96,
+      "text": "compromise between tightness and looseness, but I can give you some good general advice that will help you a lot. This is the idea that I like to convey to my students. If I have broken my opponent's posture, I've beaten him on posture, then I like to be tight. If I have not broken my opponent's posture and I feel he's in a strong defensive posture, then I like to be loose.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05286754312163049,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1682.96,
+      "end": 1712.24,
+      "text": "Because if he's in a strong posture, he's going to be able to hit various forms of escape. And I better be loose so that I can move with his movements and stay pinning him. If, on the other hand, I'm confident that I've broken his posture and I have a postural advantage over my opponent, then I can get in tight and exploit what I've done. Now, the next question, the obvious question here is, okay, what does it mean to broken someone's posture? What does that even mean? It means two things. Cross-face control and elbow control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.051499998927116396,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1712.53,
+      "end": 1731.15,
+      "text": "The number one thing is elbow control. Your opponent's ability to defend this position is largely bound up with his ability to get his elbows in inside position. And if he can get his elbows in those inside positions, it's going to be pretty easy for him to escape.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025704519357532263,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1731.18,
+      "end": 1759.66,
+      "text": "Okay. So if I feel his elbows are in good position here, it's up to me to be relatively loose with my training partner. So as he comes up to his knees, for example, I can easily extend across to the other side and exploit the various positions that we find ourselves in. Okay. I was loose enough to move and I was aware of the need for looseness because at no point did I feel I was in control of his posture. So I kept a nice loose body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05296415499612397,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1759.66,
+      "end": 1789.73,
+      "text": "which can move quickly enough to adapt to the changing circumstances in which I find myself. But what if I have gained postural advantage? And we're defining that in terms of elbow control. The further I get my opponent's elbows away from his body and up to his shoulder line, the more you have broken his posture. This is where he's at his best. Here. That's when he can get inside my crossbates, underneath my far arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.060089762302789285,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1789.73,
+      "end": 1821.62,
+      "text": "That's when he can start beating me. So the more my opponent's elbows are close to his body, the more concerned I am. Even worse, the more my opponent's elbows go towards the floor, the more worried I am. Doesn't matter which side, okay? Say, for example, Placido posts on my tricep and then brings this elbow to the mat. Now he can start to off-balance me very easily. But if I have Placido's elbow,",
+      "source": "SPEECH",
+      "asr_logprob": -0.0679381104807059,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1821.62,
+      "end": 1854.69,
+      "text": "connected up here so it can't make it to the floor even when he goes to post on my tricep now he can't do anything meaningful with it because he can't bring his elbow to the mat but when the elbow goes to the floor oh no i get taken over very very easily same thing with the elbow here the more the elbow comes down to the floor the easier it is for possibly to get inside position and start turning up to his knees",
+      "source": "SPEECH",
+      "asr_logprob": -0.10453464649617672,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1854.69,
+      "end": 1884.66,
+      "text": "Placido's elbows away from the body and up. If I cannot bring the elbow away from the body, then at the very least, I should be able to bring the elbow up to the center line. The worst case for me is someone where the elbows are close to the body and down to the mat. On either side, it's bad news. A much better scenario is his elbow wedged up on his center line. And the best case scenario of them all is the elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04687499955739125,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1884.66,
+      "end": 1914.02,
+      "text": "wedged up here by the shoulder line and away from the body. If I feel I've done those things, then I'm not afraid to put some heat on my opponent and put some tension in my body. So if I lock up and I control my training partner's elbow, I'll play a tight game here. When he goes to shift me around, it's hard for him to be effective because I've beaten him on elbow position. You can see that his elbow is in the outside position. Here, he tries to get an elbow to the floor. It's not happening. When he goes to put me...",
+      "source": "SPEECH",
+      "asr_logprob": -0.027451403175048003,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1914.02,
+      "end": 1944.43,
+      "text": "back in guard i can put some horsepower into my pins now when i come forward into the mounted position i'm walking his elbow up above the shoulder line i'm not afraid to put some horsepower into my pin now when he goes to bridge and move around it's tough from here okay so i'm not afraid to put some heat on my pins because i've taken his elbow out of position but if his elbows come in tight this is not the time for me to be squeezing it plus it i can just elbow escape and it's so easy",
+      "source": "SPEECH",
+      "asr_logprob": -0.049877026601246106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1944.5,
+      "end": 1977.09,
+      "text": "for him to put me back in guard. So I put tightness in my pins when I've beaten them on posture. And that means I've got good control of the head and good control of the elbows, which means the elbows are either up and away or in tight to the center line. Then I'm not afraid to put some heat on my pins and lock it up tight. Plus it goes to put me back in guard. It's not easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07500830966424435,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1977.09,
+      "end": 2009.25,
+      "text": "But if Placido gets good posture on me and starts to get those elbows in winning position, then it's up to me to be loose and play a movement-based game in order to be effective. Okay? So I can't give you a complete answer as to when should you be tight and when should you be loose. But I can give you that general word of advice. When you beat his posture, get his elbows away and up to the center line or across to the center line.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06284466721847945,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2009.25,
+      "end": 2040.67,
+      "text": "and away from the floor then you can tighten things up play a tight controlling game when you feel he's got the beat on you with elbows where they should be close to the floor and close to his torso then it's better to play a loose game because he's probably going to be moving defensively successfully very soon so you have to be able to move around his body and follow where he goes that's my general rule of thumb for when you should be tight and when you should be loose now let's talk about the three",
+      "source": "SPEECH",
+      "asr_logprob": -0.024653596381814975,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2040.67,
+      "end": 2070.0,
+      "text": "golden rules of dynamic pinning um i'm going to give you a vast amount of information in this video and there's probably times you're thinking how the hell am i ever going to remember that when i got some 250 pound monster sitting on my chest or i'm trying to control a 250 monster from from top position how am i going to remember all these details you're giving me well all the details of this video no matter how many there are no matter how complicated they can seem all come down to three little things",
+      "source": "SPEECH",
+      "asr_logprob": -0.05930739225676426,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2070.0,
+      "end": 2101.89,
+      "text": "The three golden rules of pinning are very simple to understand, and they give direction to all the details that I offer you in this video. Stay on top, stay behind your opponent, and stay away from your opponent's legs. You can do those three things. You're going to be a good dynamic pinner. Whenever we've got someone here, I can never accept being taken from top position to bottom position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030636809722975243,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2101.89,
+      "end": 2136.88,
+      "text": "okay so if i'm side control and my opponent posts on my elbow and rolls on through that's just a disaster okay i i can we're completely from a great controlling position to being pinned i mounted on someone he traps an arm takes me over that's a disaster okay i went from top position to bottom position so our first responsibility is always to stay on top of our opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.08418996769346689,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2137.87,
+      "end": 2164.85,
+      "text": "I don't care what's going on. That's always priority number one, okay? With regards to the second one, stay behind your opponent. If I'm behind someone, like so, I always want to stay behind my opponent's elbows, like so. His whole thing here is always going to be to turn and face us and get his elbows between here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0679687519868215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2164.85,
+      "end": 2193.36,
+      "text": "it's always his route to escape so i always want to make sure that i stay behind an opponent under these circumstances okay once i've gotten behind someone whether it's just with upper body control or if it's with a combination of upper body and lower body our whole thing is to stay here okay and the third great criteria i have to stay away from my opponent's legs so if i'm pinning someone",
+      "source": "SPEECH",
+      "asr_logprob": -0.047756287473730924,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2193.36,
+      "end": 2232.05,
+      "text": "And I get sloppy with leg position. And he captures my foot. Once the foot is captured, the pin is broken. There is no more pin. Now I have to free my leg in order to recover my pin. Okay? So those are your three responsibilities. Stay on top. Stay behind your opponent if you are behind him. And stay away from the legs. If I'm behind my opponent, here, if he captures a leg,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05584649864461396,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2232.82,
+      "end": 2261.68,
+      "text": "It means nothing. So chest to back pins are a little different. Him capturing a foot here has no meaning, no value. But if he should start to escape and turn and face me, if he captures a foot now because we're facing each other, that has value and the pin is now broken. It's over. There is no pin now. He's captured my foot because he is facing me with his chest and he has captured my foot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07123655689659938,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2262.03,
+      "end": 2293.38,
+      "text": "If we are chest to back and he captures my foot, this has no value. This does not break the pin. But if he first comes out, turns to face me and captures the foot, the pin is broken now. So whenever we go to move with our opponent, these simple rules, these three golden rules, are your basic guide to action. Stay on top. Stay behind your opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.059213034581483866,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2293.38,
+      "end": 2326.3,
+      "text": "and stay away from his legs so let's put this in a quick little motion now we're pinning someone when i see someone trying to bring me over by bridging keep our body locked in place when i come across into the mounted position i hook in on my training partner's foot so when he goes to explosively bridge us over from here we're able to keep that top position he goes to turn his body and from here we stay behind our man find our hooks in place",
+      "source": "SPEECH",
+      "asr_logprob": -0.025451031542315927,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2326.3,
+      "end": 2355.18,
+      "text": "focus on staying behind if we feel he's starting to turn and face us then from here we want to come back up into top position the main thing is we stay away from his legs he goes to capture my foot if he gets my foot my whole thing here is to slide that foot out and stay away from his legs i can move around his body as much as i want i can go up neon belly it's all good as long as i stay away from his legs okay i can move back into a mounted position",
+      "source": "SPEECH",
+      "asr_logprob": -0.03444260999990197,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2355.18,
+      "end": 2386.48,
+      "text": "and constantly focus on staying away from my training partner's legs he catches the foot our whole thing under these circumstances is always to free the foot and go back into the various pins that we favor if he goes to bridge me over the onus is on me to get the inside position with my foot as he tries to come up because i have inside position i can always return him back to the mat and come over he bridges",
+      "source": "SPEECH",
+      "asr_logprob": -0.08805147339315976,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2387.47,
+      "end": 2419.47,
+      "text": "and from here I use inside foot position to ensure that we stay on top never surrendering that top position moving around that training partner arriving in staying behind the man he goes to turn him towards us we feel there's a danger now him capturing our foot it's important from here that we be able to recover free the foot and go back in he goes to explosively bridge",
+      "source": "SPEECH",
+      "asr_logprob": -0.11666666328907013,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2420.21,
+      "end": 2451.98,
+      "text": "The onus is on us to always stay away from our training partner's legs. And so in this way, you can see I move around my training partner's body, obeying always that simple threefold structure. Stay on top, stay behind your opponent when you're behind, and stay away from his legs. That's your primary focus in all of dynamic pinning. Okay.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07065862322909923,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2451.98,
+      "end": 2481.97,
+      "text": "One of the great goals of this video is to turn you into a master of pins in the sport of jiu-jitsu. It's very important to understand that your first step in mastery of the pins of jiu-jitsu is to understand what are the scoring criteria, because they're very different from other combat sports. If you don't know what the criteria are, it's very hard for you to actually use the pins for their force to maximize your point scoring potential that puts your opponent under tactical pressure that opens up submission holds.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05109797223462715,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2482.22,
+      "end": 2508.98,
+      "text": "There are three main elements in jiu-jitsu with regards scoring criteria. The first is the precise positioning which the rules demand in order to score points. The second is the idea of three seconds of control, that is of time. Jiu-jitsu only rewards you if you can demonstrate control, so you can't just get the position itself.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0818707191780822,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2508.98,
+      "end": 2532.66,
+      "text": "You have to get the position and control it for a period of time. That is a measured count of three seconds at a minimum. And the third element is the idea of a broken pin. Remember in Jiu-Jitsu, you don't have a pin unless you stay away from your opponent's legs. If your opponent should catch any part of your legs while you're trying to pin them, the pin is officially broken and you have to start again.",
+      "source": "SPEECH",
+      "asr_logprob": -0.031125332248654772,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2532.66,
+      "end": 2562.29,
+      "text": "Okay, so those are the three key elements. Let's have a look at them now. Remember that there are only three scoring pins in jiu-jitsu. Neon belly, mount, and rear mount. None of the other pins score. So if I have a side pin on my opponent, it doesn't matter what I do in terms of movement around, this doesn't score anything. Okay, same with north-south. The only scoring pins in jiu-jitsu are variations of neon belly, mounted position,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05685369226742874,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2567.25,
+      "end": 2599.87,
+      "text": "and rear mount of position. Those are the three scoring pins. So it's important that those three scoring pins, we understand what's required for a score. In the case of knee on belly, the scoring criteria is simple. The point of my knee has to touch anywhere from near hip to far hip, and anywhere in between, and my other knee has to be off the floor. Okay, very simple.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08472842182077113,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2599.87,
+      "end": 2626.64,
+      "text": "uh with regards upper body there is no criteria it's only a lower body criteria my hands can be in different places belt floor means nothing what is the scoring criteria is the position of this knee which has to be anywhere from the hip on the near side to the hip on the far side or anywhere in between and my second knee has to be off the floor if my second knee is on the mat that is not knee on belly and it's not a scoring position okay so we have to take",
+      "source": "SPEECH",
+      "asr_logprob": -0.04367897764901922,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2626.64,
+      "end": 2656.16,
+      "text": "the second knee up off the floor and now we have a scoring position regardless of what we're doing with our hands the scoring criteria is lower body one knee off the mat one knee between your opponent's hips okay um if you reverse it and put the opposite knee this is not a score okay so that's the scoring criteria for neon belly with regards the mounted position the scoring criteria are either two knees on the floor",
+      "source": "SPEECH",
+      "asr_logprob": -0.04814570792109133,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2656.16,
+      "end": 2686.64,
+      "text": "like so there are no upper body scoring criteria here i can have my hands in various different kinds of positions and uh it all scores the same what counts here is lower body criteria i have to have at least one knee on the floor and there has to be contact of my hips to my opponent's hips and i have to be facing chest to chest towards my opponent okay so here i have two knees on the floor but i'm facing the wrong way there's no score for this position so i have to face my opponent chest to chest",
+      "source": "SPEECH",
+      "asr_logprob": -0.041764018621957194,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2686.64,
+      "end": 2714.06,
+      "text": "with at least one knee on the mat so this too would be a scoring position because I have a knee on the floor and one knee off but at least one knee is down on the mat and my hips are connected to my opponent's hips like so okay now things get more complicated when your opponent starts slipping an arm through like so this is still a score because my opponent has only one arm underneath my leg like so but the other arm is not",
+      "source": "SPEECH",
+      "asr_logprob": -0.05512152752942509,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2714.06,
+      "end": 2743.66,
+      "text": "But if my opponent took both of his arms and dug it, this is not the milder position, and this will not score. You have failed to satisfy the basic scoring criteria that your two knees, at least one of them, should be underneath your opponent's arms. So this is acceptable, because at least you have one knee underneath his arm. But this is unacceptable, because both of his elbows are now underneath your legs. This is not a controlling position. You would have to move away from here and adjust your position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08456308022141457,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2743.76,
+      "end": 2772.11,
+      "text": "So, basic scoring criteria for the mount is, again, a lower body criteria. The hand is going to be in any one of different positions. It doesn't count towards the score. It's all about my lower body, and it's about my two knees or one knee being on the floor, and my hips have to be in contact with my opponent. So here, I have a knee on each side of my opponent's body, but I do not.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06957236842105263,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2772.11,
+      "end": 2802.5,
+      "text": "had contact with my opponent so this would not be a mounted position this would not be a mounted position because i don't have feet on the mat on both sides of the body okay it's a good position but it's not a scoring position okay it wouldn't be until my foot slaps out now you've got two feet on the mat two knees on the mat on each side of the body and you're good if you just slip an arm underneath my leg you're still good this is still a good mounted position if he slips the other arm under now you're no longer",
+      "source": "SPEECH",
+      "asr_logprob": -0.0326474961535684,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2802.5,
+      "end": 2829.65,
+      "text": "underneath your opponent's two arms and you're not satisfying scoring criteria anymore okay now with regards the rear mounted position again the criteria is lower body you can have your arms in any one of different positions that's irrelevant what is relevant is your foot position from here my two feet must be roughly symmetrical and inside my opponent's hips",
+      "source": "SPEECH",
+      "asr_logprob": -0.08509615384615385,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2829.65,
+      "end": 2861.23,
+      "text": "So my legs are on top of his legs and hooked from the inside in a roughly symmetrical position. Small variations are allowable so long as your feet stay inside. That's fine. But what you can't have is situations where two feet, one of them is outside of your opponent's hips. This is not a scoring position. This is not a scoring position. You have to be able to hold here for at least three seconds of control and then you can make adjustments to other positions as you see fit. You've already scored.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04225200811110505,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2861.36,
+      "end": 2890.06,
+      "text": "But there must be three seconds of control with your two feet symmetrically or roughly symmetrically inside your opponent's legs. Any other foot position does not score. Only when this is held for three seconds do we get a score. And again, upper body grip is irrelevant. If your opponent should scoop under a leg on one side and you have the feet in, that's fine. One leg is acceptable.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0419347428223666,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2890.06,
+      "end": 2912.02,
+      "text": "But if your opponent should put two underneath, this is unacceptable. This will not be a scoring position. As long as you stay here, two feet symmetrical, and only one arm underneath one leg, this too allows you to score, okay? Provided the feet are in the inside position. So those are the scoring criteria. You can see...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07047754987864427,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2912.02,
+      "end": 2940.5,
+      "text": "that your upper body positioning is irrelevant to the scoring criteria it's a lower body in all three pins that actually score neon belly mount and rear mount you can see that there's some small intricacies of body positioning and if they're not satisfied you will not score so your first requirement is to understand the small precise elements of what actually constitutes a score as we've outlined them in that example now the next big thing you have to understand is time",
+      "source": "SPEECH",
+      "asr_logprob": -0.04691888944486554,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2940.5,
+      "end": 2971.06,
+      "text": "Okay. Here's a little quiz for you. I've got an opponent down in front of me. And from here, I hit a nice little guard pass. Okay. I cut through. I go into my opponent. I come up knee on belly. I go through. Knee on belly on the other side. I come down to the mounted position. He turns. I take his back. Taking his back. Hooks go in. From here, he turns and faces me again. And from here, I come forward back into the mounted position. I come across knee on belly again.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05965035848441671,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2971.06,
+      "end": 2997.81,
+      "text": "Then he takes my foot, traps it, and puts me back in guard. Okay? A question for you. How many points did I just score? There was a lot of action, right? Bounted position on one occasion, rare mountain position at one point, a couple of neon bellies in there. There was a guard pass. How many points did I score? The answer is zero. Because none of those positions were held for three seconds of control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08068847547595699,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2997.9,
+      "end": 3027.09,
+      "text": "I went through a blizzard of movements. I passed his guard. I got mounted. I got multiple neon ballets. I got the rear mount, and I didn't score a dime because none of those positions were held for three seconds of control. Understand something. Jiu-jitsu rewards control. Movement is rewarded, provided it's done with some form of bodily control, and the measure of control is time. To be precise, three seconds at a minimum.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05517578237534811,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3027.09,
+      "end": 3056.82,
+      "text": "so when do we go into a position of advantage it's important from here we get used to the idea of slowing things down and measuring control as he goes to putting back in guard i gotta fight for one two three okay the referee points out the points and we've got the points when we come across into the mounted position when we drive across our training partner we have to hold three seconds of control one two three we come up neon belly one two",
+      "source": "SPEECH",
+      "asr_logprob": -0.08164062855972185,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3056.82,
+      "end": 3088.27,
+      "text": "Three. Back to the mounting position and holding in for time. If you don't satisfy the time requirement in three seconds, you don't satisfy the scoring criteria. It's as simple as that. So my recommendation for you is that when you go into these positions, slow it down. Don't be in a rush. You don't get rewarded for movement around your opponent's body. You get rewarded for movement around your opponent that exhibits control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0701407973582928,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3088.27,
+      "end": 3116.78,
+      "text": "And the measure of control is time. At a minimum, three seconds. So take it down a level. Get to your position and hold it. Learn to have a little patience. Hold it for three seconds. Look for the referee if it's a competitive situation. Score your points and then move on. Okay? Don't be in such a rush. UDIC doesn't reward rushes. It rewards control. Now, we've seen the idea that...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07368420911462684,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3116.78,
+      "end": 3146.32,
+      "text": "precise body positioning is the first prerequisite scoring criteria and the control over time in particular three seconds is the second criteria the third criteria is the notion of a broken pin okay what is a broken pin well we know now that the basis of pinning in jiu-jitsu is that you pass your opponent's legs if placido has any form of control over my legs you don't have a pin there's no pin here okay he's on his back",
+      "source": "SPEECH",
+      "asr_logprob": -0.07069463331414305,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3146.32,
+      "end": 3175.66,
+      "text": "You're chest to chest, but you're not pinning them. It's not until we get completely free of our opponent's legs and we have upper body chest to chest or lower body chest to chest with hooks in. Only then are we pinning people and we've got to hold it for three seconds. Okay. We've seen that once we get to the pins, there are non-scoring pins like the one I have now, side control, and there are scoring pins like neon belly mount, rear mount, et cetera.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0701349449428645,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3175.66,
+      "end": 3204.61,
+      "text": "Whenever we get into situations like this, the main danger we face is that my opponent will capture my leg. Okay? The pin is now broken. The second, if I get the hold of my foot, even just a single foot, the pin is gone. It's broken. Okay? And now the onus is on me to clear the foot and recover the pin. The onus is on him to capture my foot and now break the pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09013776529219843,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3204.61,
+      "end": 3232.18,
+      "text": "And so we get this fascinating interplay between my ability to recover a pin and Placido's ability to break a pin. And there's a constant battle between the two of us. I'm always looking in these circumstances to recover a pin and he's always looking to break a pin. The most realistic way for him to break a pin is always to capture a foot, a knee and ultimately the leg itself.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06815257493187399,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3232.18,
+      "end": 3262.35,
+      "text": "There are other ways for them to break a pin, for example, a powerful bridge. But at the highest levels, this is less likely to occur. By far and away, the most common method of breaking a pin, by a very large majority, is that of capturing a foot. This also plays very interestingly into the scoring criteria of jiu-jitsu. If you ever have a given pin, you cannot simply go,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07852450529621406,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3262.83,
+      "end": 3292.86,
+      "text": "from one pin to the same pin and keep scoring points. The rules of judicious do not allow this. So for example, Placido is down and I have Neon Valley. Here, if I hold for three seconds, I score. But I cannot just go back down, pop up, hold for three seconds and score again. It doesn't work that way. I cannot just score and score and score and score with the same pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09536344954824966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3292.86,
+      "end": 3323.26,
+      "text": "Otherwise, Jiu-Jitsu would be a kind of a ridiculous sport where people would just get Neon Valley and just keep getting it until they rank up a football score. The rules here are very simple. If I take a pin, for example, Neon Valley, and I get my score, the only thing that breaks the pin is his defensive movement. So Placido hits an escape and puts my foot back in. I've lost the pin. He's got my foot. Get the foot. Okay, so the pin is now broken. He's got my foot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07050781430055698,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3323.26,
+      "end": 3352.18,
+      "text": "But if I were able under these circumstances to free my leg and go neon belly on the other side, that counts for more scores. Because he defensively put me back in guard and then I passed his guard and got the same pin again, so I score again. But I cannot just artificially put myself down and put myself up, hold for three seconds, go back down, hold for three seconds, and score. The game doesn't work that way.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0552277249937996,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3352.18,
+      "end": 3379.01,
+      "text": "He has to put me back through some kind of defensive movement into his guard. I have to repass and then I can score a second knee on belly, a second mount, et cetera. You can't just repeat the same move you've been doing and run up a very high score. You have to wait for him to put you back in guard, repass a second time, and then you can repeat the process and run up your scores like that. So those are the three.",
+      "source": "SPEECH",
+      "asr_logprob": -0.055585937350988386,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3379.01,
+      "end": 3403.39,
+      "text": "main criteria that we have to pay attention to when it's time to build up our scores with dynamic pinning. First, you've got to know the actual criteria per pin. We explained them pretty clearly to you in this segment. You have to be quite precise with your body position. You have to understand what criteria you have to satisfy if you're going to score the points. It's a little more precise than many people understand. Second thing, you've got to acknowledge the value of time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02717141598901328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3403.39,
+      "end": 3426.3,
+      "text": "You have to hold in control and demonstrate control for a minimum of three seconds to score. Don't just rush around from pin to pin before the time has expired. And thirdly, you've got to understand the idea of a broken pin. You can't just repeatedly score with the same pin and artificially run up scores. Your opponent has to break a pin with an escape, and then you have to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.042085191855827965,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3426.3,
+      "end": 3459.17,
+      "text": "go through the process of passing getting back into a pin and scoring a second time in this way understanding the notion of a broken pin understanding the effect of time and understanding the precise criteria per position you'll be able to score very effectively with your various dynamic pins now let's start to understand the importance of the theory of wedges for your development as someone who's going to pin someone in a competitive situation okay we now are understanding",
+      "source": "SPEECH",
+      "asr_logprob": -0.040924783449533375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3459.17,
+      "end": 3488.16,
+      "text": "pins as a placement of various wedges around your opponent's body wedges that are reinforced by grip or body weight once you get this key insight you'll start to understand what the battle is between he and i it's my desire to put the wedges as tight around my opponent's body as possible the only way my opponent can escape is to get inside my wedges so for example if i have a cross face on my opponent my shoulder",
+      "source": "SPEECH",
+      "asr_logprob": -0.03767995151241174,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3488.16,
+      "end": 3517.44,
+      "text": "is inside Giancarlo's shoulder. My left shoulder is inside his right shoulder. And as a result, my left shoulder gets inside his jawline. So I'd have two kinds of inside control here. But what if Giancarlo took his right hand and put it inside my bicep? Okay, and then put his palm on my bicep like so. Then he would have the inside position. His hand is inside my bicep. And you can see what's happened. I've completely lost control of his head as a result. Okay. If I have my arm,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03243468133885352,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3517.44,
+      "end": 3547.28,
+      "text": "inside and underneath his, then I get to control his shoulder. But if Giancarlo pommels his hand around and takes the inside position on my arm, I no longer have any control of his far shoulder. So you can see what's happening here. I started off with inside control with my left side and inside control with my right side. But as Giancarlo steals the inside position here and here, now I have no ability to put wedges around my opponent, so he moves easily underneath me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03325892999058678,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3547.28,
+      "end": 3575.78,
+      "text": "start going into his escapes okay so too with the lower body here my knee is inside my opponent's hip my hip is inside his knee so i have a good wedge here like so if my elbow wedges the other side when he goes to move his hips around it's quite difficult but if Giancarlo had a strong bridge in this direction here he moves my wedge on the far hip go back",
+      "source": "SPEECH",
+      "asr_logprob": -0.07260742038488388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3575.78,
+      "end": 3601.33,
+      "text": "Here, my wedge is set on the floor, but when he bridges, the wedge comes off the floor. So when he moves, I lose that wedge on that side. Now look as Giancarlo's right knee comes between us. He steals the inside position. So when I try to re-wedge, it has no effect. And from here, he easily puts us back in guard and escapes. Okay, so you can see what's happening here. The pinna...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05074179270351776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3601.33,
+      "end": 3631.07,
+      "text": "is always trying to set strong wedges around the hips, elbows, shoulders, and head. And the person being pinned is always looking to get inside those wedges so that they can start to move inside the wedges that have been set to control them. And as he gains inside position, he gains a greater and greater ability to move inside my wedges and ultimately to escape. So there's a real battle here between my ability to set controlling wedges and his ability to get inside them.",
+      "source": "SPEECH",
+      "asr_logprob": -0.016688583142096453,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3631.07,
+      "end": 3660.11,
+      "text": "This is essentially the battle for inside position. I want inside position. I want my knee inside his hip. I want my arm inside his shoulder. My arm inside his shoulder. My head inside his shoulder like so. And so this would be a good example of me dominating inside position. He, on the other hand, wants his elbow inside my hip. His hand inside my bicep. And then, ultimately, his knee inside my hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03846807158349649,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3660.37,
+      "end": 3689.06,
+      "text": "And then he dominates the battle for inside position. He escapes. So really, the battle lines can be drawn very, very clearly for both him and for me. I want to set my wedges as tightly as possible around his hips, elbows, shoulder, and head. And he wants to constantly frustrate me by getting his elbows, hands, head, etc. inside my wedges. And that's the whole battle of Penny. Once you see that, everything else becomes self-explanatory.",
+      "source": "SPEECH",
+      "asr_logprob": -0.033409705922867246,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3689.06,
+      "end": 3716.03,
+      "text": "Let's understand that one of the biggest weapons in this battle are these. Your opponent's elbows. If he can get his elbows close to his body, it's very, very hard for me to win the battle for inside position. Probably the second biggest element in the battle are these. Your opponent's knees. If he can get knees and elbows together, I will never get inside position on my opponent. I'll always be an easy person to escape from.",
+      "source": "SPEECH",
+      "asr_logprob": -0.031644781734398074,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3716.03,
+      "end": 3742.19,
+      "text": "So always what we're looking to do is to get his elbows out and away from his body and the space between his elbows and his knees as far apart as possible. That's always the goal of the person pinning. The person being pinned always has the goal of bringing those two together and starting to move into his escapes. That's the basic battle for inside position. So always our gambit as the person pinning is to get those damn elbows.",
+      "source": "SPEECH",
+      "asr_logprob": -0.019016716509096084,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3742.19,
+      "end": 3769.71,
+      "text": "out from inside position okay so some common sense tricks for this as my opponent goes to push me with those annoying elbows we're always looking to hold an elbow lift it and put his elbow outside of our hip okay this outside elbow position is a winning position for me and a losing position for Giancarlo if I can get the elbow outside of the hip that is a big big deal when he goes to elbow escape now it's almost impossible",
+      "source": "SPEECH",
+      "asr_logprob": -0.044078481891615826,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3769.71,
+      "end": 3801.26,
+      "text": "He will not be able to elbow escape until he recovers elbow position and then gets back to work. So always what I'm looking to do is to turn his elbow and put his elbow outside of my hip as much as possible. I can do this like so. I can also do it by walking down his body and coming backwards. We'll be looking at a bunch of ways, but they all result in the same finishing position. His elbow outside my hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03256579112065466,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3801.26,
+      "end": 3829.26,
+      "text": "If I'm in the mountain position and his elbows are in, it might require me to first walk the arms up high, like so, and get his elbows away from his body using my arms. Then I can always walk my legs up later. What have we got now? His elbows outside of my hip. Anytime his elbows are inside my knees and thighs, that's a winning position for him and a losing position for me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05189098117195747,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3829.33,
+      "end": 3860.43,
+      "text": "So we always want to create situations where we're walking elbows north and creating situations where he cannot get his elbows inside my hips. As long as his elbows are in the outside position, you're winning the pinning game. But the moment his elbows come into inside position, it's only a matter of time until our opponent starts to escape and starts to break the lock of our pins. So always our goal is to get his elbows outside our hips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02299167857626858,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3860.43,
+      "end": 3889.9,
+      "text": "regardless of the pin we're in okay if we can't get elbows outside of our hips at the very least we should be looking to get elbows away from the center line if you are in a kind of pin that doesn't permit this so for example north south here it's not really realistic to try and pull elbows away from the same time because your body position your hips are above the shoulder line in these situations your goal is different it's to get his elbows to the center line here",
+      "source": "SPEECH",
+      "asr_logprob": -0.03089126298318104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3889.9,
+      "end": 3917.49,
+      "text": "okay and now when he goes to move around it's a difficult thing you've got excellent control when he goes to elbow skate from here very very difficult when he goes to knee escape from here very very difficult okay so when we're working above the shoulder line for example our north south pin the goal is again the elbows but instead of elbows away from the center line it's elbows towards the center line by going underneath and locking up on our training partner when he goes to move around from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.06421396812918234,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3917.49,
+      "end": 3944.06,
+      "text": "It feels like a very, very controlling pin. You can easily hold someone down in these positions for long periods of time. So that's the battle for inside control. One of the key elements in your development is a strong pinner. Now, let's go into a theoretical spiel about the notion of pinning in the sport of jiu-jitsu, the mechanical elements behind it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08164544900258382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3944.06,
+      "end": 3961.42,
+      "text": "the theory involved here is very important for your practice later on ultimately i want you to be strong in theory so you can get better at practice now we've got an opponent down and we're interested in pinning them we know the basic ideas tactically behind pinning jiu-jitsu you got to get away from your opponent's legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.08689991244371387,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3961.42,
+      "end": 3990.54,
+      "text": "There's no pin until you've passed your opponent's legs. And from here, we have to hold them down and demonstrate control for a certain period of time, usually around three seconds. Then we have to move around our opponent's body from pin to pin to actually get into the scoring pins of jiu-jitsu as opposed to the non-scoring pins. Your best ally in working in this fashion is to have a strong theoretical understanding of how you mechanically pin someone in the sport.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04913449835251359,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3990.64,
+      "end": 4015.76,
+      "text": "One of the great themes of this video is that the basis of pinning is the theory of wedges. A wedge is a mechanical apparatus designed to either immobilize or to split something. So, for example, a knife is a form of a wedge where you cut through a material and the very thin wedge of a knife separates the material that you're cutting through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02896278777993039,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4015.76,
+      "end": 4030.34,
+      "text": "The other great purpose of wedges is to immobilize. So, for example, a doorstop is a classic example of this. You have a door swinging in the breeze. You take a simple doorstopper, you put it underneath the door, and lo and behold, the door is immobilized. Your body...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05336627019021441,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4030.34,
+      "end": 4059.38,
+      "text": "can be made into a set of wedges around your opponent's body and just as a simple doorstop can hold a door in place your body in particular your arms and your legs can be used to set up wedges around your opponent's body and stop him from moving the same way you can stop a door from moving now in order to do this efficiently you have to be able to set those wedges efficiently and the best place to set your wedges around your opponent's body are the hips the head",
+      "source": "SPEECH",
+      "asr_logprob": -0.03243719479616951,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4060.66,
+      "end": 4087.07,
+      "text": "and the elbows, okay? I'm going to say that again because it's very important. The holy trinity of pinning your opponent's body with wedges are hips, head, and elbows. Those are the three things that we're looking to wedge, set wedges around more than anything else. And if we can do a good job of that, you can take very big, very strong people and hold them down reliably. Now, what does it mean to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04647229258547124,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4087.07,
+      "end": 4111.5,
+      "text": "putting a wedge on someone. What does that even mean? Well, we can use our elbows and our knees to wedge our opponent's body very, very successfully. So you'll see that when we're here with our training partner, I can take my knee and put it as a wedge here inside my training partner's hip. Then I can take my elbow on the other side and wedge the other hip. Now, I have no body weight on Placido at all.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025934278964996338,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4111.5,
+      "end": 4139.01,
+      "text": "all i have is my knee and my elbow wedged around his hips when placity goes to shrimp and move around the hips won't move his head can move because there's nothing wedging that he can move his head around but the hips aren't going anywhere if i added to this the idea of a cross face on my training partner and locked in on my training partner like so so that my hand underneath his shoulder was a wedge on one side of his body and my elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.04935709681982795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4139.01,
+      "end": 4164.77,
+      "text": "and my shoulder is a wedge around his head and shoulders on the near side. Now when Placido goes to move around, the head is well controlled and the hips are well controlled. If I took my wrist and hugged his elbow and wedged it in place so he couldn't get his elbow down to the floor, now you have a really strong set of wedges around your opponent's body. This is just one potential set of wedges. When Placido goes to move around, it's difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04646963281732685,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4164.77,
+      "end": 4186.58,
+      "text": "Now I can add my head into the measure. I can bring my head forward towards my own hand, either my right or my left. And now as Placido goes to move around, even more difficult for him, okay? So the primary wedges that we set around our opponent will be our head, our elbows, hands, and knees, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.08129222832016043,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4186.58,
+      "end": 4219.54,
+      "text": "That's the key to immobilizing your opponent. You want to consistently use wedges set around your opponent's body to inhibit the natural defensive movements of his body. The natural defensive movements of his body will always be shrimping, bridging, pushing, and movements like so. We want to be able to get close proximity to prevent pushing. We want to get weight on top of our opponent in certain positions to prevent bridging.",
+      "source": "SPEECH",
+      "asr_logprob": -0.017259919241573034,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4219.54,
+      "end": 4247.39,
+      "text": "we want to set up wedges around the head hips and elbows to prevent shrimping if we can do those things it's going to be very very hard for our opponent to get out now understand that the more i put my knees and elbows in as wedges around my opponent on the floor the less weight that i can put on my opponent because most of my weight is going down through my own elbows and knees to the floor sometimes you just want to put weight on people",
+      "source": "SPEECH",
+      "asr_logprob": -0.02397203868941257,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4247.39,
+      "end": 4276.99,
+      "text": "and when we want to do that typically we have to take our knees off the mat now you've sacrificed wedging because your opponent can bring his knees inside but you've gained weight okay so there's going to be times you're going to want weight more when you want to increase the amount of weight that you put on your opponent the general rule is we take our knees off the mat we want to increase our wedding potential then we bring the knees in tight to the body",
+      "source": "SPEECH",
+      "asr_logprob": -0.01758840440919525,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4276.99,
+      "end": 4295.28,
+      "text": "So it's up to you to play between knees and tight for wedging and knees off the mat for weight. Okay. Similarly, I also want to create what we call inside position on my opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04173642042137328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4295.28,
+      "end": 4323.9,
+      "text": "Whenever I go to set wedges on an opponent, his best route to escape is to get inside my wedges. So, for example, if I have a crossface and my opponent puts his hand inside, when I go to exert the crossface, I don't really have as much control as I would like because he's inside the wedge. So if he starts moving around, I lose that ability to wedge his head. He's gotten inside my wedge, so to speak. Here, I'm wedging Pasido's...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05457998702832318,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4323.9,
+      "end": 4350.67,
+      "text": "far side with my elbow if he takes an underhook he's gotten inside my wedge now when he plays between underhook and inside bicep tie i have no ability to wedge his body successfully if i put my knee here inside my training partner's hip and placido intelligently brings his knee between us and pushes away you can clearly see he's gotten inside my wedges and i no longer control his body",
+      "source": "SPEECH",
+      "asr_logprob": -0.05749081040129942,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4350.67,
+      "end": 4379.09,
+      "text": "So there is a constant battle going on as we go to pin someone and set wedges around his body for what we call inside control. The athlete whose limbs dominate the inside position will always dominate the wedging game. So when Placido has limbs inside my right knee comes in, you can see he's inside all of my limbs. He's inside my left arm, he's inside my right arm, and his right knee is inside my right hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05306682279927934,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4379.09,
+      "end": 4409.14,
+      "text": "And as a result, I have no control over Placido. I can put as much weight on as I want. He'll effortlessly move me and put me back in his guard. Now the pin is completely lost. So I, on the other hand, want to consistently get inside his limbs. So I'm always looking to get in close and bring those knees in tight to the body. So when Placido tries to come inside, it's very, very difficult. You can see what's happening here. I'm getting inside Placido's elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03732638825208713,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4409.14,
+      "end": 4437.95,
+      "text": "So his elbow is outside of my hip. He's always looking to get his elbow inside my hip. That's very much in his interests. We, on the other hand, are always looking to get his elbow outside the hip. With his arms around me, he has no inside position. And I can hold him here all day. But as long as he can get his elbows inside, that's when he's winning the game. So there's a real battle here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03247825509494113,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4437.95,
+      "end": 4467.17,
+      "text": "for inside position. He's always looking to get his limbs inside mine and I'm always looking to maintain my limbs inside his and force his elbows in particular to outside position where they're outside of my hips. If we can consistently do this, we can very easily hold people down in these positions and score. So these are the critical battles that you will have to win when it's time to mount.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07717225609756098,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4467.17,
+      "end": 4497.04,
+      "text": "and get to the mount and rear mount position and dominate the pinning game. We need to be able to set effective wedges around our opponent's body. The main points of the wedge are the hips, the head, and the elbows. We have to be able to maintain those and keep his limbs, his elbows in particular, in outside position, outside my hips. There will be a constant battle as he's constantly looking to get elbows inside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.052055027295389904,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4497.52,
+      "end": 4523.26,
+      "text": "Arms underneath and knees inside. And we're going to have to be consistently battling against his ability to do so. When he goes to work in situations like this, when I keep my knees in good position, chin close to my own hands, back flat and straight, I see his knee coming in and I sit out to stay away from my opponent's knee. And then come back up and recline the position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10036764705882353,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4523.26,
+      "end": 4552.93,
+      "text": "And this way you can see that movement is the key to controlling a good pin. If I just stay static, it's only a matter of time until my opponent generates movement that gets his limbs inside my limbs and he wins the battle for inside control. Here's a classic example. If I stay square to my opponent and my knees are wishing close to his body, a simple bridge over the right shoulder by Placido opens things up where he can get his right knee between us. And now he's back in guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06505549260389025,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4552.93,
+      "end": 4580.5,
+      "text": "okay contrast that with a situation where he goes to bridge and from here i sit out now when placido tries to take his right knee and put me back in guard my hips block because my hips are wedged to his hips now this comes at a price that price is base when i take a sit-out position i have very strong base in the direction my legs are pointing so placido tries to bridge in this direction here i feel very heavy",
+      "source": "SPEECH",
+      "asr_logprob": -0.0595052079608043,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4580.5,
+      "end": 4608.21,
+      "text": "But if Placido sits up and props in this direction, I have no base in that direction. And I can easily be reversed. So I have very strong base in a sit-out position in the direction my feet are pointing. But I have very poor base in the opposite direction. So when I feel Placido coming up towards me, I must be able to switch my base and return to my knees. The strongest base occurs when we're in positions square, chest to chest like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05620448855520452,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4608.21,
+      "end": 4641.06,
+      "text": "But this also opens up inside position for Placido to bring his knee in. Okay, that's undesirable. Take the knee out. So when I feel Placido bringing the knee in, I might sit through for a short period of time. Now when I feel Placido threaten my base in a backwards direction, I return back onto my base. Placido threatens to bring the knee in and I sit out and come back. And you can see what I'm doing here. I'm changing within side control from pin to pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.047566371153941196,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4641.06,
+      "end": 4670.54,
+      "text": "based on his movements to maintain my base, maintain my wedges, and maintain my inside position. If I can do those things, I can pin someone for a long period of time. But if I just try to remain static and just hold them and try to make myself into an immovable object, you're dooming yourself to failure. There are no immovable objects in Jiu-Jitsu. Okay, I don't care how big and strong you are. You have a talented opponent on bottom. His bridges will be strong enough to create space and bring the legs in.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03906249876849908,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4670.54,
+      "end": 4699.22,
+      "text": "He gets inside your wedges, and you've lost the position. What's going to hold you in position is not making yourself immobile. It's making yourself more mobile. That's so important, I'm going to say it again. In jiu-jitsu, there are no immovable objects. Your opponent's capacity to bridge and shrimp is generally stronger than your ability to just hold someone in place. You're not going to hold someone down by making yourself immobile. You're going to hold them down by making yourself more mobile.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04410951485676048,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4699.22,
+      "end": 4727.7,
+      "text": "by moving around the body from wedge to wedge, from one sit-up position back to a square position, by pommeling back to inside position as he tries to get inside position on you. Movement will preserve your pins, not immobilization. You must understand this. This is probably the single most important theme of this video, and the one, if you learn nothing else from this video, you must learn that, okay? So once again, we've got a bunch of considerations here. First,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05776742953233994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4727.7,
+      "end": 4758.05,
+      "text": "the power of wedges just as a set of wedges will hold a door in place even in a hurricane so too my elbows knees and head can hold even a very strong opponent down so if we lock up in here and i bring my chin and close to my hands my knees in close and i dominate the inside position i'm inside and underneath his firearm i'm inside and underneath the nearest side my shoulder is inside his jaw from here my knee is inside his hip he goes to put me back in guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.05074295237222139,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4758.05,
+      "end": 4785.22,
+      "text": "And it's awfully, awfully difficult. He goes into a strong bridging motion to dislodge me. If I just stay here, inevitably, he'll get his right knee inside and put me back in guard. So when I feel that danger, I sit out. Now, when he tries to bring his right knee in, my hips block him. There's a strong wedge. My hips inside his hips. Now, when he tries to sit up and disturb my base, I have to come back up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0368652341958995,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4785.22,
+      "end": 4815.47,
+      "text": "to my knees and return so movement is preserving me he goes to put me back in guard I sit out and hold the man down he tries to sit up on me we come back up and rock and post from here he tries to put me back in guard with his leg I wedge inside his hip with my arm I keep his elbows off the floor I move around his body and as a result we're able to move from one side to the other he goes to put us back in guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.08434310897576566,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4815.47,
+      "end": 4844.06,
+      "text": "and we sit out okay my hips blocking his hips he goes to put us back we come back up we sit and look how we can move across our training partner's body from one side across to the other locking and holding we're just set in place good head position locking into our opponent and forming a very strong strong and tight pad so we're",
+      "source": "SPEECH",
+      "asr_logprob": -0.17611607717616218,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4844.06,
+      "end": 4876.18,
+      "text": "modifying our base of support, sometimes in a sit-out position, sometimes square on our knees, keeping our limbs inside our opponent's limbs, forming effective wedges around our opponent's body. If you can do these things, you can pin the biggest, strongest guys in front of you. Now, the major theme of this video is that your success as a pinner in a sport of Jiu-Jitsu is built around the idea of dynamic movement, either within a given pin or from one pin to another.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05490860936917224,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4876.18,
+      "end": 4906.0,
+      "text": "But don't let this fool you from the fact that there is a place for static pinning in the sport of jiu-jitsu. I'm sure you've all had situations where you've just passed someone's guard, it was a long, hard fight, and you're physically tired and fatigued. And you're worried that having just done all that hard work of passing your opponent's guard, as you go to pin him, the guy could put you back in guard. Then you've got to start all over again. There's always going to be times there's value in just sticking your opponent to the mat and don't let him move.",
+      "source": "SPEECH",
+      "asr_logprob": -0.017187500910626517,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4906.0,
+      "end": 4928.74,
+      "text": "This isn't your greatest goal in pinning. As I said earlier, the ultimate goal of this video is to push you towards a dynamic approach to pinning where you're moving around your opponent's body. Nonetheless, you should be able to just stick someone to the mat for a period of time so they just can't move and you can get your breath back, recompose yourself, and then get back onto the business of dynamic pinning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028695913420601207,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4928.74,
+      "end": 4956.56,
+      "text": "So whenever we just go to hold someone down in these situations, a natural question to ask is, what's the best way for me just to completely immobilize this guy so I can hold him down, get my breath back, and recompose myself? Here's one excellent method which I greatly favor. One of the themes of this video is when we go to pin people, we want to be able to control both sides of the body. If I have both of my arms on one side of Giancarlo's body, there's nothing to stop from just rotating away from me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03548177195092042,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4956.56,
+      "end": 4983.95,
+      "text": "and then from here rolling, putting me back in guard, or what have you, okay? So holding just one side of the body isn't going to cut it, okay? Conversely, if I just have two arms here on this side of the body, there's nothing to stop Giancarlo bringing his legs between us and just putting me back in guard, okay? So the problem was that only one side of the body was being controlled. Now here's something interesting. If we go across our opponent's side, and we have a cross face, I can...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0676749478548001,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4983.95,
+      "end": 5012.62,
+      "text": "replace my right hand which is blocking the far side of his body with my training partner's lapel okay so that his lapel does the job that my right hand would normally do in situations where we work like so okay so when we get something of a bonus here when we use these lapel cross faces you get to do with one hand what normally takes two so here my opponent's lapel",
+      "source": "SPEECH",
+      "asr_logprob": -0.054882812313735485,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5012.62,
+      "end": 5040.59,
+      "text": "going underneath my training partner's arm takes the place of what would normally be an underhook. This means that the far side of the body is being controlled by the material of my opponent's lapel. And this means there's nothing to stop me now putting my hand here on the floor as a wedge in front of my opponent's legs. Then I can bring my ear to my training partner's hip like so and set my body against them. When he goes to elbow escape and put me back in guard,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05215773781140645,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5040.66,
+      "end": 5071.65,
+      "text": "It's almost impossible. My hand here is blocking his elbow escape. When he goes to turn away from me, my head position makes it very, very difficult. When he goes to bridge, my hip position here on the shoulder makes it very difficult. So this creates an enormously strong pin at minimal cost and minimal energy expenditure to you, where you can shut down the major forms of escape in this position, which are elbow escapes, turning escapes,",
+      "source": "SPEECH",
+      "asr_logprob": -0.015238667480074443,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5071.65,
+      "end": 5100.27,
+      "text": "your opponent gets up into you onto their knees and bridging based escapes so one of my first things which i recommend to my students if you're ever in a situation where you're fatigued and need to slow the game down from a side pin and just hold someone down for a period of time is to go through and work with the lapel cross face where we lock in just like so just as we did from half guard and then from here that shuts down my opponent's ability to move at the head and shoulders then from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.06568286788684351,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5100.27,
+      "end": 5129.86,
+      "text": "our second hand comes in and we're just here at the floor and my head which is at the far hip when he goes to move around and put me back in guard it's an enormously difficult thing okay now as good as that is as a static pin we can make it even better by making further use of our opponent's lapel on the far side of the body very often from here we're going to get opportunities to go through",
+      "source": "SPEECH",
+      "asr_logprob": -0.03684303943406452,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5129.86,
+      "end": 5157.01,
+      "text": "as my opponent goes to bridge and reach underneath our opponent's body and get to the far side of the lapel and lock it in here with two hands. Now when my opponent's body returns to the mat and he goes to move around, you're holding with the strength of two hands on your opponent's body. When he tries to put you back in guard, your shoulder is completely locked into his hip. When he goes to move away from you,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03328712877406869,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5157.01,
+      "end": 5187.28,
+      "text": "It's almost impossible. He's locked in place. And this creates an enormously strong connection to your opponent's body through his jacking. I often make use of this method of pinning just to slow someone down right after a guard pass when you're physically tired and you just want to spend 30, 40 seconds getting your breath back. The key element is this idea that this lapel crossface enables us to do the work of an underhook",
+      "source": "SPEECH",
+      "asr_logprob": -0.03831946367964796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5187.28,
+      "end": 5217.14,
+      "text": "with one hand so what would normally take me two hands to hold my opponent we go through and lock this creates an action hand which can post here on this side of the mat or it can go here to block any potential elbow escape this happens to be my favorite way of holding where my ear presses into my training partner's hip he goes to put me back in guard and he feels like he's completely nailed down to the floor okay this is a very very powerful way of pinning someone down",
+      "source": "SPEECH",
+      "asr_logprob": -0.048887312186486793,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5217.14,
+      "end": 5247.41,
+      "text": "a static pin that will enable you to to recompose yourself after a time of hard physical effort and you just want to get your breath back and just hold this guy down for a period of time another method of pinning also based around our opponent's jacket also very useful if you just go the other way is this your opponent's belt connects through the area around your opponent's hips if you go to control that belt you can really stick someone to the mat with authority",
+      "source": "SPEECH",
+      "asr_logprob": -0.04247007982686479,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5247.41,
+      "end": 5277.82,
+      "text": "This is an excellent method of pinning whenever we can't get here, the crossface, and we work over the top like so. From positions like so, we're going to go over the top of our training partner's arm in a reverse crossface, and we're going to access our training partner's belt, putting the thumb inside and four fingers around. This creates a very, very strong connection to our opponent's shoulder, which is held in place by our opponent's belt. Then we take our hand through,",
+      "source": "SPEECH",
+      "asr_logprob": -0.02867625639817425,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5277.82,
+      "end": 5309.7,
+      "text": "We put our hand down on the floor as a kind of a loose underhook. Then from this position, I bring my knee tight to my training partner's hip as a wedge here. I often put this foot here out the base. Okay, so we have an elbow off the floor and we're locked into our training partner's belt just like so. I don't want to put this foot up. Now Giancarlo can grab my foot with his legs and break the pin. So this knee here stays down. I want to put a foot up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09062500142532846,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5309.7,
+      "end": 5338.96,
+      "text": "it'll be this one when Giancarlo goes to put me back in guard it feels very very difficult to move because my grip on the belt immobilizes the hips when he goes to get up to his face it's a difficult thing he has to turn into me to get up to his knees also very difficult this is another fantastically strong static pin that we can use after a guard pass just to hold someone down and bolt them down to the mat",
+      "source": "SPEECH",
+      "asr_logprob": -0.04581351744253998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5338.96,
+      "end": 5367.98,
+      "text": "I'm particularly fond of this method of pinning because it works well with what we'll look at later in terms of dynamic pinning. That's transitions to another pin. It also creates a very strong entry into the mounted position. So if we're here across our training partner's side, we've managed to access our training partner's belt. We have that reverse overback grip, belt grip in place. If I see my opponent is bridging strongly in these situations, what I'll often do is just put my head down to the mat. And then from here,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04640758508800441,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5367.98,
+      "end": 5397.68,
+      "text": "step over our training partner's body and now we make a transition into the mounted position here with that same belt grip when my opponent goes to move from here and elbow escape the connection to the belt makes it almost impossible for the man to get away from us you can lock in here on the arm and use your head as a base for support he goes to elbow escape it's enormously difficult or you can just keep your hand up like so and further the pin so these represent",
+      "source": "SPEECH",
+      "asr_logprob": -0.06184210526315789,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5397.68,
+      "end": 5426.64,
+      "text": "some really simple and very practical ways to use your opponent's jacket to simply nail that man down to the mat at very minimal physical cost to you okay you're not really moving at all you just hold on to the jacket but you can hold someone down all night in these positions so the first one involves the use of a lapel cross face which we lock in just like so and then we have a hand here at the floor and our head down like so when gian color goes to put me back in guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.06041413878352897,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5427.15,
+      "end": 5443.3,
+      "text": "it's almost impossible okay if for whatever reason that proves a difficult thing to get underneath our opponent's head then alternatively we go over the top and we access our training partner's belt once we get to the belt we lock everything in place",
+      "source": "SPEECH",
+      "asr_logprob": -0.10251913022021858,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5443.3,
+      "end": 5468.11,
+      "text": "he goes to move around and this too is an enormously strong pin the belt just holds us in in place if i see my opponent bridging in these circumstances this is a great time for us to step on over the top and we just hold this incredibly punishing mounted position through the belt when he goes to elbow escape out of here it just feels impossible these are enormously strong static pins very very simple to use",
+      "source": "SPEECH",
+      "asr_logprob": -0.030960646676428526,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5468.11,
+      "end": 5501.6,
+      "text": "Very, very energy efficient, which will nail an opponent's shoulders down to the floor, hold you in position, and cost you nothing. Now, when it's time for you to hold a pin on a tough opponent, one of the biggest things that's going to make it possible for you to do so is the simple insight, knowing what kinds of lines of resistance you can expect. What is the bottom guy going to do to me? If you know what he's trying to do to escape, it's much easier to shut down what he's doing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.023283305365526884,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5501.6,
+      "end": 5523.89,
+      "text": "Let's understand that there are four main forms of resistance that we face whenever we're pinning someone and they're trying to get out. Whenever someone's in a bottom position, probably the most naive form of resistance is simple pushing. Now, when I say naive, we're generally discouraged from pushing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.042086694690008315,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5523.89,
+      "end": 5545.7,
+      "text": "from bottom position in the sport juditsu okay so if you go into a beginner's class and you see someone start in the mounted position you'll typically see beginners try to push their way out of the mounted position and they're always told this is a terrible mistake and doesn't work and gets you arm locked etc etc you've heard it all a thousand times same thing when we're across someone's side okay from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.0762648843228817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5545.7,
+      "end": 5571.58,
+      "text": "someone goes to push me from this position, we're generally cautioned from pushing. Pushing creates extended arms and extended arms can be easily attacked and broken, etc. So as a general rule, students are discouraged from pushing. But let's understand something. Pushing can be done in quite intelligent ways. If you push in the right places in the right directions at the right time, it can be a pretty useful way of initiating escapes and getting out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07135139825813314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5571.58,
+      "end": 5600.35,
+      "text": "And secondly, not all pushes are equal. If you get pushed by a 300-pound man, technically it's not the right thing to do, but it works because he's 300 pounds, okay? So let's understand, yes, this is the most naive form of resistance, but it's still a form of resistance you have to know how to deal with, okay? So we're in the mounted position, and I feel someone just pushing on me. What I want to avoid is pushing back into him, okay? When I push back into him, then he just turns to a given side, and that's why...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03866576967993751,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5600.35,
+      "end": 5623.97,
+      "text": "you fall and you lose the position okay as a general rule we want to move with or around pushing forces okay we're told that it's naive for the person on bottom to push us and it's true to a degree it is kind of naive but we can't be naive in how we respond to it and the naive way to respond to a push is to push back",
+      "source": "SPEECH",
+      "asr_logprob": -0.034635416467984514,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5623.97,
+      "end": 5653.66,
+      "text": "okay so if he pushes hard on me and i push back into him that's when any turn on his part off balances me and you both end up looking naive okay um so when we feel someone pushing what we want to do is rise away from the push i never want to push back into a push so if we start off down here and i feel someone push i want to rise with the push and then i want to deflect the push if i stay square to my opponent and push back and he turns that's when we fall okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.020352656874701242,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5653.66,
+      "end": 5683.14,
+      "text": "You don't want to give him an ideal pushing surface. Remember, a push requires a surface to push upon. If I present a square chest to my opponent, if I present a square chest to my opponent, I'm giving him the ideal pushing platform. As he pushes, I feel it. As I push back, a simple turn on his puck, and I crash and fall. So what we want in these situations is to first dissipate the strength of the push by rising with it. He pushes, we go with it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04590739514849602,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5683.14,
+      "end": 5705.28,
+      "text": "Then I want to dissipate it by turning my body. And as a result, we swim through and end up in a position where it's hard for him to resume the push. Please understand the nature of pushing in the human body. The straighter my opponent's arms, the greater the weight he can bear and push. The more bent his arms, the lower the weight that he can successfully push from here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028010110206463757,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5705.28,
+      "end": 5716.56,
+      "text": "So if I present a pushing surface here, it's easy for my opponent to push me. He does a good high push and he moves me easily. But if I'm chest to chest with my opponent and he goes to push me from here, it's considerably more difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04170093306323938,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5716.56,
+      "end": 5745.34,
+      "text": "I'm sure you're all familiar with that idea that when you're on a bench press and the bar is on your chest, it feels awfully heavy. But by the time you move it to the extended arm, it feels relatively light and you can hold a heavy weight out here that you could never lift from your chest. So too when you're defending the mounted position. As he goes to push me from the chest to chest position, it requires an extraordinary amount of strength on his part. But up here, anyone can push you from a position like this. So if I feel someone is so strong,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03429878024550957,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5745.34,
+      "end": 5774.51,
+      "text": "They're able to push me up from this position. We go with the push. We rise to a point where the push begins to dissipate because of distance. And then from here, we swim through one, swim through two, and we go back down chest to chest. When he goes a second time into the push, he's a little more tired now. As he pushes me up a second time, we go with it. We dissipate through distance. We swim through by turning and deflecting. And then from here, we come down a third time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.020878233320625692,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5774.51,
+      "end": 5801.33,
+      "text": "and now the third fourth and fifth time your opponent gets more and more tired with each successive pushing episode and the resistance goes down until you can hold the pin okay so the idea is you want to dissipate force sorry we want to maximize the amount of force required for our opponent by starting in chest to chest positions always down here so he has to work very very hard now to lift us up here we never push back rather",
+      "source": "SPEECH",
+      "asr_logprob": -0.03552389776005464,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5801.33,
+      "end": 5830.16,
+      "text": "We go with the push until distance means that the push starts to dissipate. If I present a square chest to my opponent, his push feels very effective. But if I deflect by bringing hits forward, the hands ride up my chest. Look how easy he pushes. The hands ride up. Then from here, I turn and deflect through angle. And as a result, we come back down chest to chest. Every time he repeats this cycle, he gets progressively...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07117598872435721,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5830.16,
+      "end": 5858.58,
+      "text": "more and more tired until there comes a point where the pushing just peters out and the pushing becomes ineffective. So that's pushing from the mounted position. What about pushing from the side position? This too can be a real problem. I'm sure you've all had that frustrating experience where you're dealing with a big strong kid from the bottom side and they start hiking underneath here and lifting your hips up off the floor and you're like, oh my God, I've lost contact with the mat and they just take you over.",
+      "source": "SPEECH",
+      "asr_logprob": -0.049877026601246106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5858.58,
+      "end": 5886.4,
+      "text": "okay whenever we see we're in situations like this as we feel our hips getting lifted here we always want to as he lifts this listen brings me up i always want to turn my hips okay and again we're dissipating that force away and as a result we come back down to the floor and go back in as he resumes and brings the elbow back in and goes for another herculean lift look how we always turn the hips away every time he pushes hard on that hip look how easily we can just turn and deflect",
+      "source": "SPEECH",
+      "asr_logprob": -0.037846403583040776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5886.4,
+      "end": 5916.46,
+      "text": "and then come back up to our base okay every time i feel a hard pushing force whether it would be an up force that takes me up like so we just turn our hips or a force to the back again we sit through and work okay sometimes i just don't want to present a pushing surface for my opponent here he has the ideal pushing surface the pocket of my hip okay so very often from here we'll sit through this direction now",
+      "source": "SPEECH",
+      "asr_logprob": -0.03364701683379032,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5916.46,
+      "end": 5946.54,
+      "text": "where he goes to push there's no real surface for him to push on okay it's not the ideal situation here the pocket of the hip forms the ideal pushing surface for my opponent and he can either turn to his left and push me up or turn to his right and push me down okay so always when we see our opponent turning to the left and pushing up we rotate our hips when we see him pushing back we sit out",
+      "source": "SPEECH",
+      "asr_logprob": -0.05005450421121231,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5947.06,
+      "end": 5980.05,
+      "text": "If I don't want to let him push in the first place, then we sit out towards our training partner's hips. And this way, you can see that pushes become dissipated. When it comes time for north-south, pushes too can be a real problem there. Someone gets underneath the chest and pushes strongly with a good bridge, then it creates a lot of space. I try to push back, the legs come in, and you're backing up. The way to dissipate pushing strength here is through your training partner's belt.",
+      "source": "SPEECH",
+      "asr_logprob": -0.046072823427883644,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5980.05,
+      "end": 6009.28,
+      "text": "As we lock up, we lock into the belt and lock like so. When he goes to push, the belt connects me to him and completely prevents any generation of space between his chest and my chest. If we're working without the benefit of a belt in a no-D type situation, then it's important for us always to swim through on a training partner like so. So now when he goes to push, it's only with one hand. Now as we feel our opponent pushing,",
+      "source": "SPEECH",
+      "asr_logprob": -0.10679687395691871,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6009.28,
+      "end": 6035.58,
+      "text": "We just sit out and crush our opponent's ability to push. We can also change the direction of our body relative to his. So as my opponent goes to push in a north-south position, I just walk around to a side position. Now his hands are completely out of kilter. He's going to have to change the position of his hands now to resume his pushing game. And you can see, in this fashion, the pushes can be taken care of quite easily.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09824810530802217,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6035.58,
+      "end": 6063.42,
+      "text": "just through changes in uh in body position and this theory of dissipation that i don't want to present a perfect pushing platform for my opponent rather i want to use a combination of distance and deflection to take care of those pushing forces now if pushing is typically seen as a naive form of escape shrimping is usually regarded as the escape method of the expert okay the idea behind shrimping",
+      "source": "SPEECH",
+      "asr_logprob": -0.026317108279237382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6063.42,
+      "end": 6091.63,
+      "text": "is that it creates a certain kind of space between my opponent's hips and my hips okay it can occur in many different situations from here as my opponent goes to shrimp away he creates space between his hips and mine he exploits that by bringing a knee in okay the general idea is that when someone goes to shrimp ultimately their escape will be to put you back in guard courtesy of an elbow escape okay so shrimping is one highly effective method to generate space get our opponent onto his side",
+      "source": "SPEECH",
+      "asr_logprob": -0.04892880154639175,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6091.63,
+      "end": 6116.51,
+      "text": "and bring his knee between us once one knee comes between us it's an easy thing for him to bring the second leg in and he's back in guard he's effectively escaped he's recovered his legs there's no longer a pin this is also true in the mountain position from here he has his elbows in close look how easily he can bring a shrimping motion to bring feet inside bring his legs in and now once again his legs are between me and",
+      "source": "SPEECH",
+      "asr_logprob": -0.06486092049341935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6116.51,
+      "end": 6141.74,
+      "text": "my me and him and the pin has been broken as a result remember there's no pin if there's legs between us okay that's the death of any pin so um what should we be doing to shut down shrimping let's understand that shrimping has a particular kind of body movement associated with it one is a post leg where he posts the foot on the floor that enables him to shoot his hip out and away",
+      "source": "SPEECH",
+      "asr_logprob": -0.05273437677394776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6141.74,
+      "end": 6170.42,
+      "text": "so that's the first half of shrimping then there's this the uh the second element of shrimping which is extension where the knee comes in and the head moves away and as the head moves away he can now plant a foot and align himself so you see there's a bunch of highly predictable motions uh the good news is they're very predictable the bad news is they're very strong so first there's going to be a posted leg as the leg posts the hips move away then the knee moves in and the head moves away",
+      "source": "SPEECH",
+      "asr_logprob": -0.055829894922251974,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6170.42,
+      "end": 6193.65,
+      "text": "Okay, and then finally the hips fill the space the void and the legs are recovered and he's escaped the pin So those are the movements what we need to go to do is to shut those movements down So when we're across someone's side a big part of what we're looking to do is to wedge the far hip Okay, so that when he tries to move his hips away from me It's very very difficult",
+      "source": "SPEECH",
+      "asr_logprob": -0.08534007563310511,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6193.65,
+      "end": 6216.02,
+      "text": "If my opponent is so strong and pushing hard with his arms that I can't maintain that position, then it's up to me to use movement to wedge my opponent's hips. I could, for example, bring my knee right here to my training partner's tailbone when he goes to push and take me away. Now it's even harder for him to prevent that wedging around my opponent's hips like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.052343749123461104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6216.02,
+      "end": 6244.61,
+      "text": "if my opponent successfully moves his hips away from me then we're going to go to phase two where i have to shut down his ability to bring the knee inside one of the best ways for me to do that is to go to a hip to hip position here with my hip touching my opponent's hip when he tries to bring his knees in now and exploit the space i can use short choppy steps to follow his hips if i'm on my knees i lack mobility and as his hips move away from me it's hard for me to follow him on my knees but when my knees come off the mat",
+      "source": "SPEECH",
+      "asr_logprob": -0.049586777598404685,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6244.61,
+      "end": 6268.96,
+      "text": "now i gain mobility as he goes to shrink away from me i can easily follow him with short choppy steps and keep his hips flattened out like so the way my opponent can stop me from working here is the bridge over this shoulder that returns me to my knees and as a result he can easily start bringing knees back in and recovering his guard okay so when it comes time to",
+      "source": "SPEECH",
+      "asr_logprob": -0.05626014474924509,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6268.96,
+      "end": 6297.09,
+      "text": "shut down shrimping it's the hips which are always the first target the second target is always our opponent's head because shrimping really has two big movements involved the first is the movement of the hips away like so and then ultimately the head moves away so if we're in a position like so and i bring my elbow over the top and wedges head in place even when the hips move out when he goes to finish the movement he can't finish it",
+      "source": "SPEECH",
+      "asr_logprob": -0.06105638453331978,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6297.09,
+      "end": 6320.05,
+      "text": "he started a shrimp but he couldn't finish it and as a result i can place my hand in here and block out his hips and now we find ourselves in a very strong pin situation once again okay so ultimately every attempt to stop someone shrimping is an attempt to immobilize the hips and the head okay and stop those two critical movements that make shrimp being possible same is true from the military position",
+      "source": "SPEECH",
+      "asr_logprob": -0.08646797986678136,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6320.72,
+      "end": 6348.77,
+      "text": "When we're mounted on our training partner, I stop the initial shrimping by locking up down here with tight wedges around my training partner's hips. When he goes to move around from here, my closed feet make it very difficult for him to move successfully. In addition, I can shut down the movement of his head through the use of a good cross face and my body locked in like so. When he goes to move from here, the hips and the head, they're both constrained.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04246596357609966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6348.77,
+      "end": 6370.64,
+      "text": "very very hard for him to move successfully okay so you can see that shrimping is one of the best methods for our opponent to to escape probably the most commonly seen method but if we can shut down the movements of the head and the hips we can shut down the moving the shrimping that leads into elbow escapes and broken pins",
+      "source": "SPEECH",
+      "asr_logprob": -0.07350852430769891,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6373.74,
+      "end": 6403.47,
+      "text": "Now we're looking at the main lines of resistance. Whenever we're pinning someone, we've identified pushing as perhaps the most naive form of resistance, but still an important one that we need to overcome. Second one is shrimping, arguably the most commonly seen line of resistance that leads into elbow escape. Now let's look at a close second to shrimping and one which often goes together with shrimping, that is bridging. First, let's understand what a bridge is. Our opponent's here. What our opponent ultimately is looking to do is to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03631114311840223,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6403.47,
+      "end": 6429.92,
+      "text": "create space into which he can finish with an elbow escape or to bridge me over entirely and get top position. In the cases where he goes to bridge entirely he wants to come up on one shoulder and then from here start with his chest facing the ceiling and as he goes to complete the motion he'll kick the hips through rotate and from this position end up chest down. So he starts chest up finishes chest down. If he can bind his body to mine then I will fall with him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0882260085958423,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6429.92,
+      "end": 6457.23,
+      "text": "okay so if i'm here across his side and he tracks my arm in here and then he gets a good strong bridge over the shoulder my body is bound to his and as a result i end up being taken over so two in the mounted position from in here he binds my body to his and as a result he takes me over he takes top position okay now what's gone wrong here one is that he's taken away my base of support",
+      "source": "SPEECH",
+      "asr_logprob": -0.07439431313718303,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6457.23,
+      "end": 6489.58,
+      "text": "by locking in on my arm so i have no base in the direction of his bridge okay that's one obvious problem here the other is that my hips are locked to his and as his hips change in orientation from facing the ceiling to facing the floor mine lock with him and i fall easily but what if i change that what if as my opponent went to bridge to his left i turned my left hip down like so so that my hip orientation stayed",
+      "source": "SPEECH",
+      "asr_logprob": -0.0827334951818659,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6489.65,
+      "end": 6519.46,
+      "text": "flush with the floor what he's looking to do is change my hip orientation it's currently flush for the floor because we're both flattened out like so but when he goes to bridge we change together but as i see my opponent go to bridge and i turn like so my hip orientation stays consistent with the floor and changes with regard him as he goes to bring us over it's quite difficult for him okay another key element",
+      "source": "SPEECH",
+      "asr_logprob": -0.053906250525923335,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6519.46,
+      "end": 6543.38,
+      "text": "is that in order for him to bridge successfully, his elbow has to come in and touch the floor. That's what makes it easy for him to take me over. But if I take his elbow out wide and ensure that his elbow doesn't go to the mat when he goes to take us over, it's quite difficult for him to complete his bridge, regardless of how I do so, here or here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.042829242667981555,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6543.73,
+      "end": 6566.48,
+      "text": "Another element is I want to put a base of support in the direction of his bridge. His bridge is in this direction. If I put a hand in that direction and he goes to bridge, it's enormously difficult for him to take me over. If I don't have a hand because he's trapped it, then I can substitute a head. And when he goes to bridge, again, quite difficult. So we're always looking.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04977177100235157,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6566.48,
+      "end": 6597.02,
+      "text": "to subvert his bridging another good way for us to subvert his bridge is to reduce the contact of his hips to my hips i can do this by climbing higher on his chest okay or as he goes to bridge i can turn my body out like so so there's no contact between his hips and my hips okay and as a result he can't bind us up and take us work on it so these are some simple ways that we can reduce the severity of a strong bridge from the mounted position",
+      "source": "SPEECH",
+      "asr_logprob": -0.052676360943529864,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6597.02,
+      "end": 6628.59,
+      "text": "from side positions if my hips are too high and my head too low and i let my elbow my opponent's elbow come in towards the floor it's quite easy for him to take us over so in these situations i want to make sure that my head is higher than my hips when he goes to take us over now it's considerably more difficult but the moment my hips come high and my head low that's relatively easy for him to take me up and over",
+      "source": "SPEECH",
+      "asr_logprob": -0.04027258718143339,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6629.17,
+      "end": 6655.82,
+      "text": "So let's always take care of our body posture here. When I feel I've got a strong bridger in the bottom position, I pay attention to the relationship between my head and my hips. I want a flat spine. If my spine is rounded, it's quite easy for my opponent to start taking me over in a bunch of different directions. When my spine straightens, so much more difficult. Even if I bring my head to the floor,",
+      "source": "SPEECH",
+      "asr_logprob": -0.015551495215585154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6655.92,
+      "end": 6685.76,
+      "text": "I still want to have a relatively flat spine. When my spine rounds, that's when problems start. He turns, and I fall with him quite easily. But when my spine flattens out, like so, now my head will be an effective base of support. He goes to turn, and it's quite difficult to move me. Best of all is where the head is higher than the hips, and he goes to take us over and feels it's very, very difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05046559426218572,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6685.76,
+      "end": 6718.61,
+      "text": "so those are some simple and practical ways to take the power of your opponent's bridging down a couple of levels and make it easier to hold those pins now a fourth line of resistance that we run into almost every time we try to pin someone is them turning up to their knees okay this can occur in a variety of different contexts let's look at some from side control my training partner gets an underhook and rapidly turns up to his knees and gets into my legs and as a result he's in a good position to reverse him from north south",
+      "source": "SPEECH",
+      "asr_logprob": -0.05806587837837838,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6719.09,
+      "end": 6749.65,
+      "text": "I'm in here, my opponent goes across, punches his arm through, gets up to his knees. Once again, he's in on my legs and able to reverse me. Okay, so mounted positions. This isn't generally recommended as an escape, but if your opponent's sufficiently strong and fast, it can definitely work if you're not paying attention to what's happening. Where they spin up to their knees so rapidly that your knee gets caught underneath their torso and you end up getting reversed. They didn't even bridge, they just spun rapidly.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06937081353472811,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6750.9,
+      "end": 6774.58,
+      "text": "Or conversely, even if there is sufficient space for your opponent, he just spins rapidly up to his knees, comes into a turtle position and kind of shucks you over the head. And then from here, you lost the pin and they're out. Not the most technical way of getting out, but if your opponent's sufficiently strong and fast and agile, it can definitely work. So what should we be looking to do to shut down our opponent's ability to get up to their knees and reverse us?",
+      "source": "SPEECH",
+      "asr_logprob": -0.0687725362009727,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6774.58,
+      "end": 6802.75,
+      "text": "in these in in this fashion uh it can also occur out of knee on belly situations too by the way when your opponent just quickly comes up and around comes up into the legs and once again uses a knee escape to get away um understand that the first shutdown on this method is always to get an underhook on the forearm and control their elbow okay so if i get an underhook on my training partner and control their elbow in this position when they try to come up towards us it's made very very difficult by the presence of your underhook",
+      "source": "SPEECH",
+      "asr_logprob": -0.07435825706592628,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6802.75,
+      "end": 6825.58,
+      "text": "okay if they get the underhook on you it's quite easy for them to turn okay so your first line of defense so this is always to underhook your opponent's arm that'll make it very difficult for them to turn into you in that direction okay now a natural question to ask is well okay that's great what if the guy does get an underhook if we feel our opponent gets the underhook here and starts punching through it's going to be very difficult for you now to use force",
+      "source": "SPEECH",
+      "asr_logprob": -0.06569261075212406,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6825.58,
+      "end": 6848.56,
+      "text": "to uh to flatten them out so in these situations typically what we do is we dissipate our opponent's turning force by coming into us by posting on the head from here spinning around our training partner's body so as their force goes in this direction here to get up they simply end up exposing their back they turn back to face us they just go right back into the pin they were in okay so as a general rule we don't want to",
+      "source": "SPEECH",
+      "asr_logprob": -0.06609901551450237,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6848.56,
+      "end": 6878.34,
+      "text": "Initially, we try to stop the turning force with an underhook. If we feel we can't do that, they've achieved the underhook. Rather, you want to float above your opponent and spin around them rather than just try to hold on tight. As a general rule, when they get an underhook here, no amount of cross-facing will hold them down once they get an underhook. A strong, talented opponent from here will always be able to get up and go towards our back. So always our goal under these circumstances as they come up is always to post the head, put our knee over our chain partner's head, and spin around their body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.061558067058840545,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6878.34,
+      "end": 6907.28,
+      "text": "as they're turning to the west they're moving around towards the east and we end up in perfect position to exploit their movement okay so these are the general kinds of movement we want to use to dissipate and knee escape so those are the main forms of resistance that you as a developing athlete will have to deal with pushing shrimping bridging and knee escapes once you understand that 90 to 95 percent of the resistance you get from bottom mount is going to be one variation or",
+      "source": "SPEECH",
+      "asr_logprob": -0.07113486685250935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6907.28,
+      "end": 6916.69,
+      "text": "several variations of those four movements put together then you know what you're fighting against and if you know what you're fighting against it's a lot easier to win",
+      "source": "SPEECH",
+      "asr_logprob": -0.06362452651515152,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

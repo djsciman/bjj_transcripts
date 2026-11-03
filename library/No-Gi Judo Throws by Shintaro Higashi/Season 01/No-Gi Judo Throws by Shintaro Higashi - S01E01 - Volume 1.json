@@ -1,0 +1,724 @@
+{
+  "video_file": "No-Gi Judo Throws by Shintaro Higashi - S01E01 - Volume 1.mp4",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 0.0,
+      "end": 31.0
+    },
+    {
+      "title": "What Is No Gi Judo",
+      "start": 31.0,
+      "end": 264.0
+    },
+    {
+      "title": "Closing The Distance",
+      "start": 264.0,
+      "end": 505.0
+    },
+    {
+      "title": "Feints To Close Distance",
+      "start": 505.0,
+      "end": 651.0
+    },
+    {
+      "title": "Shooting To Close Distance",
+      "start": 651.0,
+      "end": 954.0
+    },
+    {
+      "title": "Single Leg To Close The Distance",
+      "start": 954.0,
+      "end": 1194.0
+    },
+    {
+      "title": "Stance And Motion",
+      "start": 1194.0,
+      "end": 1446.0
+    },
+    {
+      "title": "Hand Fighting: Looking For Hand And Wrist Control",
+      "start": 1446.0,
+      "end": 1750.0
+    },
+    {
+      "title": "Shoulder Post Arm Drags",
+      "start": 1750.0,
+      "end": 1966.0
+    },
+    {
+      "title": "Wrist Arm Drags",
+      "start": 1966.0,
+      "end": 2206.52
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.82,
+      "end": 38.61,
+      "text": "What is Nogi Judo? That's a very good question.",
+      "source": "SPEECH",
+      "asr_logprob": -0.3182291626930237,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 38.61,
+      "end": 67.6,
+      "text": "And I get asked this a lot, right? And people say, hey, can you show us no jiu-jitsu? Show us no jiu-jitsu? But first, you have to kind of define it. And, you know, the world is wrapped in sports. All the different rule sets dictate how the sport was. Even judo and Brazilian Jiu-jitsu, both e-sports, right? It's important to remember that it's not gi. Change a couple of rules, right? Campo guard, right? Less time on the mat. Now, Brazilian Jiu-jitsu looks like judo, right? Judo is a campo guard. More time on the mat. I look more like Brazilian Jiu-jitsu.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2146739100817568,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 67.6,
+      "end": 96.14,
+      "text": "These rule sets, kind of like a spectrum, and every single one of these grappling rule sets, like which is Sammo, Jiu-Jitsu, wrestling, it all just involves two people, right? And it's all about control, take the person down, and then just two, like, hip position, head position, hand position, all these different things that interaction between the two grapplers kind of go out. That's what it is. It's sort of like this universal thing, you know, when you're a little kid, you take your brother down, you hold him down, it's kind of like, oh, you have a little brother, yeah.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2404017835855484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 96.14,
+      "end": 122.78,
+      "text": "Yeah, no-gi judo since we're a little kid. Sorry, he's my cousin, so we grew up wrestling each other. So it's a universal thing that we all do. But what is no-gi judo specifically? It's sort of like a theoretical martial arts slash sport. Because there is no governing sport like the IJS, who does International Euro Federation, UWMW, which is United Wrestling, World Wrestling Federation, IBJJS. So there is no governing body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.22066627611529152,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 122.78,
+      "end": 149.65,
+      "text": "but it takes sort of the best parts of Judo and applies it out of the context of sport Judo and sort of see what's the most applicable in the world of wrestling, Brazilian Jiu-Jitsu, submission wrestling, nobi Brazilian Jiu-Jitsu, which is very very popular now. So a lot of those sort of the gaps that you see in freestyle and Greco, for instance, Greco Roman has a great couple of bodies to throw when you're locking the arm, etc, etc.",
+      "source": "SPEECH",
+      "asr_logprob": -0.21086448681688755,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 149.65,
+      "end": 178.21,
+      "text": "they have this sort of lean lever takeout, but you can never entangle it away. So from Gregor Roman to Shikin, you can't turn this into an Uchimata, even though it sort of seems like that's the right thing to be able to do from there. And Uchimata is a very very strong Judo flow, so it kind of picks and chooses the best parts. And with Logi Judo's popularity, a lot of guys will turn up to wrestling, because wrestling takes very well stance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.3310287610619469,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 178.21,
+      "end": 205.42,
+      "text": "which kind of exposes your neck to guillotine chokes and such. So naturally, people tend to take a little more upright position, right? And then they say, oh, wrestling with the foot sweeps might not be as a printable, but you have to ask the question, like, what kind of wrestling? We have collegiate wrestling, freestyle wrestling, and record wrestling. Obviously, you can't put some records. So naturally, when you're doing submission wrestling, you tend to have this more upright posture to make guillotine chokes.",
+      "source": "SPEECH",
+      "asr_logprob": -0.21403556175786873,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 205.42,
+      "end": 233.14,
+      "text": "And now the legs are much more available for foot sleeves and such. Foot sleeves, looking for that light on, inside chips. All these techniques are making you less vulnerable to guillotine shows, rudigaramis and such. So it's a study that needs to be sort of studied. It's a place that you can't do. And my attempt here today is to take the best parts of the judo's throat. And we call it noni judo's throat. We also have a noni judo.",
+      "source": "SPEECH",
+      "asr_logprob": -0.27565940038873515,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 233.14,
+      "end": 262.83,
+      "text": "Put Sweet and Trips video so you guys can check that out. I hope you guys learned something today. Thank you. That's the rest. Nokia Judo itself doesn't really exist in the sense that there's an official rule set or competition rules. So it gives you kind of the freedom to practice it the way that you want. It kind of is like a substance in between all these different types of wrestling and grappling and other.",
+      "source": "SPEECH",
+      "asr_logprob": -0.23402778092357848,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 262.83,
+      "end": 293.15,
+      "text": "of your martial arts. All right, first and foremost, when you're engaging in WG or to throw them, you need to cope with them. All right, so if you ever watch everybody have these like strikers and stuff like that too, they want to take somebody down, they have to get to the level, they have to get close enough to take the pressure down. Out here, no matter how much you know I know, you do so I know, I can't do anything off to my partner until I encroach into his sort of space. So how do you cope with this one? Let's say you're using a wrestling stance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2780330926179886,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 293.15,
+      "end": 321.57,
+      "text": "He's in a wrestling stance. If I just simply walk up straight here with my hand up, he's going to shoot it on my leg and leave myself vulnerable and exposed. So how do I approach my opponent? It is sort of the key. Okay? So if you need a wrestling stance, say there's any sort of wrestling stance that he's kind of far away from me, I want to approach him in a way where he can't just accidentally shoot it on my legs. So I want to be upright out here, but if I'm going to enter into his face, I want to change my level and match his head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.22781488208370354,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 321.57,
+      "end": 347.34,
+      "text": "Okay? In wrestling, it's very common to stay in a shabit, right? You kind of get down here like this, and then shoot another leg. But the problem here is you leave yourself open to guillotine choke and such if you just change those and go on the knee. So, head height matters a little bit more when there is guillotine choke and things like this. Take it into consideration. And yes, when you choke them, you do them. So, okay.",
+      "source": "SPEECH",
+      "asr_logprob": -0.33503606628913146,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 347.34,
+      "end": 375.12,
+      "text": "okay so usually there are some stance i try to match his head hiking okay and now from here as opposed to just walking straight here i can do this but just leave you a little bit more vulnerable for him to time this foot step coming in they call this a rhythm step you see this kind of thing right and then you kind of shoot on the side right so you definitely don't want to just walk right in right so from this position i'm taking the side step with an analong",
+      "source": "SPEECH",
+      "asr_logprob": -0.24362245612606712,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 375.12,
+      "end": 405.87,
+      "text": "And whichever lead leg that I have in front of me, the lead arm goes out to defend him. He's just standing there for a second. So if I'm here, you see how this lead leg is defended. So if he does shoot in with a double leg take down here, look, he runs into this arm, and look, I can go into an underhook here. Or if he takes that same shot here, look, he runs into this crossface here. And then I can go into a panty sort of a take down. Generally speaking, the arm will the first line of defense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2326525585857902,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 405.87,
+      "end": 434.62,
+      "text": "So if he's taking a stance, and if my arms are in the way, it's seemingly very difficult for him to close the distance. And like you saw when he took that shot, I was able to cross it. So arms is the first line of defense, second line of defense is the head. Okay, so now if he wants to take a shot and change those, I match it, he cannot get to my legs. Alright. So arms, head, this line against his hips. Okay, let's say he just takes a nice little shot here, just take a single, boom, boom, right? And this was it, look, I bumped this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.3122751682782345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 434.62,
+      "end": 464.54,
+      "text": "I'm talking about hips back. Bump, circle. So my hips are going to be the third block of defense. Okay, but we're not talking about shot defense right now. So usually you can do a stance here. We're going to approach. We're going to try to circle angle this leg. Enter the stance here. And we're going to pulse with your back leg hand. Okay? Not the lead leg hand. If you reach with the lead leg hand, you leave your leg exposed. Very, very common mistake here. All right? So I'm going to lead with the back hand and then pulse on the head. Circle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.20638992192585076,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 464.54,
+      "end": 493.78,
+      "text": "pulse on the head right if he has his head moving it's very difficult to kind of put my hand on the head i don't want to go slim myself but it's okay to pulse on the shoulder here shoulder and keep it a little bit more upright coming over here with the shoulder his hand is defending completely okay right and if you want to sort of set up palatine as such you can pulse first and then step forward and then call the middle to the armhole as well all these things completely okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.27138955384782215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 493.78,
+      "end": 525.57,
+      "text": "And in the case that, you know, we're going to skip back to the next segment. We'll talk about feints and then closing the distance using some sort of action-reaction-based movements. All right, so we're talking about closing distance. And sometimes, you know, the opponent's doing the same thing, right? He's probing with his backhand and essentially moving. And then you kind of can't get sort of a bite on putting your hands on first. You can't quite put the hands on the person. And then you're having a little bit of difficulty managing the distance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.19758858291182932,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 525.57,
+      "end": 552.42,
+      "text": "in that case you want to show some things and pretend like you're going to shoot okay for instance like if i'm here i'm touching the floor i'm touching the floor changing levels here okay and make it look like maybe i'm going to shoot right maybe you do shoot who knows i don't know if you have a little single arsenal or a single leg or a double leg arsenal but it's okay to just make it look like you need to go for a shot right if i'm going to stand up here like sort of just got some things here right if i quickly change levels he's going to try to match that",
+      "source": "SPEECH",
+      "asr_logprob": -0.23276289363229086,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 552.42,
+      "end": 581.82,
+      "text": "Because the things I'm going to shoot, they're going to match. And then I'm going to come up the head as my head rises. Notice that the frame came in with the elbow. It's very important because you don't want to extend the shot if your elbow is open and then your legs are going to get shot. So I'm going to switch the exercise here. Similar idea here. If you're trying to reach your head, just kind of lift your head. I fade the shot and then I pull from the shoulder. So now we kind of take a little bit of a tempo where he's reacting to me. Sometimes...",
+      "source": "SPEECH",
+      "asr_logprob": -0.3207859889124379,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 581.82,
+      "end": 609.73,
+      "text": "I change, obviously, it meets my elbow. Okay? And then look, I bring my body up, and then I sort of take the shot, and as he's coming from the shot, I'm immediately forcing the front handle. Okay? And that's a nice way to focus distance as well. Because sometimes you have head height in your bra. And yes, if you're wrestling, it's a little bit more of a different story. You know how to get it on my leg. You know how to finish it. It's a very high risk if you're getting taken down. But...",
+      "source": "SPEECH",
+      "asr_logprob": -0.27318548939881787,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 609.73,
+      "end": 639.6,
+      "text": "there's a big big advantage that you really know how to use the front headlock position you want all right so you change levels pull the head and now from here you kind of connect your hands now you snap down and now you're sort of in this front headlock position you can sort of advance what you're trying to do all right so now you're going to look again again touching the floor more in level changing here touching the head",
+      "source": "SPEECH",
+      "asr_logprob": -0.22717695959498374,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 639.6,
+      "end": 672.46,
+      "text": "Now that's how we want to close the distance as opposed to just walking up and really really put your hands off. At least close the device. Alright, now I'm going to show you how to close the distance using a shot, like a shot in wrestling. Back in the day, you used to have this in judo too. You can shoot in your leg, grab a leg, you have to find all this stuff. It's the deal, it's called motagari. But now, we're using it in the context of wrestling in jiu-jitsu.",
+      "source": "SPEECH",
+      "asr_logprob": -0.4218749970197678,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 672.46,
+      "end": 701.9,
+      "text": "judo also right so generally speaking when you're doing a gi sport if you're within range and then someone grabs your sleeve and your collar let's pretend we're wearing a gi actually collar like collar like sleeve grip it's very difficult to get rid of these to put your arms to shoot another leg so majority of the people tend to shoot from out here and it's very common to do one-handed judo grip fighting",
+      "source": "SPEECH",
+      "asr_logprob": -0.18168604304624159,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 701.9,
+      "end": 732.27,
+      "text": "Right? Disengaging, pretending to be more than judo and then shooting on the legs. But the likelihood of a success with a long range double, because you have a lot of distance and time to react, for it to succeed, pretty well. Now that's partially why judo got real. Right. So you have to be outside of the drifting zone. Exactly. Exactly. Wrestling, you could shoot from much closer because there's nothing sticky. Right? So as long as you clear the legs, you're shooting on the legs. Clear the arms.",
+      "source": "SPEECH",
+      "asr_logprob": -0.23774245561196886,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 732.37,
+      "end": 762.19,
+      "text": "But right now, we're not going to shoot with an intent to take the person down. We're going to shoot with an intent to just close the distance. Okay? And then the first technique that I want to use is to double the take down. All right? So usually it's in a stance already. I'm going to be out here upright, but as I'm encroaching here, I'm going to change my lungs to match it. And then when I'm sort of out of this region where he can almost touch me, but cannot really touch me. Okay? Just to show that. Can't really quite touch me yet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15930450724479847,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 762.19,
+      "end": 793.98,
+      "text": "This is the position where I want to take this double back, okay? So as I enter here, I change levels, right? Maybe I adjust what you need, so I change levels here, change over here, pop, chin open, head open, chin open, right? Now I shoot another double. I take that drop step, and notice I'm too far away to actually take my bone and bow, okay? I'm going to flare my elbows out to kind of bait this underdog here, okay? And then I'm going to clamp up the body into this hold on earth position, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.27999999904632566,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 793.98,
+      "end": 822.69,
+      "text": "Let's do a very, very simple sort of a double, right? We're not looking to clear the arms here. Underneath, shoot with their head here, and then feed him off a guillotine choke here. That's not what we're trying to do here, okay? And there are a couple of podcasts when you're actually trying to get a double leg takedown, and the Brazilian Jigsaw Context, right? Races. I like to go under here, hitting this elbow down with my head here. So now there is no guillotine risk.",
+      "source": "SPEECH",
+      "asr_logprob": -0.23915289354718422,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 822.69,
+      "end": 852.14,
+      "text": "I used my hip to cut the corner, I lift, I block this leg, and now the risk of getting guilty is a lot less. You see guys pretty frequently, if they're caught up right, hopped on the shoulder to get them sort of leaning back and doing a black hole through the stern. I actually see these kinds of things. But the goal right now is simply just to close the distance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.26562500280492446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 852.43,
+      "end": 881.09,
+      "text": "and in case you've never wrestled before right as you're taking this step you're taking a lunge step forward and your knee you're changing level your knee is going down to the floor your knee is going down to the floor and generally you'll post that angle off but the goal right now is to climb up the bind you close the distance and like we talked about a nice way to set it up is if he's matching my level change what we're going down",
+      "source": "SPEECH",
+      "asr_logprob": -0.2547200536355376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 881.09,
+      "end": 910.9,
+      "text": "up. So now you think you're going to go down and up again. When I go down, you go up. This is the level change that we need. Generally speaking, when you see it in my head, I just won't take a drop set with a knee that much. The reason being, for wrestling, you need to match the head so we're very, very long. We're really, really long. So in this position, I can't just go straight. I have to get even lower, which means I have to do my deep footings. Okay? But if we're already sort of upright,",
+      "source": "SPEECH",
+      "asr_logprob": -0.24273255813953487,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 910.9,
+      "end": 941.79,
+      "text": "You don't have to take a drop type. So even in this position, right, if we're matching here, if we're trying to grapple here, et cetera, et cetera, I can change doubles here, and come to the leg, and climb up the ladder. All you have to do is beat that head. So if we're matching our head type here, I change the levels, and match the head. Change doubles again, go here, and the head goes up, and this is a good opportunity for me to shoot. I want to make sure my head stays outside,",
+      "source": "SPEECH",
+      "asr_logprob": -0.25896515074323434,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 941.79,
+      "end": 977.22,
+      "text": "Very common plot. Yes, you need to close distance in a successful way without risking your neck, essentially. That's what we're going to do with single leg. Now we're going to do a double leg to close distance. Now we're going to talk about a single leg to close distance. But it's very important that high crotch versus single leg distinguishing factor here. It's used interchangeably, and I think the terminology, when you kind of define it, gives a little bit more clarity. Single leg versus double leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2063626077798036,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 977.22,
+      "end": 1007.15,
+      "text": "double leg you go for two legs, single leg you go for one. It kind of sounds very simple, but it's all about the head position. If I shoot in this position on one leg with my head to the outside of the body, that's called a high-speed wrestling. Same thing, if I grab this leg with my head not to the outside, but the head to the inside, this is considered a single leg wrestling. So high-speed versus single leg, generally speaking,",
+      "source": "SPEECH",
+      "asr_logprob": -0.20266543518678815,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1007.15,
+      "end": 1035.52,
+      "text": "the high seat is a little bit more risky if you have exposure for the day because I put my head into this pocket here okay for me personally I used to in my wrestling days I used to shoot a high seat to that leg and a single leg to that leg the reason being if I had inside control if I feel this high seat where I'm just trying to go in this direction right now I get immediately going to that single the chin is going to shoot my single leg here okay notice from here if I circle the position of my head",
+      "source": "SPEECH",
+      "asr_logprob": -0.3666857688798817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1035.52,
+      "end": 1063.92,
+      "text": "okay so this is considered a single leg and a good head position now from here there is no risk of a guilty choice can you get out the wrist of the floor when you're under and come wrong? yes you can but that would be the same okay so now what we're going to do is we're going to look at closing the distance reaching out a single leg a thigh c a single leg to deal with thigh c2 is very similar to a double but in combat all right so when we are closing the distance here everyone reach out",
+      "source": "SPEECH",
+      "asr_logprob": -0.4340596308401965,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1063.98,
+      "end": 1093.92,
+      "text": "We're going to put our hands on our opponent, right by the inside control. We're going to go to the tricep. We're going to pull this leg forward and now lose that leg. We're going to change levels. We're going to shoot him on this leg here to collect that leg. But Yuzumi is going to try to defend and we're going to climb up the body to the hamlet hook. Yuzumi from here, he's going to try to create a tight lizard. Now we're sort of in this underhook wrestling position. We're going to go for a low underhook and we're going to make Yuzumi to go attack our inside leg position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2694256754743086,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1093.92,
+      "end": 1127.87,
+      "text": "which we're going to cover later right similarly if he's leading with that leg we're going to use that same concept that we did a little bit earlier maybe he sort of makes a mistake and then tries to post that lead on and i could sweat his arm down shooting on this leg and now it's going to climb up around his waist here okay so that's another option you could also use sort of a sweep single motion timing up the body and now the leg control accepts get behind",
+      "source": "SPEECH",
+      "asr_logprob": -0.19818239963176298,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1127.87,
+      "end": 1162.58,
+      "text": "Close the distance. I can change your levels here. Three new levels. Looking for that shot. Usually, I pause and change your back. And there you go. And place me. With the walkers here. And shift. Similar to the double leg kickdown. You're changing levels. Close them in the distance. Close them down to lower position. And you don't want someone to watch out for that guillotine choke.",
+      "source": "SPEECH",
+      "asr_logprob": -0.47916667030917276,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1162.58,
+      "end": 1190.74,
+      "text": "This is a great way to pose a distance if you already know how to wrestle. Maybe you wrestled in high school, in high school, college. Maybe you're a blue belt that trained at a Jiu-Jitsu school and then started teaching wrestling. You don't know how to shoot, do a drop set, etc. This is a great way to add it to the arsenal. And once you're capable of shooting in on a leg, taking the shot and pose a distance, or actually shooting in on the distance and climbing up the body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.27576753706262824,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1190.9,
+      "end": 1222.74,
+      "text": "Now I just learned a couple of tools to be able to force the lock-up. In fact, so far after this video, you probably might not be like, oh, this is a shared wrestling. It kind of is, and I promise it's going to connect. When we close the distance, we get from a lot of position, we'll do a large drill take down, right? I promise. Right now, we're going to talk a little bit more about sort of like domestic fundamentals, and now we're going to talk about stance and bullshitting, okay? Stance, if you're doing judo, you're a little bit more upright because there is no reciprocating shot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.31528253873733625,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1222.74,
+      "end": 1249.52,
+      "text": "it's a little bit more like I said you might take sort of a more upright stance in nogi wrestling, nogi judo, nogi jiu jitsu as well but let's just say for instance usually he's taking a lower stance right if the stance is much lower then I have to match it sort of with my head just to make sure I'm using a shot if I want to beat the shot I could be up here it's okay now we're kind of",
+      "source": "SPEECH",
+      "asr_logprob": -0.22672193938372087,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1249.52,
+      "end": 1278.83,
+      "text": "hit the shot shot and maybe let's just say he's shooting the same with the head of the inside bring the leg to the outside and peel the hands and now he climbs up the binder and he sticks it up and now we sort of have this under a position we can sort of attack to take Haraigoshi off that open so it is possible to kind of beat that shot and it's not the worst thing in the world but what you really really don't want is to get caught in this guilty joke very very difficult to get out of your desk right so we're just gonna",
+      "source": "SPEECH",
+      "asr_logprob": -0.36134455234062773,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1278.83,
+      "end": 1307.52,
+      "text": "Look at our opponent and we're going to try to match our opponent's body. We're going to move our head from side to side either. Okay? We never want to just like keep our head stationary. It's going to be very easy for him to reach out and pull from my head. Okay? So notice even just a simple act of impulses. Broke my weight back to my heels. Okay? So now he's taking initiative. He's taking tackle. And now I'm reacting to his action. And who knows what happens with it. Maybe he pulls on my heels. My heel comes off and I'm driving backwards. And as he releases the hand.",
+      "source": "SPEECH",
+      "asr_logprob": -0.25022480856600426,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1307.52,
+      "end": 1337.04,
+      "text": "right my feet come forward and he closed my head down at the same time and now all of a sudden i'm sort of in this terrible position what happened okay so as i'm approaching it i want to move my head to prevent him from working my head i want to fake my shot to it and i want to pulse on the hand and then the relay goes to protect it it's okay to feel a little bit more upright and i'm circling i just create sort of an angle right working my hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.21691176645896015,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1337.04,
+      "end": 1366.22,
+      "text": "We're going to get into that a little bit later. We're only talking about the feet. So from here, look, you've got an angular step back, across, and then you shuffle step away. Kind of like when you're doing boxing or any sport ever. Even like tennis. And then you're hitting the ball. Definitely not the tennis side. I've got to hang out this side right now. Right? Long step on this leg. Pulse in. You're holding this leg. Right? You've got to go to the side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.3138587096463079,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1366.42,
+      "end": 1397.65,
+      "text": "Just like how we discussed in the previous segment. The key to these sort of side-stepping motions is if I can kind of return this right here",
+      "source": "SPEECH",
+      "asr_logprob": -0.3449707133695483,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1397.65,
+      "end": 1425.81,
+      "text": "Obviously I don't want to rhythm start every single time where you get timing. So sometimes I'll shuffle away as I bring this right back. I'll shuffle to the side here. Give it an angle, reach out and touch my opponent. Triple this direction, changing levels. Sometimes I'll quickly change levels here. As these changing levels look like a significant side step. Because if I'm just hanging on my wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.38699126520822213,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1425.81,
+      "end": 1458.45,
+      "text": "he's gonna match me here especially now you're gonna stretch me in that one so maybe it's uh a good thing to be able to do the pulse step big step with the head and all right then you can pull the distance pull the hand with on the hook as soon as we're gonna go next but with the hand and body all right we talked about things in motion last bit that is about closing this and now we're sort of engaging sort of in his sphere here",
+      "source": "SPEECH",
+      "asr_logprob": -0.3723958460614085,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1458.45,
+      "end": 1482.94,
+      "text": "right what is this called like a radius of fudge sure yeah so now we're going to do some hand control so we're going to be upright a little bit for this one right and now from here look we're kind of like entering the space i want to look to really gain hand control especially if you're going to operate a little bit more and we're both not sort of moving by the legs uh we're going to try to get upper body intact on this",
+      "source": "SPEECH",
+      "asr_logprob": -0.21365131704430831,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1482.94,
+      "end": 1512.64,
+      "text": "but you can't just let the person rub the wrist or mess your head a bit. So we're going to try to look to control the wrist right off the bat. We're going to close your hands here. We're going to reach out with the backside in and we're going to connect to his hand. This is ideal. The wrist is a lot easier to peel because the connection with the fingers off and if he tries to turn his hand away, now he may be able to lever against the front of your stretch. For instance, he has the same kind of issue, right? If you turn his hand away, this is sort of the weak link here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.22935675791580312,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1512.64,
+      "end": 1542.11,
+      "text": "So now you can lever against it and turn, right? This is like every martial art ever kind of hide these ideas. So, if we're up right here, right? We want to reach and grab the hand from now, and I'm controlling his hand. There's a lot less ability for his wrist to move. And that kind of gives me an advantage, right? So you want to work the hand here, right? And then look to set up on drags, right? Look to set up the second hand. Right now, I have it. Project control. I kind of work that arm across the body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2914244186046512,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1542.11,
+      "end": 1572.35,
+      "text": "These are always good tools to kind of start working their hands. Opponent's hands, you kind of tie them up. Because, hands up here, he doesn't control his hands, now he cannot throw me or he cannot shoot on his leg either. If he wants to shoot on his leg, he's going to need to free this off. And right now, from here, you're cold to this, you start controlling your head. Now you start working his head down, forcing front hand locks, and side of the center. Similar idea, if my hands are down, he grabs your wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.3354334730294443,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1572.35,
+      "end": 1602.02,
+      "text": "I don't want to accept these grips because for the same reason, he's controlling my hand and limiting my ability to move and do things with my arms. If I want to work his hand, pull his head down, obviously I cannot do this. If I want to shoot him in the legs, I can't shoot him out of the legs out. So in this case, we're talking about trying to get rid of it with one hand, but we don't want to get rid of it and have nothing. We also don't want to get rid of it and expose his leg. And he needs to shoot that leg. That's what he would be a pretty dumb thing to do if he were a brapper.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17652026503472715,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1602.02,
+      "end": 1631.58,
+      "text": "okay so as you try to release your grip like this you want to gain a cross wrist grip now from here you want to put a double up on your hand two on one and you can bring this hand weakest contact to the end to your chest or your stomach to reinforce the grip now if you want to rotate this hand that way right it's going to be running into my hand and if you want to stick the hand out this way it runs into my stomach okay this is not going to stay here especially",
+      "source": "SPEECH",
+      "asr_logprob": -0.12959559203362933,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1631.58,
+      "end": 1661.65,
+      "text": "It's very sweaty, right? It's sort of this into the air position, right? It goes this. I take off and I close this here, and I use my head to block it, right? And now from here, I can work to get around the waist. I can change all the truth across body level. All these other options are going to start to open up for me, just a little by a little. So from here, we're entering this way, hand up. I'm going to try to go here. You grab this wrist, keep going this way.",
+      "source": "SPEECH",
+      "asr_logprob": -0.30552686738573814,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1661.65,
+      "end": 1689.34,
+      "text": "two over with my two on ones right and so this is a great drill for your guys you do where it's like all right i'm just going to try the top of this no shot right i'm just going to kind of go off i'm going to look hands two on ones right using the other hands too and shot right and one of your games has to say that's the elbow right you don't have to keep it to do something with it you can just pass it",
+      "source": "SPEECH",
+      "asr_logprob": -0.32925256748789367,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1689.34,
+      "end": 1718.82,
+      "text": "When I pass this elbow towards my body, I want to tuck this elbow behind this elbow, this wrist, this whole unit. So now that it wants to push down, it runs into the surface frame. And you kind of use it to kind of circle this body away. Or if you try to really reach your back, you just let it go, and then kind of explore the other sort of thing. So you jump your neck, you can pull that wrist, control it like this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.31311880834031813,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1718.82,
+      "end": 1749.25,
+      "text": "show them once, play on this elbow, right, there's the elbow and you go, all right, use my head, you may grab this, you'll see it, also coming back here, right, making this hand, trying to own this arm and then, play and go across the body, look at my head, all right, so a little bit of hand-shotting action, you could kind of go inside one of those groups in here, try to be devoting him outward in, with the picker, under that, but we'll go over under that one a little bit.",
+      "source": "SPEECH",
+      "asr_logprob": -0.49521169426941103,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1749.25,
+      "end": 1782.67,
+      "text": "Let me hear the next segment. All right, now we're doing shoulder post arm jacks. There's four of them. Nicely, if you want, simple, simple. All right, usually post arm jacks, I'm just close to my shoulder here. All right, look, I release the tension. I'm pushing it, I release a little bit, and I wouldn't show the weapon nice, just to knock it off. And then I rotate down, and then I drive the arm. Can you get this all the way behind and then get in the position? Yes, I can, but don't count it, right? Especially when you go down super high-skilled athletes, you're not going to be able to use this to just go behind in one shot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.29812116381580844,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1782.67,
+      "end": 1812.22,
+      "text": "But, if you're a wrestler and the person you anticipate, you kind of do this, and then maybe they square up your foot again, but now you've started having a jump, and now you've already worked on the head, you have tempo. You've created an action, he's already reacting to you, and you're dictating the pace of the match. Hope's a couple of them anticipating this. I'll clear this way. He's pushing tight, and if I try to go here, it may not come off, because I want to clear it as I bring the shoulder back, and then bring the arm across, and down, and the way across the body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.30230495946627134,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1812.22,
+      "end": 1842.29,
+      "text": "okay a little bit more slowly and i clear this way and then i bring this arm down there's no resistance here okay and i don't want to go down by the elbow up by the tricep armpit i like to do the arm drag sort of in a different way uh but this one specifically since the goal is to just clear the arm across the body i like to go right by the elbow okay so i'm here close clear drag okay and then you kind of look at the body line",
+      "source": "SPEECH",
+      "asr_logprob": -0.16383044790513446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1842.38,
+      "end": 1871.47,
+      "text": "He's probably not going to just stand there. He's going to try to face you. It's going to look good. He does that lean leg forward. You're going to post on this shoulder. Same thing. Open. Chop down. And now we go. And I can drag. We combine a lot of these ideas. Here. Open. Arm drag. Shooting on the single. Boom.",
+      "source": "SPEECH",
+      "asr_logprob": -0.23588102732796268,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1871.47,
+      "end": 1899.81,
+      "text": "Climbing on the body. We talked about shooting in a second of the climbing. Close distance. You have two. Shoulder pulse on guys. Another one. When you pulse on the shoulder here, notice the position of my arms right here. Another returner here all the way to the inside. So from here, I have this thumb into my armpit. I'm leaning in 10. I take a little bit of a step back here. Kind of disengage. I'm pushing it down. And this resistance coming. I release my chakra step.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2695652230926182,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1899.81,
+      "end": 1928.43,
+      "text": "And the moment I chop and my arm comes down, I'm going to feed that arm going across. Okay, so from here, I'm going to release and chop, drag, and now we're sort of in a great place today. Okay? If you enter this leg and come high like this, it's sort of like a buckle thing, or you can kind of use this to kind of turn. You're going to start longing for a big two-mile of your own. I promise you're going to get to do those rolls. Okay? Holds on the opposite side, same ordeal. You see, I have to sort of...",
+      "source": "SPEECH",
+      "asr_logprob": -0.2873134312789832,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1928.43,
+      "end": 1959.41,
+      "text": "and then the neck or the armpit some people like a jig like this right we're going to kind of step back chop here okay as the arm comes down the arms are going to be prone to it it kind of drag you're going to clear past the gear and now we're going to grab the nice thing now if we get it kind of it's from the baby also just got a nice thing that's when your heart wants to actually hit exactly but maybe you could surprise them maybe they'll come around with it",
+      "source": "SPEECH",
+      "asr_logprob": -0.4273809591929118,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1959.41,
+      "end": 1992.62,
+      "text": "Okay, now we've got an issue. So there we have four shoulder pulse line drags. Wrist grab arm drags. So previously she got my wrist and I peeled this off and hold these two-on-ones. Now what we're going to do here is we're going to, instead of, yes, we can take your hand off over here and then go through the arm drag, right? But we're going to do that. We're going to do something a little bit different here. We're going to do this wrist. And it's very important though that I pull this arm towards me to kind of clear a little bit of extension.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2617187633672181,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1992.62,
+      "end": 2021.95,
+      "text": "From this solution, I'm going to roll this wrist to the inside and then try to peel this hand out. By itself, it could potentially work depending on the size of my opponent's hands and the strength of his hands. Adjust it behind the camera. Big hands. He might have a little bit of a hard time. So this maneuver might be helpful. As I'm going down and putting the hand to the outside here, I'm going to reach up and try to pull this elbow towards me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.2064623714072033,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2021.95,
+      "end": 2053.36,
+      "text": "kind of hypersetting that elbow just away yeah not a very comfortable motion all right if you don't be careful you're going to hypersetting everyone's elbow because of this pressure here right it's going to you know let go so the elbow bends like this see how it bends a hinge joint yeah so as the elbow hinges down while you're taking this lock and you can't finish anybody yes it's a quick shot bang",
+      "source": "SPEECH",
+      "asr_logprob": -0.311973317285602,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2053.36,
+      "end": 2082.53,
+      "text": "right and then yes so that's a great way to kind of release this grip and try to get a little bit of an arm back who knows what you can do lots of options you can shoot on a double you can climb the body etc etc but one of my favorite things to do off of this is to pretend like i'm going to go for it which the reaction is going to be sort of the opposite of if i'm trying to go this way he's going to try to bend his elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.1896658451250284,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2082.53,
+      "end": 2113.01,
+      "text": "in the opposite direction. I'm going to use that reaction and then pop this hand up. It looks like it's all right. And now from the middle, I'm going to use the sponge, clear the sponge, and then go into that shot. Okay? Maybe I can stay here. Maybe you're going to climb up into this core position and then attack that reaction. That puts me. That's a nice technique here. It's not a changing couple of things together. If you want to learn what to do with your trip, you have to buy another instruction. All right. Yeah.",
+      "source": "SPEECH",
+      "asr_logprob": -0.41895325881678885,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2113.01,
+      "end": 2145.22,
+      "text": "I make it look like I'm going for that arm there. Look, I cannot drag it in there. So I'm going to make it look like it, but I'm going to pop it up here, and then I'm going to bring this arm back from behind me. And then I'm going to use my body to kind of like clear this arm. Obviously, I don't want to stay here. There's a moment where the arm is kind of across. If I stay here long enough, this arm can travel all the way back around to my neck. Okay? So I definitely don't want to hang up in this position. I also like to just take the shot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1436170238129636,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2145.22,
+      "end": 2175.28,
+      "text": "shooting at a high seat and then bring my head back and then circle with my two arms here okay maybe i'll block the leg here and then take him down a lot of different options but this is a really nice alternative to sort of uh arm drag right generally when i do an arm drag i like grabbing down by the wrist and going high thumbs up so i could hug the arm to my chest and create no space and then rotate my body around to create a lot of torque",
+      "source": "SPEECH",
+      "asr_logprob": -0.20979818189516664,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2175.28,
+      "end": 2205.26,
+      "text": "an external rotation on the shoulder but this whole series is different kind of you don't drag it up here you can drag it up there all those things kind of serve a purpose and a lot of the guys teach you like arm jack you have to go grab the tricep yeah that's anyway okay i really love this method here so keep that a try don't destroy your palms i'll go like my elbow quick clears pop thick bones should have a leg onto the body",
+      "source": "SPEECH",
+      "asr_logprob": -0.41611842858163933,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

@@ -1,0 +1,1489 @@
+{
+  "video_file": "New Wave Jiu Jitsu Mounted Pin Attacks - The 4x4 Mount System by John Danaher - S01E01 - Volume 1.mp4",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "start": 0.0,
+      "end": 419.0
+    },
+    {
+      "title": "The Central Problem of Pinning in Submission Grappling - The 5 Pins of Jiu-Jitsu",
+      "start": 419.0,
+      "end": 1196.0
+    },
+    {
+      "title": "The Mechanics of Pinning",
+      "start": 1196.0,
+      "end": 1753.0
+    },
+    {
+      "title": "The 2 Big Themes of New Wave Pinning",
+      "start": 1753.0,
+      "end": 2438.0
+    },
+    {
+      "title": "Converting Pins to Submissions - The 2 Keys of Conversion",
+      "start": 2438.0,
+      "end": 2764.0
+    },
+    {
+      "title": "Elbow Penetration",
+      "start": 2764.0,
+      "end": 3078.0
+    },
+    {
+      "title": "My Favorite Philosophy of Pinning: Legs vs Upper Body",
+      "start": 3078.0,
+      "end": 3384.0
+    },
+    {
+      "title": "The Mounted Position - Reflections on the Mounted Position for Grappling",
+      "start": 3384.0,
+      "end": 3778.0
+    },
+    {
+      "title": "The Single Greatest Advantage of the Mounted Position Over Other Pins",
+      "start": 3778.0,
+      "end": 4310.0
+    },
+    {
+      "title": "The First Skill of the Mounted Position: Getting Mounted - The Central Problems of the Mounted Position",
+      "start": 4310.0,
+      "end": 4630.44
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.62,
+      "end": 35.31,
+      "text": "Welcome to New Wave Jiu-Jitsu Mount Attacks. In this video, I will show you the techniques and tactics that my students employ to gain devastating control that creates direct gateways into submission holds. Jiu-Jitsu is known above all for its positional game plan that creates a hierarchy of pins, culminating in the mounted position. From there, the focus switches from position to submission.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04499247113624251,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 35.41,
+      "end": 61.74,
+      "text": "Because jujitsu was originally conceived as a fighting or self-defense style, the assumption was always that striking on the ground would be involved. Under that assumption, the old doctrine of position before submission made perfect sense. The idea was that you throw heavy strikes into an opponent from the mounted position and either achieved a knockout with the strikes or, much more likely,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04273437629143397,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 61.74,
+      "end": 90.48,
+      "text": "created a panic reaction in the opponent that opened them to an easy submission hold as they turned their back or threw up their arms in response to those strikes. All this changes when jiu-jitsu is practiced as a grappling sport without striking. Now the link between position and submission becomes much more problematic. If the opponent is disciplined and keeps a strong defensive posture and knows how to escape,",
+      "source": "SPEECH",
+      "asr_logprob": -0.034365110665182524,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 90.48,
+      "end": 119.55,
+      "text": "it will often be the case that submission does not follow position most of the major submissions from mount assume that the opponent is either in a vulnerable state of extension or some kind of change of angle has occurred if this doesn't happen submission will be very difficult the result is that many athletes give up on the notion of submission from mount as a goal or they treat it as a kind of bonus something which is desirable",
+      "source": "SPEECH",
+      "asr_logprob": -0.02672446571381354,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 119.55,
+      "end": 149.81,
+      "text": "but by no means essential. They know they score big points for getting mounted on an opponent and will probably win a match by points alone. As such, there is no tactical motivation to take the extra risk of attempting a submission and possibly losing positional control. When my students first began to compete, they were known primarily for their ability to pull guard and enter into devastating lower body submissions. This is certainly a truly great skill to develop.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01270628519607394,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 149.81,
+      "end": 180.13,
+      "text": "but it was never the long-term goal. If you can only play bottom position attacking the lower half of the body, you are utilizing only 50% of the game. In time, my students came to show an equally devastating top passing into pins game that again led to extraordinarily high submission rates. My goal in this video is to show you how they accomplish this. The main theme is to portray a simple four-step system",
+      "source": "SPEECH",
+      "asr_logprob": -0.06640624760211199,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 180.13,
+      "end": 203.23,
+      "text": "based around a sequence of breaking an opponent's defensive structure and posture through his elbow it begins with elbow penetration then elbow separation where an opponent's elbow is levered out and away from the torso until a crucial third step known as a control position is achieved",
+      "source": "SPEECH",
+      "asr_logprob": -0.03444776304212271,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 203.23,
+      "end": 229.65,
+      "text": "In a control position, the opponent is held in a compromised posture that allows you to attack their breathing and create panic reactions very similar to those created by striking in a fight situation. As an opponent is held in structurally compromised positions and struggling even to breathe, they become very vulnerable to the four most high percentage mount submissions that I teach my students.",
+      "source": "SPEECH",
+      "asr_logprob": -0.010955380800534303,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 230.16,
+      "end": 257.17,
+      "text": "My goal is to make you a devastating pinner from the mounted position. This means giving you the knowledge to break an opponent's posture and shut down their escapes. Then put tremendous pinning pressure that threatens the opponent's breathing. And finally, create a shift in body position that leads into the four most high percentage submission holds from mounted position. The idea is to make you into an athlete who sees...",
+      "source": "SPEECH",
+      "asr_logprob": -0.034251142656657754,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 257.17,
+      "end": 286.96,
+      "text": "pinning as a means to an end rather than an end in itself the end is always submission the means to that end is the pin and crucially the bridge between position and submission is the four mount control positions that i will teach you in this video using this four-step mount system i hope to massively improve your conversion rate of pinned to submission from the mount",
+      "source": "SPEECH",
+      "asr_logprob": -0.033845248695922224,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 286.96,
+      "end": 315.3,
+      "text": "your ability to convert pins into submission will bring you into alignment with the true ideal of jujitsu control leading into submission the greatest problem that most jujitsu athletes have with pinning is the problem of conversion they can get to a pin they can even hold a pin but they can't convert the pin into a submission hold the great focus of this video is on the crucial skill of converting pins into submissions",
+      "source": "SPEECH",
+      "asr_logprob": -0.033488947989010226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 315.3,
+      "end": 342.99,
+      "text": "The two great keys to successful conversion are, first, elbow penetration, getting your wrist between your opponent's elbow and his ribs. This can be done from inside position, say for example with an underhook, or from outside position, say for example with a reverse overhook. And elbow separation, getting the elbow out and away from an opponent's torso and up and over their shoulder line.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02342559088294099,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 342.99,
+      "end": 371.38,
+      "text": "mastery of these two critical skills is the basis of being able to convert your pins into submission holds and express that great jiu-jitsu ideal of control leading into submission the great problem of conversion is that positional control is focused on the torso submission on the other hand is focused on a single limb an arm leg or neck the path from torso control to limb control is a difficult one",
+      "source": "SPEECH",
+      "asr_logprob": -0.03377904499379488,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 371.47,
+      "end": 401.76,
+      "text": "We need a bridge between the two. That bridge are the control grips that I teach in this video. These control grips allow us to isolate and control the limb that we wish to attack prior to going into the submission hold. In this way, I hope to take you beyond the first conception of pins that you began with when you began Jiu-Jitsu, the old position before submission model, and get you thinking and acting with a new model, position,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04259474726116404,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 401.76,
+      "end": 438.69,
+      "text": "leading to a control grip that destroys an opponent's posture and breathing. This control grip creates vulnerability through extension and angular change and enables you to isolate a limb. And from there, submission will be much, much easier for you to apply. Now it's time for us to start looking at the actual pinning methods of the sport of Jiu-Jitsu. The more you know about the nature of the game, the more effective you can be within the rules of that game.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05177774105449112,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 438.69,
+      "end": 464.06,
+      "text": "Let's look at, first off, what is a pin in the sport of jiu-jitsu? You hear about pins in wrestling, you hear about pins in judo, pins in sambo. Each sport has its own rules. The pins of jiu-jitsu only occur, as you all know, once you've gotten past both of your opponent's legs. If his legs are entangled in any part of my legs, there's no pin. It's only when I've passed the line of his hips and...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07840908731926571,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 464.06,
+      "end": 493.57,
+      "text": "Both of my legs are completely free from his legs. I'm holding at least 50% of his body down on the floor. At least one shoulder is on the mat. And I've held him down for a period of three seconds that the pin is now scored. So the fundamental prerequisite, you've got to be completely free of the legs. You have to have some kind of pin that holds at least 50% of his back towards the floor, preferably one of his shoulders. And as a result,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04522235644981265,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 493.57,
+      "end": 518.1,
+      "text": "if you hold this for a minimum of three seconds then you you have established control and the pin is there now let's understand right from the start there are five pins in the sport of jiu-jitsu and those five pins are put into two separate categories the two categories are pins which are",
+      "source": "SPEECH",
+      "asr_logprob": -0.07154948078095913,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 518.1,
+      "end": 544.66,
+      "text": "Locked with my arms. Okay, so for example a side pin my arms form the connection between myself and my opponent The same is true for north-south pins In a north-south pin I work above my training partner's shoulder line and from here my arms form the connections To my opponent's body and lock my chest to his chest",
+      "source": "SPEECH",
+      "asr_logprob": -0.13193221159384283,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 544.66,
+      "end": 573.04,
+      "text": "okay so we have side pins where i'm located between his hip line and his shoulder line and my arms form the connection to my opponent and you have north south pins where i'm located above my training partner's shoulder line and from here we have connections through my arms to the chest to chest positions okay now these stand in contrast to the leg centered pins so for example neon belly",
+      "source": "SPEECH",
+      "asr_logprob": -0.055715458859738554,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 573.04,
+      "end": 604.03,
+      "text": "I can have no hands on my opponent and I will still score from here because my leg has connection to his body. Okay? Mounted position. I can have no hands on my opponent's body, but just the connection of my legs scores the points. The rear mounted position. Again, I can have no hands on my opponent and I will still score here just because my legs are connected to my opponent's hips. Okay? So we have...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04131283882357504,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 604.03,
+      "end": 635.06,
+      "text": "five pins in the sport of jiu-jitsu side north south neon belly mount and rear mount two of them the connection is through the arms three of them the primary connection is through the legs understand something right from the start only the leg centered pins score in the sport of jiu-jitsu the arm centered pins do not score",
+      "source": "SPEECH",
+      "asr_logprob": -0.07565487472011763,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 635.06,
+      "end": 673.01,
+      "text": "You score nothing, the side control. This scores no points. You pass someone's guard, that scores. The act of passing is scored, but the act of side control is not scored. This is a common misunderstanding. Same with North-South. North-South scores zero in the sport of Jiu-Jitsu. The mounted pin scores the maximum, four points. Rear mount scores maximum, four points. In Neon Valley,",
+      "source": "SPEECH",
+      "asr_logprob": -0.10828293331207768,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 673.52,
+      "end": 705.82,
+      "text": "Scores two. A question for you. Why do the leg-centered pins of jiu-jitsu score and the arm-centered pins do not? Is that just an accident? No, of course not. This is all thought through many years ago by the people who've created the framework of Brazilian jiu-jitsu and made it distinct from the old Japanese styles of jiu-jitsu. The idea is simple. If I connect to my opponent through my legs, what does that do?",
+      "source": "SPEECH",
+      "asr_logprob": -0.0483022818986613,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 705.82,
+      "end": 732.38,
+      "text": "It leaves my arms free. And if my arms are free in a fight situation, you can strike with them. If I'm across my training partner's side, my arms are concerned with connection to my opponent. And so it's more difficult for me to use my hands and elbows to strike my opponent. That changes when we come up into Neon Valley.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034470017697360064,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 732.38,
+      "end": 762.69,
+      "text": "Because now my primary connection to them is through my legs. And this immediately frees up my hands and my elbows to start striking. The same with the mounted position. Because my legs are the primary connection to my opponent, my hands are free. And from here, this is a situation where you can go in and score with elbows and fists. With rear mount, because my primary connection to my opponent is through the legs,",
+      "source": "SPEECH",
+      "asr_logprob": -0.042632005766205405,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 762.69,
+      "end": 792.08,
+      "text": "There's strong striking possibilities from here, and my hands are free to engage in strangulation. Okay, so because my hands are free, they can be involved in striking and strangles. The idea behind pins and jiu-jitsu is very simple to understand. Jiu-jitsu was created, its original intention was as a form of self-defense or a fighting style of grappling, which of course involves striking on the ground.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0651475658847226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 792.08,
+      "end": 821.1,
+      "text": "The idea behind the pins of jiu-jitsu is that leg-centered pins, where your legs ride and control your opponent, free up your hands for elbow striking and punching. As opposed to north-south and side control, where your arms were preoccupied with holding your opponent, it wasn't so good for striking with hands and elbows. Now, I believe that the modern sport of mixed martial arts has shown...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04204831203852577,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 821.1,
+      "end": 844.18,
+      "text": "pretty conclusively that side control north-south and other pins that involve primarily hand connection can in fact be extremely powerful striking positions. I do believe that the traditional theoretical insights of jiu-jitsu pins has been",
+      "source": "SPEECH",
+      "asr_logprob": -0.10373263557751973,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 844.37,
+      "end": 873.71,
+      "text": "changed somewhat by the modern sport of mixed martial arts. That's an interesting debate in itself. What can't be denied is that the fact the legs form the primary connection to your opponent does mean you have freed hands and elbows to strike people. And it is a very, very effective way of building pins into fisticuffs on the ground. That cannot be denied. So the mounted position, neon belly, rear mount, these really are good positions to hit.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0450880996328085,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 873.71,
+      "end": 903.54,
+      "text": "and submit opponents from. Now with that in mind let's quickly summarize what we've said about the classic pins of jiu-jitsu. The basic idea is that jiu-jitsu as a martial art began with the idea that striking and grappling would be combined so that the whole appeal of pinning is that you could hold people down with your legs while striking them with your elbows and hands. Okay and arm-centered pinning methods it was believed",
+      "source": "SPEECH",
+      "asr_logprob": -0.08400537474181062,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 903.54,
+      "end": 933.58,
+      "text": "were not particularly good for this because the hands and arms were used for connection now the modern sport of mixed martial arts has shown there in fact are quite a few methods for controlling some front side control where you can free up your your body for striking but that's an interesting debate we'll cover that more when we look at mixed martial arts videos in the future but what is undeniable is that other pins focused on the legs say for example mounted pins",
+      "source": "SPEECH",
+      "asr_logprob": -0.0800566588129316,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 933.58,
+      "end": 961.65,
+      "text": "where the primary connection to my opponent is through my legs, create distance and freedom in the hands and elbows where you can do terrifying damage to an opponent. Okay, much more so perhaps than classic side or north-south pins can. Thank you, Pastor. So that's the basic idea behind the classical approach to pinning in Jiu-Jitsu. Five pins, two of them are arm-centered.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11452205636922051,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 961.65,
+      "end": 990.0,
+      "text": "and three of them are leg-centered. Only those that primarily connect to the opponent through the legs score. The others are considered valuable, but they do not score. The central problem in submission grappling as a sport is that striking obviously is not allowed. The understanding was that in classical jiu-jitsu pens,",
+      "source": "SPEECH",
+      "asr_logprob": -0.08665865384615384,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 991.54,
+      "end": 1021.55,
+      "text": "In order to submit someone, I have to be able to take their elbows either towards the center line or away from the torso. In some way, the elbows have to come out of a sound defensive position at the root cage and either go across the center line to generate back exposure or to come up away from the body or overhead. And this creates vulnerability. If my opponent keeps his elbows tight to his sides, submission holds become extremely difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.035069443451033695,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1021.97,
+      "end": 1053.41,
+      "text": "But striking becomes extremely easy. So what do you think an opponent's going to do when you start striking from these positions? They're going to start doing what human nature has made them do since the dawn of time. They're going to try to protect themselves. Once you start the action of striking on people from here, you get these crazy defensive reactions where the elbows start coming across the center line, the hands start extending, and suddenly the submission holds become pretty damn easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044297679183409384,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1053.41,
+      "end": 1084.3,
+      "text": "Because the guy's trying to protect himself. And in situations like this, it's striking which sets up the attacks and control of your opponent's elbows. If he keeps his elbows in a disciplined defensive position, it's so easy to go into striking. So, of course, he goes in to protect himself. Of course, he starts pushing on the body to try and stop your various strikes. It's human nature. And that's what makes him vulnerable in the classical sense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04133450201883608,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1084.3,
+      "end": 1116.91,
+      "text": "But now you're in a submission grappling context. There's no striking. So now this is where things start getting interesting. Without strikes, how are you going to get that elbow to go across the center line? How are you going to get that elbow to go over the shoulder line? How are you going to get that elbow to extend out and away from the body? That's going to be a real trick. Because if your opponent's skilled and disciplined, he's going to keep his elbows in a sound defensive position down here by the ribs. And you can't do...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03055481971004757,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1116.91,
+      "end": 1147.02,
+      "text": "the classic method of striking in the face, it's going to get you disqualified immediately. So now the content of this video is all about how we're going to take these elbows out of position. How are we going to get one across the center line to get back exposure or karagatame, arm triangles? How are we going to get elbows going over the shoulder so we can go into arm bars? How are we going to get people up on one shoulder with an arm up in a dorsal position so we can go into kimuras and arm bars, etc, etc.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13804236226830602,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1147.12,
+      "end": 1169.58,
+      "text": "That's the primary problem of pinning in jiu-jitsu. Jiu-jitsu as a martial art began on the understanding that pinning was tied to striking. And striking is an easy way to get someone's defensive arms out of position because they try to protect their faces under pressure of being struck.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07391826923076923,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1170.45,
+      "end": 1195.98,
+      "text": "But you take away striking and now you need a whole new system to manipulate those elbows to get them across the center line above the shoulder line away from the torso and So much of this video is built around the tricks of the trade that you will need To get these elbows under your control without striking and that's going to be one of the major topics of this video",
+      "source": "SPEECH",
+      "asr_logprob": -0.07020692245380299,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1199.66,
+      "end": 1205.22,
+      "text": "It's time for us to start to deepen our understanding of the nature and mechanics of pinning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04808407809053149,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1205.22,
+      "end": 1234.62,
+      "text": "in the sport of jiu-jitsu we've seen that tactically pinning in jiu-jitsu is about getting past your opponent's legs but at some point we're going to start talking about immobilization because at some point we're going to hold people down on the ground and restrict their movement you'll never stop their movement that's an important point that we'll look at very shortly but you can restrict their movement and that's all you need to do in the sport of jiu-jitsu in order to start scoring and most importantly to start submitting people now when most people think about pinning",
+      "source": "SPEECH",
+      "asr_logprob": -0.03142187321186066,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1234.62,
+      "end": 1263.38,
+      "text": "they think about putting body weight onto people okay they think about the idea of holding someone down with body weight like so and to a large degree that is definitely a big part of pinning okay but please understand that it is not the be all and end all of pinning nor is it even the most important part of pinning your body weight definitely does play a role in pinning there's a reason why heavyweights can usually pin lightweights fairly easily",
+      "source": "SPEECH",
+      "asr_logprob": -0.067078294292573,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1263.44,
+      "end": 1293.46,
+      "text": "but it is not the most important part. The most important part of pinning is the idea of creating obstacles around your opponent's body. These obstacles combined with body weight are what restricts motion and makes it difficult for an opponent to escape from you. It is my contention that the obstacles placed around the body play a more important role than the body weight pressing down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.019210011477729206,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1293.58,
+      "end": 1327.55,
+      "text": "That's why if a small person knows what they're doing and knows how to position themselves, they can hold down a bigger person. It's not just about body weight. Now, if you look at Placido just on his back here with no obstacles around his body, you will see that Placido can, in fact, move pretty damn efficiently from his back. Let's see shrimping, for example. Now let's see scissoring up to your knees. And you will see that our training partner moves.",
+      "source": "SPEECH",
+      "asr_logprob": -0.049081309250107515,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1327.55,
+      "end": 1357.3,
+      "text": "pretty effectively from from bottom position okay that's why bottom position in jutsu can be a very effective way to fight all that starts to change when you start to put immobilizing wedges or obstacles around your opponent's body and these wedges or obstacles or blocks as it were can do more to restrict your opponent's movement than your body weight can okay let's do a simple experiment here here's a collection of three",
+      "source": "SPEECH",
+      "asr_logprob": -0.034929143351524375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1357.3,
+      "end": 1384.66,
+      "text": "simple wedges which we can place around our training partner's body. Let's say, for example, I just took one wedge and just put it here underneath Placido's hip. Okay, so there's no body weight on top of Placido. There is just one wedge here at the training partner's hip. If Placido tried to shrimp into me, he is now going up an inclined plane and he suddenly finds it substantially more difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10364028954125465,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1384.66,
+      "end": 1413.97,
+      "text": "than if the wedge was not there now he moves very freely now we place the wedge underneath his hips and when placido goes to move now he has to go up an inclined plane he has to work much harder okay and as a result he gets slowed down he can still move but he slowed down now we take a second wedge and we place it in on the other side if you just lift your arms placido so up into the sky sky so that people can see the two wedges around",
+      "source": "SPEECH",
+      "asr_logprob": -0.07567866056254416,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1413.97,
+      "end": 1444.88,
+      "text": "arms back down now when Placido goes to move now there is no body weight on Placido and suddenly his hips are locked in place far more effectively than before he can still move but it's dramatically restrained movement I have to work harder now if you place a wedge underneath the shoulders and a wedge over here again there is no body weight on Placido okay now when he goes to move it's even harder still",
+      "source": "SPEECH",
+      "asr_logprob": -0.07848419231929998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1445.42,
+      "end": 1475.68,
+      "text": "So you can see what's happening here. As we put these wedges around our opponent's body, even though there is literally zero body weight on Placido, his movement has become restricted. If we had these wedges in place, and at the same time, we started to put body weight on top of them, now when he goes to move... Oh yeah, that's challenging. It's very, very difficult. So you can see how pinning takes place. It is...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07015779466912297,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1475.68,
+      "end": 1505.26,
+      "text": "First and foremost, a series of wedges, obstacles, or blocks placed at strategic points around the human body, usually around the shoulders and the hips. Sometimes the head and shoulders and the hips. These obstacles are the primary force behind your pinning. Body weight holds them in place, but the majority of the work is done by these.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06032366193830967,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1505.39,
+      "end": 1535.12,
+      "text": "In this case, wedges. Now your body, because of its shape, never forms a completely perfect wedge, but it doesn't have one. It just has to form a decent wedge. Sometimes it's not even a wedge, it's just literally a block or an obstacle. I use the word wedges to describe all of them, but in some cases, your body's not functioning as a true inclined plane. It's just functioning as a block. So call it what you want. Wedge, block, obstacle, whatever you want. So for example, if I took...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05927734275658925,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1535.12,
+      "end": 1564.37,
+      "text": "Placido's hip and I put my forearm underneath it. My forearm forms a kind of quasi wedge underneath like so. My bicep and forearm underneath here forms two wedges. One, two, like so. So when Placido goes to move around, it's very, very difficult. Now I add my right knee as a wedge on the near hip. When he goes to move around, challenging again, difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07711552301149689,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1564.37,
+      "end": 1583.41,
+      "text": "And we've formed those wedges through our forearms and our knees, those blocks, those obstacles around the body. And so with very little body weight involved on your opponent, just enough body weight to hold the wedges in place, you can make life absolutely miserable for the guy on bottom.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0627881679378572,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1583.47,
+      "end": 1614.26,
+      "text": "Please remember guys, the primary element behind your pinning is the idea of these wedges, obstacles placed around strategic points of the body. The two primary points of the body are the hip line and the shoulder line. So everything we do is about forming those wedges underneath your training partner, held in place by body weight.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07200326781664322,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1614.26,
+      "end": 1653.94,
+      "text": "When he goes to move around, it's so, so difficult. Here, all of my pinning is on the shoulder line. Here, all of my pinning is on the hip line. He goes to move around, but the best ones of all combine hip line and shoulder line together. So when he goes to move around, very, very challenging. You can see I do have some body weight on him, but not much. Here, I'm going to put...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05966996321720736,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1653.94,
+      "end": 1688.18,
+      "text": "100% of my body, not 100%, but close to 100% of my body weight on Placido, but with no wedges. If I put my chest on Placido's body here, but there's no wedges around him, if Placido goes the shrimp away from me, it's so easy for him to move. Body weight by itself doesn't hold people down. But wedges, just wedges. Here I have no body weight. You can see there's a gap. Placido, put your hands through it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09089673951916073,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1688.21,
+      "end": 1723.1,
+      "text": "I have no body weight on Placido, just wedges. He goes to move around, very difficult. Here, I have a very high percentage of my body weight. Go to move around, and it's so easy for him. He can move easily, okay? The big theme of pinning in jiu-jitsu can be stated very, very simply. Wedges beat body weight every time in any kind of pinning control situation, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.09300986700936367,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1723.1,
+      "end": 1753.84,
+      "text": "It's the wedges around the body. First, supported by body weight. Second, which are going to hold and control difficult opponents. The place to sit those wedges is around the shoulder line and head complex and the hip line. If you can put wedges in those two areas and support them with a decent amount of body weight, nothing great. A decent amount is enough. You'll pin a lot of people, even when they're much bigger and stronger than you are.",
+      "source": "SPEECH",
+      "asr_logprob": -0.060408775026750086,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1757.36,
+      "end": 1788.54,
+      "text": "It's time for us to start looking at the two big messages or themes that we're going to be pushing in this video on pinning. The first one we've already shown you, which is the idea that when it's time to pin an opponent, wedges always beat static weight. Most people always associate the action of pinning with putting weight on an opponent and pinning him in place. Now that's certainly one form of pinning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.011219854365386393,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1788.54,
+      "end": 1814.83,
+      "text": "but it isn't the form of pinning which is relevant to the sport of jiu-jitsu. Let's understand that just body weight itself, as we saw earlier, doesn't really restrict movement at all. Plus, you can easily shrimp and shrimp and shrimp and shrimp and get away from me. What holds him in place are the wedges that I place around his hips and his shoulders. That's what holds him in place, whether my hands are open,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09944661714447041,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1815.12,
+      "end": 1845.5,
+      "text": "or whether my hands are closed. Those wedges of my arms, my knees, my head combined, that's what holds people down. It's supported by my body weight. My body weight is a part of the puzzle, but the primary work is done by those elbows, forearms, and knees that block at the line of the hips and the line of the shoulders and head. So when Placido goes to move around, even with relatively little body weight,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04781087064960351,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1845.5,
+      "end": 1875.49,
+      "text": "on top of them, I can hold them down very, very effectively and prevent movement. Okay? So it's wedges that beat static weight. Static weight isn't going to hold people down for long at all. But wedges supported by an auxiliary weight will hold someone down for long periods of time. But guys, please understand the big second theme. Weight and wedges can only hold down a determined, skillful opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06561622057068214,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1875.49,
+      "end": 1905.22,
+      "text": "for so long the idea in jujitsu is not to pin someone in place static for long periods of time that doesn't score in jujitsu and it doesn't lead into submissions in the sport of judo you're expected to hold someone down for a period of time and as long as you do that you can win the match in the sport of wrestling you're expected to touch your opponent's shoulders on the mat and that will end the match in the sport of wrestling",
+      "source": "SPEECH",
+      "asr_logprob": -0.022277831837224465,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1905.22,
+      "end": 1935.6,
+      "text": "But in the sport of jiu-jitsu, just holding someone down will never end a match. In fact, if I hold someone down in a position like this, I score nothing. I'm not advancing towards anything. I'm not advancing towards a position or score, and I'm not advancing towards a submission. So I can hold him here for a period of time, and I get no result. I don't score any points, and I don't submit anyone. In addition, if Placido is talented, and of course he is, at some point,",
+      "source": "SPEECH",
+      "asr_logprob": -0.039823886954178246,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1935.6,
+      "end": 1965.55,
+      "text": "He's going to start to loosen the wedges. He's going to start dropping elbows inside. And even now I'm holding on as tight as I can, I can feel it getting inside my wedges. And now as he continues to fight, I'm holding on, I'm holding on until eventually it's gone. And just the action of holding people. Well, you can immobilize someone for 10 seconds, 20 seconds, 30 seconds, a minute, two minutes. But at some point, if that guy underneath you knows what he's doing and has any skill, he's going to break your pin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04336860324219456,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1965.78,
+      "end": 1996.59,
+      "text": "And that's when we get to the big second theme of new wave pinning. This is the idea that movement always beats static immobilization. You want to use movement to beat your opponent. When I'm on top of someone in side control, we'll change the angle a little bit. Let's say, for example, one of my wedges is my knee set at my training partner's hip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03427269513763133,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1996.59,
+      "end": 2023.86,
+      "text": "From Placido's perspective, at some point, he's going to want to get his knees inside my wedge. So here, I'm holding Placido in place. If he gets his knee inside my hip, that's a problem. And if I remain static in this situation, eventually, as Placido keeps working and working and working, eventually, he's going to break inside all his wedges and put me back in jog.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06657609035787375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2024.11,
+      "end": 2057.33,
+      "text": "Now let's contrast that with the use of movement. There's another one. So, Placido starts to bring his knee inside my hip. And from here, I switch out and bring my knee underneath. And I come back to where I was. He goes to bring his knee inside my hip. Instead of staying static, whereas he fights and fights, I'm going to lose here. As he fights, I turn my hips out and beat his knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05925164481526927,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2057.84,
+      "end": 2088.4,
+      "text": "and come back. This time, as he brings the knee inside, I switch my arm grips. I bring my hand inside his knee. As he goes to put me back in guard, I sit out and beat the knee and come back. Now I place my hand as a wedge down here on the floor. So when he goes to put me back in guard, I've wedged him out. He can't do it. Now I feel him taking an underhook. My opponent starts to work his arm into an underhook position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.020734514841543778,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2088.4,
+      "end": 2122.53,
+      "text": "From here, it's only a matter of time till he starts coming up and turning into me. So staying static under these situations isn't going to cut it. When I see his underhook coming in, we switch across to the other side of his body. As he continues to turn for the underhook now, now it's going to be hazardous for him. He turns, he's exposing his back, makes no sense anymore. So now he has to turn back in and face me, but we're blocking here at the hip. So when he goes to put his back and down,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06418318428644319,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2122.53,
+      "end": 2151.63,
+      "text": "he's blocked out now from here we're in perfect position to continue through into other positions similarly from the mounted position if i just stay static here it's only a matter of time until he gets a hold of my ankle and traps my leg but instead of trying to hold a static pin just locking in and holding like so i use a different mentality whereas he goes to capture my ankle i simply step it away",
+      "source": "SPEECH",
+      "asr_logprob": -0.09560785388074271,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2152.14,
+      "end": 2181.07,
+      "text": "From situations like this, we come out into another form of pin. As he goes to push my knee off his body, we come now into another form of pin. As he goes to work his knee inside to elbow escape, we sit out and away from our opponent. As he goes to dig the hand in his and under, we block the opposite side and walk across to the other side of the body. And as a result, we're using movement.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03906249960369252,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2181.07,
+      "end": 2213.74,
+      "text": "to move away from his escapes. It's movement which will hold people in place. It's so important, I'll say it again. If you just try to hold static positions against skilled opponents who have the same skill level as yourself and the same size as yourself, they will eventually escape. Holding static pins in the long run is a losing gambit. That's not to say that the ability to immobilize people isn't important.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03563368034859498,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2213.9,
+      "end": 2242.61,
+      "text": "but you will not be able to immobilize people indefinitely. The idea is to immobilize them long enough that as they go to escape, you can move to a new pin. Dynamic pinning, moving from pin to pin to pin, using the strengths of each given pin and avoiding the weaknesses of others against your opponent's escape, that is the nature of pinning in jiu-jitsu.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05827205742106718,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2242.64,
+      "end": 2268.5,
+      "text": "Jiu-Jitsu is not about immobilizing people for periods of time. Jiu-Jitsu is about immobilizing them long enough to score, frustrate, and get reactions. And then from there, moving to another pin to frustrate their attempts at escape. And using sequences of pins, changes in hip position, changes in arm position, changes in orientation, changing from the left side of my opponent's body to the right side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05124328117216787,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2268.5,
+      "end": 2298.38,
+      "text": "of changing my foot into another pin entirely. Those kinds of changes over time will immobilize people. This approach to pinning, based on dynamic moving of pin to pin, is the basis of success in jiu-jitsu. Again, in jiu-jitsu, we don't win matches by just holding people for a period of time. You win matches by going from one pin to another and scoring pin points. If you go from side to mount, you score four points.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03650989936720027,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2298.38,
+      "end": 2327.39,
+      "text": "If you go from side to back, you score four points, the biggest scores in the sport. And in addition, that general movement around your opponent's body keeps you away from their guard. And perhaps most importantly of all, it starts to create extension of your opponent's elbows away from their torso, which is going to help set up all the submission holds that we're going to look at later on in this video. Please don't get into a mindset.",
+      "source": "SPEECH",
+      "asr_logprob": -0.023458277667932053,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2327.39,
+      "end": 2355.36,
+      "text": "when you think about holding people for periods of time and just holding them. It's okay to do that for short periods of time. Nothing wrong with that. Maybe you're tired. Maybe you just passed the guy's guide. You just want to establish control. That's fine. But please, don't think that just holding someone for two minutes, three minutes is going to make you look good in the eyes of the judges or the eyes of the crowd. It's not. It doesn't represent the ideal of jiu-jitsu. Moreover, it's not even particularly efficient.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0481770823088785,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2355.36,
+      "end": 2383.66,
+      "text": "against someone my own size and skill it's pretty easy after a period of time for the opponent to start working his escapes and at some point he's going to start getting inside my wedges and bringing knees inside getting up to his knees and escaping okay and so the right response is never just immobilization as i see my training partner go to escape the right response is movement",
+      "source": "SPEECH",
+      "asr_logprob": -0.0635279587617046,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2383.66,
+      "end": 2410.96,
+      "text": "As I see him beating me with his right knee and I'm starting to lose that position, the smart thing to do here is to change my orientation of my hips. As he tries to bring the knees in now, he runs right into that rocking leg that I put in place. As he tries to turn in towards me, I change from his right hand side to his left hand side and go into a new pin. As he tries to turn back and face me,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09456380115201075,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2410.96,
+      "end": 2438.06,
+      "text": "I move across into a scoring pin. As he tries to trap my foot, I deny the foot to him and go into another scoring pin. As he tries to work and escape on this side, he can make transitions into submission holds and other forms of scoring pin. Okay, and it's this kind of dynamic movement from pin to pin and pin to submission that creates winning jiu-jitsu.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06026105132953423,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2445.74,
+      "end": 2471.17,
+      "text": "One of the central focuses of this video is the idea of converting pins into submissions. So many talented Jujutsu players out there do a good job of getting to the pins. Some of them can even hold a pin very well. Some of them can go from one pin to another very well. But the rate of conversion from pin to submission in Jujutsu overall is actually pretty weak. And one of the big themes of this video is how are we going to take you",
+      "source": "SPEECH",
+      "asr_logprob": -0.048177083408591725,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2471.17,
+      "end": 2501.17,
+      "text": "to be an athlete who converts your pins to your submissions reliably and does a really good job of it you will often see my senior students when they get to the pins almost always are able to convert from pin to submission hold i want you to be able to do the same now let's understand something right from the start if you walk away from this video with nothing else you walk away with this the royal road to converting pins into submissions is through your opponent's elbows",
+      "source": "SPEECH",
+      "asr_logprob": -0.027007728734964966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2501.23,
+      "end": 2531.5,
+      "text": "That's so important, I'm going to say it again. The path to submission from a pin is through your opponent's elbows. Whenever your opponent holds a defensive position in a pin, defensive responsibility from Placido's perspective consists of his elbows being at his sides. That's where he wants to be at all times. The commonality in all of his defensive positions is elbow position at the sides.",
+      "source": "SPEECH",
+      "asr_logprob": -0.015460279512118143,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2531.6,
+      "end": 2562.26,
+      "text": "The further Placido's elbows drift away from his sides, the more vulnerable he becomes. So defensive responsibility from Placido's perspective always consists of his elbows at his sides. The two ways that Placido can screw up and make himself vulnerable are first letting the elbow drift past the center line because this creates back exposure and elbow penetration. The other way he can do it",
+      "source": "SPEECH",
+      "asr_logprob": -0.03453024672583128,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2562.26,
+      "end": 2587.7,
+      "text": "is by letting his elbows drift away from the torso up above the shoulder line or away from the chest okay now in the classic approach to jiu-jitsu as we saw earlier in the video where punching and striking is allowed it's really easy to get my opponent's elbows away from that defensively sound position by simply punching and elbowing him in the face",
+      "source": "SPEECH",
+      "asr_logprob": -0.043209545824625724,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2587.7,
+      "end": 2617.62,
+      "text": "And then, of course, he has to go in to defend himself, either with his hands if he's inexperienced, or with his elbows if he's perhaps a little more experienced. But either way, you're going to create situations where the elbows start coming across the center line, or the elbows can be pushed up above the shoulder line, or the elbows start coming away from the torso as blocking instruments. And then you're going to go into submissions very easily. Now, when it's submission grappling and striking isn't allowed, then this becomes a real issue.",
+      "source": "SPEECH",
+      "asr_logprob": -0.052517360601669706,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2617.62,
+      "end": 2648.08,
+      "text": "How are you going to get someone who's defensively responsible and get those elbows away from that defensively sound position? The basic option you have is between inside and outside control. If I can get my hands inside and underneath an opponent's elbow, I can start bringing the elbow towards the center line. I can start bringing the elbow away from the torso. If I can't get inside position,",
+      "source": "SPEECH",
+      "asr_logprob": -0.044801312464254874,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2648.08,
+      "end": 2674.45,
+      "text": "Another alternative might be outside position, where I come in on a training partner and from the outside, I start working my way around the corner and bringing his elbow to a center line. And as a result, you can start to generate some form of back exposure, etc. So inside position and outside position. Same is true in the case of the mounted situation.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08720438997890498,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2674.74,
+      "end": 2703.63,
+      "text": "When we're mounted on an opponent, we're always looking to create situations where we can walk our training partner's elbows up into positions of vulnerability, where the elbow goes across the center line, where the elbow gets taken forward over the shoulder line into positions where we can go on the attack. The commonality in all of these attacks is through your opponent's elbows, whether I'm side or whether I'm mounted.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0670496305998634,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2703.63,
+      "end": 2733.34,
+      "text": "I'll say it again, the path of conversion from pin to submission is through your opponent's elbows. This will be a constant theme that we look at throughout this video. Constantly ask yourself, what can I do to get my opponent's elbows out and away from the torso? And the more we can get the elbows out and away from the torso or across the center line, the more you're going to be able to convert from pin",
+      "source": "SPEECH",
+      "asr_logprob": -0.03131510544982222,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2733.34,
+      "end": 2763.04,
+      "text": "to submission a huge part of the content of the rest of this video is going to be exactly that looking at how we as athletes from both mount and side position can take our opponent's elbow out of a defensively sound position close to the sides into defensively weak positions with elbows going across the center line or above the shoulder line or away from the chest and if we can do this you can make a very very high rate of conversion from pin",
+      "source": "SPEECH",
+      "asr_logprob": -0.022504340898659495,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2763.04,
+      "end": 2788.56,
+      "text": "to submission now when we go to work from pins try to convert them from a pin situation to a submission situation you'll always hear me talking about the two keys to conversion okay um i want i i've spoken about this already but i just want to make it crystal clear so there's just no ambiguity here and it gives you a good sense of direction for the rest of the video um first key to converting",
+      "source": "SPEECH",
+      "asr_logprob": -0.03398914030957513,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2788.56,
+      "end": 2817.97,
+      "text": "pins to submission holds is elbow penetration let's talk about exactly what that is elbow penetration recurs refers to situations where i penetrate underneath my training partner's elbow and get my wrist between his elbow and his ribs okay that's very simple but let's restate it so you know exactly what i talk about whenever i talk about elbow penetration okay i want to penetrate with my wrist under an elbow and get my wrist between",
+      "source": "SPEECH",
+      "asr_logprob": -0.017530488395472853,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2817.97,
+      "end": 2845.12,
+      "text": "his upper arm and his ribcage. If I can do this it creates very very strong controls over my opponent. So when he tries to take his elbow back it's very very difficult and it creates easy situations for us to take his elbow either across the center line to expose his back or various other forms of submission or if he tries to bring his elbow back down to the floor it's very very difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06310453895656835,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2845.12,
+      "end": 2874.7,
+      "text": "in ways that will set up many forms of arm lock etc etc okay so elbow penetration is the first great key so that involves me taking my wrist and going underneath my training partner's elbow and then placing my elbow as a wedge between his bicep and his rib cage then the application of my body weight takes his elbow across the center line and controls it",
+      "source": "SPEECH",
+      "asr_logprob": -0.04676649393513799,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2874.96,
+      "end": 2901.31,
+      "text": "okay that's one form of control another form of control involves inside control where again my hand penetrates underneath so the wrist gets underneath the elbow and draws it away from my training partner's rib cage and brings the elbow towards the center line okay this is going to create all kinds of methods by which we can start to control our opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.054600046864196436,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2901.31,
+      "end": 2930.64,
+      "text": "generate back exposure on the far side generate arm exposure on the near side okay so essentially elbow penetration involves going underneath the wrist sorry underneath an elbow and getting my wrist between my training partner's bicep and rib cage so that weight can be put over my opponent's arm and control it in place it can be done from outside position or it can be done",
+      "source": "SPEECH",
+      "asr_logprob": -0.03751627423076166,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2930.64,
+      "end": 2958.26,
+      "text": "from inside position same thing my wrist between his bicep and his rib cage offers the control that i want and the lever that i need to be able to apply body weight onto an opponent and get substantial control so that's elbow penetration okay now the next and second key to converting pins into submission is elbow separation",
+      "source": "SPEECH",
+      "asr_logprob": -0.038721476991971336,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2958.26,
+      "end": 2988.0,
+      "text": "okay what's the difference between elbow penetration and elbow separation elbow penetration is all about the wrist coming into a winning position penetrating under the elbow and getting between the bicep and the rib cage elbow separation is the act of separating the elbow from the torso which might mean taking it directly away that's easy on beginners but very hard on good athletes taking the elbow above the shoulder line away from the torso that's the one we prefer most of all from the mounted position",
+      "source": "SPEECH",
+      "asr_logprob": -0.01775473794166712,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2988.0,
+      "end": 3018.99,
+      "text": "or taking the elbow away from the side and across the center line. So we're separating the elbow from the side of the body. From the side of the body is a good defensive position for Placido. The more the elbow gets taken away from the side, the more vulnerable he becomes. So elbow penetration refers to my wrist penetrating underneath his elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04415646175274978,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3019.89,
+      "end": 3045.82,
+      "text": "Elbow separation refers to his elbow being taken away from his side into positions of vulnerability above the shoulder, away from the chest, or across the center line. Your whole goal and the two keys of conversion are to penetrate under the elbow and then separate the elbow from the torso. Okay, that's so important. I'm going to say it again. Your whole goal of conversion.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04677484084207278,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3045.82,
+      "end": 3078.42,
+      "text": "pins into submission is based around your opponent's elbows and two keys in particular penetration underneath the elbow and then separation taking the elbow across the center line or above the shoulder line or up and above away from our opponent's chest okay if you can penetrate the elbow and then separate the elbow from the torso you're going to have a very high conversion rate and a lot of submission success",
+      "source": "SPEECH",
+      "asr_logprob": -0.03117290448005262,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3081.78,
+      "end": 3111.23,
+      "text": "Now, we've been through a bunch of theoretical elements of pinning. Here's another more theoretical element before we get into the practical stuff. This reflects my own personal bias in pin philosophy. I'm a big believer in the idea of looking at the basic nature of the human body and basing your study of jiu-jitsu, your understanding of jiu-jitsu around that. One of the most...",
+      "source": "SPEECH",
+      "asr_logprob": -0.044285975569902464,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3111.23,
+      "end": 3142.08,
+      "text": "easily visible features of the human body is the discrepancy between the strength of the upper body, which is relatively weak, versus the lower body, which is relatively strong. If you took two people, one much larger and stronger than the other, the smaller athlete, if he tries to match upper body against his opponent's upper body, will almost certainly lose, if they're at least within the same ballpark of skill. But if you create a situation where they're similar in skill level,",
+      "source": "SPEECH",
+      "asr_logprob": -0.025620405306564828,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3142.08,
+      "end": 3172.24,
+      "text": "and the smaller athlete is able to use his legs to fight his opponent's arms, the smaller athlete will usually win. Understand that there is a huge discrepancy between the strength of upper and lower body. So if a smaller, weaker person can use their lower body to wrestle the other person's upper body, that is how smaller, weaker people can reliably beat bigger, stronger people. Most pins tend to be upper body versus upper body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.036186470271466854,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3173.23,
+      "end": 3203.26,
+      "text": "A big theme of this video, and one of my favorite philosophies of pinning, is to use my legs as much as possible in my pins. You won't always be able to do this, but a lot of the time you can. And when you can, you will be pleasantly surprised at how much easier it is to control opponents with your legs against their arms. And as a result, your conversion from pin to submission will skyrocket.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01871219830166909,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3203.26,
+      "end": 3229.95,
+      "text": "So, most people, their lives in jiu-jitsu, are based around pins featuring their arms. And they wedge things in place, and when they go to hold people down, and, you know, there's nothing wrong with this. This is good, it can be effective. Okay, I'm not criticizing this. It certainly can be an effective part of the game. But when things really start to go in your favor is when you start using your legs against this arms and head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1646752430527818,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3229.95,
+      "end": 3258.9,
+      "text": "And the number one way of doing this, it's not the only way, but the number one way of doing this is through the use of triangles. A big part of this video is going to be the use of triangles to step over and control people so that we're using our legs against our opponent's head and arm. So when Placido goes to move around now, with the head and arm isolated, you get very, very strong controls of your opponent, okay? Now, Senkaku, or the triangle, is one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08438907362319328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3258.9,
+      "end": 3287.63,
+      "text": "methods it's absolutely one of the best methods some of you however may have shorter legs and you're probably looking at me now going okay that looks good for some people but my legs are short i've got short thick legs that's not going to work for me don't worry there's another way you can start using your legs which will feature heavily in this video i'll give you a sneak preview now this is the idea of coming into a position the seated head and arm position where if i'm in front of a training partner i come around the corner",
+      "source": "SPEECH",
+      "asr_logprob": -0.036739863052561474,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3287.63,
+      "end": 3313.89,
+      "text": "lock up and then I start driving my training partner's arm across the body and locking up the figure of four on my training partner's arm as I sit down next to my training partner I now have two feet out and even if I had short thick legs you can hold this position very very readily okay and now you can clearly see this is my legs against Placido's head and arm when he goes to turn and control and move around",
+      "source": "SPEECH",
+      "asr_logprob": -0.07751053437758028,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3313.89,
+      "end": 3343.28,
+      "text": "You're going to see it's your legs that control your opponent. And from here, the legs separate my opponent's arms and create a host of the checking opportunities which your opponent will find very, very difficult to get away from. So one of the great themes of this video and my own personal philosophy of pinning is whenever possible, you can't always do it, but when you can, use your legs against your opponent's head and arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044030229965953724,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3343.57,
+      "end": 3366.82,
+      "text": "This is the single easiest way for smaller weaker people to develop a devastating pin game, which will have a very high rate of conversion from just the basic pin into submission holds. The two main methods that we'll be looking at throughout this video are the use of triangles, senkaku, many variations, and the seated head and arm position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06032366193830967,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3366.82,
+      "end": 3402.64,
+      "text": "These two positions will figure heavily throughout this video, and they represent the two most realistic ways of using our legs to control our opponent's upper body. And if you can fight your opponent's arms with your legs, you're going to beat a lot of people, even when they're bigger and stronger than yourself. My goal in this video is to make all of you extremely effective in attacking from mount to position with no gi. The first step in that is to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.026418585487102207,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3402.64,
+      "end": 3431.98,
+      "text": "offer you some broad reflections on the mounted position as it applies to nogi grappling. There's a general consensus in the jiu-jitsu world that the mounted position is primarily a fighting position. The whole idea of getting mounted is to create a situation where you can control your opponent with your legs and create separation between your chest and his chest so that you can punch with effect. That was the original intention behind the mounted position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05197975886139003,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3431.98,
+      "end": 3457.44,
+      "text": "And so in submission grappling, where there's no punching, there's a widespread belief that the mount is not particularly important for the purposes of submission grappling, especially in situations where you don't score points. I want to change your mind about this. It's my earnest belief that the mounted position is absolutely...",
+      "source": "SPEECH",
+      "asr_logprob": -0.031560020905638496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3457.44,
+      "end": 3489.76,
+      "text": "a goal you should be looking to attain even if there were no points for attaining it and even if there are no punches involved and it's just pure grappling first let's try to understand why a lot of people believe that the mounted position is not particularly useful in submission grappling okay if we're mounted on an opponent there's a bunch of things that will soon become obvious to you the mount is not the most stable position",
+      "source": "SPEECH",
+      "asr_logprob": -0.0630514730425442,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3489.76,
+      "end": 3519.6,
+      "text": "and grappling okay it can be very stable if you know what you're doing but i think many people would agree that north south positions side control positions are inherently more stable for most people to be able to use okay um there's a reason for that my body is lined up with my training partner which means that my center of gravity is more or less directly over my opponent's central gravity so if there's any errors on my part where i enable an opponent to trap an arm",
+      "source": "SPEECH",
+      "asr_logprob": -0.037952302945287605,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3519.6,
+      "end": 3546.19,
+      "text": "and bring his elbow to his side i'm going to feel that and get bridged over into bottom position in addition my feet are very close to my opponent's feet so if he does a good job of keeping his elbow and close to his body he can often access my feet and ultimately look to put me back in some form of guard position okay um now i think it's fair to say that when many people start their submission grappling journey",
+      "source": "SPEECH",
+      "asr_logprob": -0.04754083756018768,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3546.19,
+      "end": 3561.62,
+      "text": "they often end up on the receiving end of these two moves the elbow escape and the bridge and as a result there's an understandable frustration and then they go to side control and they find that opponents no longer can bridge them over",
+      "source": "SPEECH",
+      "asr_logprob": -0.06216032511514166,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3561.62,
+      "end": 3589.46,
+      "text": "because your body is now perpendicular to them instead of parallel. It's much, much harder. It's not impossible for someone to bridge you over from side control, but it is considerably more difficult because my center of gravity is no longer over their center of gravity. So in plus, if he goes to bridge your way to a given side, it's much more difficult to move me. Now, my feet also are much further away from my opponent. So now when he goes to elbow escape, he's got to go through my hip. And when he tries to go through the hip,",
+      "source": "SPEECH",
+      "asr_logprob": -0.08333333575477203,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3589.46,
+      "end": 3620.69,
+      "text": "it's relatively easy for us to turn our hips away from him. I have mobility in my lower body. When I'm mounted, I have no mobility in my lower body because my knees are pinching around my opponent's body. So when he goes to elbow escape, he usually trap my feet quite easily. But when I'm in side positions, my feet can move at will. So when he goes after my hip with an elbow escape, elbow escape, I can always just move away from my training partner's legs.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028475466906745857,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3620.69,
+      "end": 3648.69,
+      "text": "and reposition myself. And so many developing athletes start to develop this belief that the side control is much easier to hold on to and is inherently more stable than the mounted position. In addition, there's a wider array of submission moves that you can use from side control than there are from the mount. And so ultimately, many people start getting frustrated with the mounted position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07786801280943971,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3648.69,
+      "end": 3679.38,
+      "text": "And so in submission grappling, you often see people just ignore it as a position. That's unfortunate. And what I'm going to offer you now is a reflection that I, as a coach, often point out to developing students with regards to mounted position. The two greatest grapplers that I ever saw in my life were Gordon Ryan and Hodger Gracie. And both of them made heavy, heavy use.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08198474365330878,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3679.38,
+      "end": 3710.4,
+      "text": "of the mounted position even in situations where it was understood there was no points involved and they were hunting actively for submission holds no punching you've got to ask yourself why is that the case why did the two best of all time go out of their way to emphasize the mounted position even in situations where there was no striking while the rest of the jiu-jitsu community",
+      "source": "SPEECH",
+      "asr_logprob": -0.06166666666666667,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3710.4,
+      "end": 3742.34,
+      "text": "tended to shy away from the mounted position in submission grappling, the two best went directly towards it and made it the centerpiece of their top game. The reason is simple. Both of those athletes were coached to fight their opponent at the elbows. They did it in different ways and in different contexts. I'll be showing you, of course, the method used by Gordon Ryan, but both of them made the elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07113008435035861,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3742.34,
+      "end": 3771.62,
+      "text": "and the defeat of their opponent's elbow, the centerpiece of their mounted game. And as a result, they were able to get performance from the mounted position the rest of the Jiu Jitsu community could only dream about. My goal in this video is to show you exactly how you can develop this insight based around your opponent's elbow as the centerpiece of why you can become a devastating mounted pinner in submission grappling, even without punching.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06001030391716695,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3771.62,
+      "end": 3804.35,
+      "text": "you can turn it into one of your absolute most high percentage favorite submission positions. Now we've been looking at some general reflections on the mount of position and pinning in general. I said that the greatest grapplers of all time, Gordon Ryan and Hodger Gracie, favored the mount of position even in the context of submission grappling. It's time I go further now and...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09084535103577834,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3804.35,
+      "end": 3832.8,
+      "text": "explain why I coach my students to pursue the mounted position even when there's no punches, no elbows, etc. In the submission grappling context, I still encourage them to go into the mounted position. And the big question we've got to ask now is why? Why don't you just have them stay inside control? It's more stable. There's a wider array of submissions they can use from there. Well, it comes down to one very important consideration.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0732629655840549,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3832.8,
+      "end": 3859.58,
+      "text": "the mounted position as it's used by my students is unique among the grappling pins in one very important way it's the only pin if you play it correctly where you can directly interfere with your opponent's breathing now breathing is one of the most important aspects of all combat sports people don't talk about it much but it's",
+      "source": "SPEECH",
+      "asr_logprob": -0.04579326923076923,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3859.58,
+      "end": 3889.25,
+      "text": "the reason they don't talk about it much because it's just so fundamental people just take it for granted understand that by the time you get mounted on someone the match has probably progressed through quite a bit of time you've had to presumably take them down or at least sweep them past their guard and progress through the various pins into the mounted position so by the time you get mounted on someone they're already probably breathing pretty hard if you could take their breath away from that position to",
+      "source": "SPEECH",
+      "asr_logprob": -0.04593912783699731,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3889.25,
+      "end": 3912.72,
+      "text": "inhibit their ability to breathe freely. It will create panic reactions and open people up in a way which is very, very beneficial for you as the attacking athlete. If Placido is down, all of the pins are uncomfortable for an opponent in different ways. So, for example, if I'm Neon Bellers,",
+      "source": "SPEECH",
+      "asr_logprob": -0.14417614336266663,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3913.2,
+      "end": 3943.06,
+      "text": "on my training partner. This is uncomfortable insofar as it puts weight in a specific way through a hard part of my body close to my opponent's diaphragm. And yes, it's uncomfortable. Side control can become very uncomfortable due to the use of strong cross faces, which can put your opponent in quite a bit of stress when you're side control. But I promise you that nothing is even close to being as panic-inducing as cutting off your opponent's ability to breathe.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05596380053770424,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3943.06,
+      "end": 3968.7,
+      "text": "And this can only be done if the nose and mouth are covered. This is almost impossible to achieve from knee on belly and from side positions. But it's very easy to achieve from the mounted position. If we are mounted on an opponent and we manage to get to the underhook and crossface and start walking.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08078835227272728,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3968.7,
+      "end": 3997.76,
+      "text": "our training partner's arm up. Don't worry, I'll be showing you exactly how to do this in great detail throughout this video. But we're going to come up to one of our favorite attacking positions, a single chest wrap where I take my training partner's arm all the way up over my shoulder and then from here I lift and catch. So I have a wrap around my training partner's lat muscle here and my own elbow here. This enables me to hit a simple shrug with my shoulder.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07406851240935233,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3997.76,
+      "end": 4027.49,
+      "text": "that puts my training partner's arm over his own head. Then from here, I simply close over my training partner's nose and mouth. I bring my head to the floor and my feet forward. The repositor goes to breathe from here. Very, very difficult. It cuts off a significant amount of his ability to breathe. Does it make it impossible? No. But it makes it damn difficult. And when you add the idea of hard physical",
+      "source": "SPEECH",
+      "asr_logprob": -0.08462126107643479,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4027.49,
+      "end": 4057.38,
+      "text": "grappling before this he's already tired by the time you get to the mount of position you take away 50 of someone's ability to breathe they're going to start panicking you can induce panic reactions from the mount in a way which no other pin can do that's why i put such a heavy emphasis upon it in my submission grappling program most people think the chief advantage of the mount of course is striking and in a self-defense situation that may well be true but in a pure grappling match the greatest advantage is asphyxiation",
+      "source": "SPEECH",
+      "asr_logprob": -0.052095501988290625,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4057.38,
+      "end": 4085.47,
+      "text": "the ability to cut off or at least diminish your opponent's ability to breathe the idea is that once we get to these punishing positions single chest wrap etc where once we lock up i want to take my whole chest and place it over my training partner's nose and mouth and close everything up as my feet come forward and Placido goes to move and get out of here",
+      "source": "SPEECH",
+      "asr_logprob": -0.08031249761581422,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4085.47,
+      "end": 4115.62,
+      "text": "He finds himself completely locked up in a situation where even breathing becomes quite difficult. So we close our elbows together. Just the attack on the breath alone is very, very difficult. Pretty soon, what you find is your opponent is mostly concerned with just getting his next breath. He's not thinking about escaping. He's not thinking about stopping your attacks. He's thinking about where am I going to get my next breath?",
+      "source": "SPEECH",
+      "asr_logprob": -0.03511083030769991,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4115.62,
+      "end": 4142.45,
+      "text": "The key is to hold the lat muscle and your own elbow and go forward and cover and pull your two elbows in this direction. We'll have the camera close up. We'll have the camera close up on us. From here, the sequence as a whole starts with an opponent in a good defensive position. We'll be going through the sequence many times later. Don't worry, I'll have all kinds of details for you.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08979936392808502,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4142.45,
+      "end": 4170.16,
+      "text": "step number one we get to our underhook we lift and get to our cross faces like so we work from a standard mounted position with our feet lower than our training partner's hips and walk the arms up as we get to that position we lift our training partner's head off the floor so we can catch a hold of our own elbow just like so now to preserve his breathing he'll want to keep his hand on the back behind you",
+      "source": "SPEECH",
+      "asr_logprob": -0.05991046482257629,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4171.06,
+      "end": 4204.67,
+      "text": "So we want to make sure that we shrug his arm off. Just like so. Now I position myself in such a way that my pec goes into my training partner's mouth and nose. As he tries to use his other hand to force my body away and try to get his breathing back in line, he can push on my chest, shoulders, whatever he wants. Push it on my chest. Now we just sink forward. And from here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0557489820310603,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4204.67,
+      "end": 4230.08,
+      "text": "This breathing gets severely interrupted. This almost always forces your opponent to look away, to bridge and look away. And that creates many attacking opportunities that we'll see throughout this video. So I said to you earlier that even in a submission grappling context, I coach my students to relentlessly work towards the mount of position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1110576923076923,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4230.08,
+      "end": 4259.26,
+      "text": "and now you see that the reason why because the mount is unique among the various pins of jiu-jitsu insofar as you can realistically cut off your opponent's breathing or at the very least make it very very difficult for them to do so it is unique among the various pins in this regard that is why even in a situation with no striking i always encourage my students to seek out the mounted position please understand the mount by itself does nothing",
+      "source": "SPEECH",
+      "asr_logprob": -0.048420331389694427,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4259.26,
+      "end": 4284.02,
+      "text": "to interrupt your opponent's breathing. It's the mount plus the control grip. In this case, the single chest wrap, which we'll be spending a lot of time on throughout this video, which enables you to do it. So you have to go the extra distance beyond just getting mounted. You have to use the step-by-step sequences that I will explain throughout this video to get to that single chest wrap position and place the expanse of your chest.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06644737155813919,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4284.02,
+      "end": 4310.58,
+      "text": "over your opponent's nose and mouth so that as their breathing gets interrupted they have to go into more and more frantic defensive operations they basically stop thinking about escaping the position they basically stop thinking about how to hold themselves to protect themselves and all their focus becomes on getting their next breath if you can put people into that framework or that frame of mind you're going to win a lot of matches from mounted position",
+      "source": "SPEECH",
+      "asr_logprob": -0.04058688997132022,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4318.0,
+      "end": 4347.31,
+      "text": "If you're going to become a master of the mounted position, it's my sincere hope that this is something you're aiming towards, you're going to understand the central problems of the mounted position. You'll understand that everything I show you in this video is an attempt to get around and solve those central problems. By far and away, the most important problem of the mounted position is your opponent's elbow position. His defensively responsible elbow position is his elbows at his ribs by his side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0592968737706542,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4347.31,
+      "end": 4378.38,
+      "text": "The more he can keep his elbows in these sound positions, the stronger he will be and the more difficult it will be for me to break down his defenses. When his elbows start coming across the center line, that's a problem for him. When his elbows start getting taken up over the shoulder line, that's a problem for him. So this is where he wants to be at all times. There's a physiological fact about humans.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03886499297752809,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4378.48,
+      "end": 4415.22,
+      "text": "which proves to be very difficult and problematic for the person who's attacking from mounted position. Placido, if you just stand in front of me. This is the idea of the immovable elbow. When a human being takes their elbow to their sides, this is one of the strongest structural positions for humans to take. If we link hands in here like so, Placido goes to lift me off the floor, my elbows will not leave their side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0891447354304163,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4415.22,
+      "end": 4445.66,
+      "text": "My whole body will move before my elbows leave my side. Even in very small, undeveloped children, if you take their elbow and put them by the side and pick them up by their fingertips, you will easily carry them like a handbag while the elbow doesn't move. When humans are locked in this position, this is incredibly strong. The placido just walks backwards or be dragged along the mat before the elbow gets taken away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07217881605029106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4445.66,
+      "end": 4473.07,
+      "text": "This is one of the strongest structures of the human body in all people across both sexes and all weight divisions. Getting someone's elbow away from their hip is a difficult, difficult thing. You're going to have to have very specific methods of doing it. I'm going to show you what those specific methods are. Don't worry. But that's what you're battling against. And if you don't know what you're doing, if you just try to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03131167723944313,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4473.07,
+      "end": 4498.91,
+      "text": "move someone's elbow you're in for a life of frustration and disappointment okay you've got to have this very specific mechanically efficient game plan to do it i'm going to give it to you but be aware that's what you're fighting against one of the strongest structures of the human body now not only is that one of the strongest structures of the human body but it's intimately tied into",
+      "source": "SPEECH",
+      "asr_logprob": -0.031665037665516135,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4498.91,
+      "end": 4528.37,
+      "text": "the two main escapes from the mounted position. If Placido traps my arm and then takes his elbow close to his side and tucks it in, that structure is what makes him strong. He's bringing his elbow to his hip. And for me, just to pull away from that is physically impossible. I'm heavier and stronger than Placido, but when he locks his elbow in, I physically cannot move it. And now when he bridges and rolls, it's a problem. I get taken over.",
+      "source": "SPEECH",
+      "asr_logprob": -0.056063989798227944,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4529.26,
+      "end": 4559.44,
+      "text": "So too with elbow escapes. When he turns on his side and gets those elbows in close, it's awfully, awfully difficult for me to try and pull the elbows out. And now he wins the battle for inside position, captures my leg, and ultimately puts me back in guard. So the central problem you're working against is a physiological fact about humans. That when their elbows come to their side, this is one of the strongest structures of the human body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.049451463518941655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4559.44,
+      "end": 4584.35,
+      "text": "you won't be able to take someone's elbow away from their side just using brute strength. Not even when you're much stronger and heavier than your opponents. In addition, this elbow position leads directly into two best escapes from the mounted position for most people. These are the elbow escape and the bridge as you deal with people who have trained in my style of Jiu Jitsu.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08693910055817702,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4584.35,
+      "end": 4613.71,
+      "text": "you'll also have to deal with kipping escapes which are also based on the same structures where people bring hands in lock and the elbows run close to the side and then from here they kip to put you back in guard or into leg locks or what have you okay but they're all based on the same principle elbow to hip connection everything you do when you're attacking to the mount to position is based around your ability to break that elbow to hip elbow to rib connection",
+      "source": "SPEECH",
+      "asr_logprob": -0.055345395050550764,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4613.71,
+      "end": 4629.68,
+      "text": "This will be the single most decisive battle when you work from mount to position. If you can win that battle you can win everything else. If you can't win that battle you'll never be successful from the mount.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06371527711550394,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

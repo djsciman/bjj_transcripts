@@ -1,0 +1,1784 @@
+{
+  "video_file": "S01E03 - Escapes from Side Position - Pin Escapes and Turtle Escapes.mp4",
+  "chapters": [
+    {
+      "title": "Elbow Escape From Mounted Position - Ankle Trap Method",
+      "start": 0.0,
+      "end": 410.0
+    },
+    {
+      "title": "Elbow Escape From Mounted Position - Ankle Trap Method 2",
+      "start": 410.0,
+      "end": 674.0
+    },
+    {
+      "title": "Elbow Escape From Mounted Position - Ankle Trap Method 3",
+      "start": 674.0,
+      "end": 937.0
+    },
+    {
+      "title": "Putting It All Together",
+      "start": 937.0,
+      "end": 1370.0
+    },
+    {
+      "title": "Foot Fighting From Bottom Mount",
+      "start": 1370.0,
+      "end": 1722.0
+    },
+    {
+      "title": "The Goal of Foot Fighting: The Long/Short Position",
+      "start": 1722.0,
+      "end": 2120.0
+    },
+    {
+      "title": "Dealing With High Mounts",
+      "start": 2120.0,
+      "end": 2481.0
+    },
+    {
+      "title": "The Problem of Back Exposure When Escaping Mount",
+      "start": 2481.0,
+      "end": 2814.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position Introduction",
+      "start": 2814.0,
+      "end": 3400.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 2",
+      "start": 3400.0,
+      "end": 3649.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 3",
+      "start": 3649.0,
+      "end": 4030.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 4",
+      "start": 4030.0,
+      "end": 4497.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 5",
+      "start": 4497.0,
+      "end": 5050.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 6",
+      "start": 5050.0,
+      "end": 5317.0
+    },
+    {
+      "title": "Elbow Escapes From Side Position 7",
+      "start": 5317.0,
+      "end": 5459.685
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 3.38,
+      "end": 32.86,
+      "text": "Now we've been looking at this idea of mounted elbow escapes in static situations our opponent was mounted on us and we saw if our opponent is naive and exposes his ankles then it's a good thing for us to use ankle based methods of elbow escaping where we track the ankle first and then we go into capture our opponent's knee but always remember your primary goal when you go to elbow escape is to capture the knee of your opponent's leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.07079529695296555,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 32.86,
+      "end": 57.65,
+      "text": "Only when you've captured the knee on one side can you then turn to the other and complete the elbow escape. There's no going from one side to the other until the knee is captured. Most people coach to start with the ankle and progress to the knee. That's fine as long as my opponent's feet are exposed. However, a good opponent will always keep his feet very close together.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06341628086419752,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 57.65,
+      "end": 86.88,
+      "text": "And As A Result Ankle Centered Methods Of Elbow Escape Tend To Be Problematic On Good People That's Why I'm A Big Advocate Of Knee Centered Elbow Escapes In These Situations If You've Got A Static Opponent Who's Mounted On Top Of You It's A Good Thing Just To Go Straight For The Knee And We Saw A Whole Bunch Of Ways Mostly Built Around The Idea Of A Deeper Way Of Looking At The Fundamental Movement Of Escape In Jiu Jitsu The Shrimping Method We've Distinguished Between A Sliding Shrimp And",
+      "source": "SPEECH",
+      "asr_logprob": -0.06455910852713179,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 86.88,
+      "end": 114.14,
+      "text": "A Rising Shrimp And We Saw That Rising Shrimp Method Which Is Half Bridging Half Shrimping Is The Way To Go To Expose Our Opponents Knee Give Us Inside Position Get Inside The Wedge Of His Knee And Elbow Escape Back To Safety Now A Natural Thing To Ask Is Why Are You So Down On Ankle Base Methods Well You Can See When Mateus Was Mounted On Me In A Static Situation And His Feet Were Tight Together It's Very Very Difficult To Capture His Ankle",
+      "source": "SPEECH",
+      "asr_logprob": -0.06826978375058655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 114.14,
+      "end": 144.96,
+      "text": "But There Are Other Situations Where It's Easy To Capture An Ankle We've Looked At Static Situations Where My Opponent Was Mounted On Top Of Me Let's Look Now At Dynamic Situations Where My Opponent Is Progressing Into The Mount From A Side Position My Contention Is This If Your Opponent Is Already Mounted On You And He Knows What He's Doing And He's Hiding His Feet Focus On The Knee Centered Elbow Escapes That I Showed You But If Your Opponent Is In A Dynamic Situation",
+      "source": "SPEECH",
+      "asr_logprob": -0.042675780784338715,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 144.96,
+      "end": 175.2,
+      "text": "Moving On Top Of You Then My Contention Is You Should Focus On Elbow Based Sorry On Ankle Based Methods Let's Have A Look At The Distinction Matthias Is Across My Side From Here Matthias Senses An Opportunity To Slide His Right Knee Into The Mounted Position Right About Here Matthias' Knee Passes A Critical Point The Point Of My Belly Button The Center Line",
+      "source": "SPEECH",
+      "asr_logprob": -0.07821912919900503,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 175.2,
+      "end": 204.99,
+      "text": "As Mateus' knee goes to the centerline, I'm going to turn my body to face the same direction he's moving, and I'm going to split my legs. Let's go back a step. Currently, my two knees are facing towards the ceiling. As Mateus puts his knee towards my centerline and starts to drive across to the mount, I start the action of splitting my legs and facing the same direction that he's facing. Now, as he drives forward into the mount, watch Mateus' right foot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.048021790357904694,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 204.99,
+      "end": 237.46,
+      "text": "It Will Become Exposed To The Splitting Of My Legs And The Triangle And I Capture His Foot Very Easily Now From Here I'm Going To Shrimp And Bring His Knee Off The Floor And As A Result I Can Easily Stump His Knee Between My Legs And Capture The Knee Once We Capture The Knee We Know Now It's Safe To Complete The Elbow Escape Let's Have Look At That Again Matthias Is Across My Side",
+      "source": "SPEECH",
+      "asr_logprob": -0.06528465021954905,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 237.71,
+      "end": 270.51,
+      "text": "He's Interested In Scoring Points He's Past My Guard Obviously And At This Point If He's Able To Get Into The Mounted Position He'll Add Four Points To His Score So As I Feel His Knee Come Across My Stomach As It Passes My Center Line If I Stay Where I Am It's Very Hard For Me To Capture My Opponent's Foot So If I Stay Facing Up Towards The Ceiling And Mateus' Knee Goes Across Look How Difficult It Is For Me To Capture His Foot",
+      "source": "SPEECH",
+      "asr_logprob": -0.08300780917384795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 270.8,
+      "end": 300.4,
+      "text": "However, if, as I feel Matthias move across my centerline, I turn and split my legs, I create a space where as he goes forward into the mount, it's very easy for me to triangle around his foot. And then from here, we shift our hips in the opposite direction to bring his knee off the mat. And as a result, it's very easy to capture his knee. Our great rule of thumb is that once we capture a knee,",
+      "source": "SPEECH",
+      "asr_logprob": -0.08528645887660484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 300.4,
+      "end": 325.2,
+      "text": "There's no reason why we can't go across to the other side and from here lock up our feet and go back to the safety of God. My contention is this. In dynamic situations where people are trying to get mounted on you, usually from a side position, the movement as they move into the mount makes their feet vulnerable to being caught.",
+      "source": "SPEECH",
+      "asr_logprob": -0.057020401012980275,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 325.2,
+      "end": 357.31,
+      "text": "All It Takes Is Some Kind Of Changing In Direction On My Part To Expose Their Foot And Enable Me To Lock A Triangle Around It Once I Capture The Foot You Can Almost Always Capture The Knee This Is A Situation Where I Am A True Believer In Ankle Based Method Of Elbow Escaping Let's Have A Look At It From Another Angle Here Mateus Is Moving His Knee Across My Center Line So I Turn And Split My Legs So That Mateus' Knee Runs Into My Elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.07093473345832488,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 357.31,
+      "end": 388.96,
+      "text": "Now, as he goes across into what he thinks will be the mounted position, it's so easy for me to scissor my legs and mark a triangle. Even though his knee is now on the floor, he's not really mounted because I had the ankle. And it's so easy under these circumstances to put his knee up in the air. Then from here, it's a simple thing for me to stuff the knee between my legs and use that fundamental serpentine action to put my opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.06683168582396933,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 388.96,
+      "end": 419.42,
+      "text": "Back In Guards. This trick of turning with my opponent always exposes my opponent's ankle and it's a fine way for me to get a hold of that ankle and ultimately if I can get to an ankle I can get to a knee. If I can get to a knee then I can go from one side to the other and complete my elbow escape. Now we're starting to change our elbow escapes from static situations where my opponent is",
+      "source": "SPEECH",
+      "asr_logprob": -0.09592013996508386,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 419.42,
+      "end": 447.3,
+      "text": "Mounted On Top Of Me And Just Not Moving That's One Kind Of Problem Now We're Shifting Our Focus To Dynamic Situations Where My Opponent Is Going Into The Mount So He Was Across My Side And He's Working His Way To The Mount Always Remember Your Mounted Escapes Are Going To Fall Into Those Two Categories They're Either Going To Be Static Situations Where Your Opponent Has Already Achieved The Mounted Position And He's Locked On To You And That's One Kind Of Problem Then There's Dynamic Situations Where He's Working His Way Into The Mount",
+      "source": "SPEECH",
+      "asr_logprob": -0.06212500357627869,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 447.3,
+      "end": 480.91,
+      "text": "And There's Different Kinds Of Opportunities To Escape We Just Looked At A Situation Where My Opponent Was On My Right Side And He Worked His Way Into The Mount And We Elbow Escape On The Left Side Now We're Going To Look At A Situation Where He's On The Right Side And We Elbow Escape Opposite Right Side So Mateus Is In The Side Position Once Again I Feel Mateus Taking His Knee Across My Stomach Let's Understand Something",
+      "source": "SPEECH",
+      "asr_logprob": -0.07496843178464908,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 480.91,
+      "end": 510.22,
+      "text": "As Mateus' knee goes onto my centerline and starts driving across, his weight distribution starts to change. Put your knee back on the floor. Currently, 50% of Mateus' weight is on his right knee and 50% is on the left knee. Once his right knee starts to go across my stomach, that starts to change. The further he goes across my stomach, the more the weight starts to go on the right penetrating knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06882642598255821,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 510.22,
+      "end": 538.13,
+      "text": "And The Lighter The Back Knee The Trail Knee Becomes I'm Gonna Learn To Take Advantage Of That As Mateus Moves Across I'm Gonna Flatten Out My Leg Just Like So And As He Starts Coming Across And Most Of The Weight Goes On To The Right Knee The Left Knee Now Becomes Very Very Light And As A Result We Can Easily Lock On To Our Training Partner's Leg Now Mateus Is In A Bit Of A Bind At This Point Because There's Some Back Exposure Here",
+      "source": "SPEECH",
+      "asr_logprob": -0.07592329714785923,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 538.13,
+      "end": 567.28,
+      "text": "Starting To Get This Is Not A Desirable Situation For Him If He's Naive And Stays In A Situation Like This I Can Easily Switch My Legs To Come Around Behind Mateus And Use My Underhook To Expose His Back So It's Very Much In Mateus' Best Interest To Take His Arm Back And Face Me And When That Occurs It's Very Easy For Us To Complete The Elbow Escape And From Here We Can Go Back Into A Fighting Situation Let's Have A Look At That Again",
+      "source": "SPEECH",
+      "asr_logprob": -0.10324182131580104,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 567.79,
+      "end": 593.52,
+      "text": "Mateus is across my right hand side. He's interested in the idea of getting mounted and scoring some extra points. If he does get mounted, he's gonna score four points. That's a good thing for him. Let's understand that Mateus' weight is evenly distributed between his two knees at this point. Neither knee bears more weight than the other. But once his knee starts penetrating across my centerline, things start to change. Most of his weight is now on his right knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08042279689335356,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 593.52,
+      "end": 619.68,
+      "text": "And Because The Left Knee Is Becoming Light It's Very Easy For Me To Put My Elbow Underneath It Straighten Up My Leg And Capture My Training Partner's Leg I Can Go Straight To The Knee Here There's No Need To Capture The Ankle First We're Just Going To Take The Short Route And Go Straight To The Knee Now He's Mounted On My With His Right Knee But The Left Knee Is Not And As A Result It's Very Easy For Me To Capture His Leg At The Knee Like So",
+      "source": "SPEECH",
+      "asr_logprob": -0.07649456884550011,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 619.68,
+      "end": 645.36,
+      "text": "As he tries to reclaim the safety position by moving back and away, otherwise I'll take his back in the situation. It's very easy for me now to bring everything inside and from here we're in a position to start our countering attack. We're learning to take advantage of a change in weight distribution. Always remember that whenever a human being goes to move there's going to be a change in weight distribution. This is true whether on the standing position or down on the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07496843178464908,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 645.62,
+      "end": 674.16,
+      "text": "Learn to take advantage of changing weight distributions as your opponents move around you in pins. This is one of the quintessential examples of this. As my opponent employs his right knee to drive forward, all the weight goes on the right knee. The lighter his left knee becomes, the easier it becomes to elbow escape on that side. Learn to take advantage of this, and you'll find you'll hit many easy elbow escapes as your opponent dynamically transitions into the mounted position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030843098162828635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 677.23,
+      "end": 705.15,
+      "text": "Now we're looking at the idea of dynamic situations where our opponent is moving into the mounted position so unlike the static situations that we began with now he's across my side and he's moving into the mounted position always note there are several different ways in which my opponent can move into the mounted position at fundamental level there are two main ways there are knee drive methods when my opponent drives his knee across my centerline usually along the line of the belt and",
+      "source": "SPEECH",
+      "asr_logprob": -0.06104052271489259,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 705.15,
+      "end": 733.92,
+      "text": "There Are Also Step Over Methods Let's Have A Look At The Two Just Lie Down With This Okay Knee Drive Methods Are Usually Done Out Of Some Kind Of Crossface Position Just Like So And The Idea Is I Take My Knee And I Start To Drive Across My Training Partner's Beltline And As A Result From Here We Can Quickly Turn This Into The Mounted Position Okay This Stands In Contrast",
+      "source": "SPEECH",
+      "asr_logprob": -0.13344839735086575,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 733.92,
+      "end": 761.7,
+      "text": "Step Over Methods Where Typically We Bring Our Arms Through And We Sit Through Next To Our Training Partner Like So From The Sit Through Position We Elevate Our Hips Catch Our Training Partner's Far Leg And We Take Our Foot And We Step Our Foot Over Our Training Partner's Hip And Then From This Position I Drive My Knee To The Mat We Hook Into Our Training Partner's Hips And From Here We Find Ourselves In The Mounted Position So These Are The Two",
+      "source": "SPEECH",
+      "asr_logprob": -0.08740234654396772,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 761.7,
+      "end": 793.1,
+      "text": "Most Commonly Seen Methods Of Mounting An Opponent In Introductory Jiu Jitsu And It's Very Important That We Have Effective Elbow Escapes Against Both Of Them We've Seen How To Stop A Knee Drive Method What About The Step Over Method What Do We Do Now? Okay Mateus Is Across My Side And He Takes His Arm Here His Second Hand Comes In Here And I Feel Him Begin To Make The Step Over Let's Understand Something As Mateus Steps Over His Weight Distribution Starts To Change",
+      "source": "SPEECH",
+      "asr_logprob": -0.1122606981981982,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 793.1,
+      "end": 822.46,
+      "text": "As his right foot slaps the mat, foot lands first, step up, you're good. As the foot touches the mat on this side, he's going to have to put his knee down on the floor. You can see what's happening. This leg here will become light as the other leg becomes heavy. Currently, most of the weight is on this leg. It has to be because his center of gravity is over that leg. But as Mateus' hips move forward,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09824810530802217,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 822.46,
+      "end": 851.39,
+      "text": "This Leg Will Become Light And It Becomes Very Easy For Me To Reach Across And Capture My Training Partner's Ankle Just Like So Now From Here We've Got A Hold Of The Ankle Ultimately The Knee As He Turns In To Face Me Now We Start Framing In The Usual Fashion Our Knees Come In And As A Result We're In Perfect Position To Start Going On The Attack Let's Have A Look At That Again From The Situation Where Mateus Is On Top Kind Of Side Position And He Sits Through",
+      "source": "SPEECH",
+      "asr_logprob": -0.10779816732494109,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 851.39,
+      "end": 879.65,
+      "text": "Once he takes a sit-through position like this, it's pretty clear what his intention is. He wants to get into the mounted position. As he steps across, I hear his foot land on the far side. Now I know his knee is starting to drive towards the mat. I bring my knee close to his ankle, just like so. And now it's very easy for me to reach over the top and capture my training partner's ankle and then the knee. Now if Mateus was naive and just stayed in this position, there's no reason why I can't start moving around towards his back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07465978092964619,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 879.65,
+      "end": 908.69,
+      "text": "So It's Very Much In His Interest To Move His Head Back And Away From Me And Start To Recover Position And That's Going To Make It Very Easy For Me To Complete My Elbow Escape And Now We Can Go To Work Let's Have A Look At One More Time Matthias Is In The Side Position And He Elects To Sit Through That Should Warn Me That He's Interested In A Step Over Method Of Mounting As He Goes Into The Mounted Position I Feel His Weight Distribution Starting To Change Look How My Knee Penetrates Underneath The Ankle",
+      "source": "SPEECH",
+      "asr_logprob": -0.061653644467393555,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 908.69,
+      "end": 936.59,
+      "text": "That's going to make it easy for me to go across and capture, then the knee follows. Now Matthias has to face me, otherwise there's a lot of back exposure there. And now we start the action of coming up without elbow escape. This is another great way for us to take a dynamic situation where my opponent's moving into the mounted position, take advantage of changing weight distribution, capture our opponent's legs, and successfully complete the elbow escape.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10330784304979,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 940.62,
+      "end": 969.73,
+      "text": "Now we've been looking at getting out of the mounted position and we've seen a ton of details to get this to work against resistance let's start putting things all together so that we can take all these myriad details we've been looking at and putting them into a narrative that you can follow a little more easily okay the big picture is this in all of our escapes that I'm going to be coaching through this video series the big picture is simple the whole idea of a pin is based around the idea of wedges around your hips and head",
+      "source": "SPEECH",
+      "asr_logprob": -0.040873580425977704,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 969.73,
+      "end": 997.36,
+      "text": "Which Are Reinforced By Your Opponent's Body Weight Our Task Is To Start Moving His Body Weight So That We Can Weaken The Positioning Of The Wedges And Then Get Inside The Wedges That'S Always Our Goal Once We Get More Of Our Body Inside His Wedges Than He Has Inside Of Ours Then We Can Start Fruitfully Getting Positive Escapes Where I Can Put Them Back In A Full Guard And Start Going Into Offense From Bottom Position That'S Always Our Big Picture",
+      "source": "SPEECH",
+      "asr_logprob": -0.051087623462080956,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 997.36,
+      "end": 1025.82,
+      "text": "Now we're looking first at the mounted position, one of the toughest positions to get out of. We've seen that there's basically two main situations in which we find ourselves. There are static situations where our opponent gets mounted on us and he's just stuck like a clam on top of us and you've got to get him off. There's also dynamic situations where your opponent is maneuvering his way into the mount and we can take advantage of his movements to put him back in guard. The general rule of thumb is this. If your opponent has any skills,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06623641148857448,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1025.82,
+      "end": 1055.38,
+      "text": "And He's In A Static Mountain Situation He's Not Going To Give You His Feet For Free So I Generally Recommend Knee Centered Elbow Escapes These Involve A Particular Kind Of Body Motion Which We're Referring To As A Rising Shrimp Where It Begins With A Bridge And I Invert My Knee Down To The Floor I Form A Frame With A Primary And A Secondary Hand And I Use Either My Hand Or My Elbow To Put His Knee My Knee Sorry Inside His",
+      "source": "SPEECH",
+      "asr_logprob": -0.06257102516564456,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1055.38,
+      "end": 1085.54,
+      "text": "And Start The Action Of Trapping His Knee We've Seen That Every Elbow Escape From The Mounted Position Involves The Trapping Of My Opponent's Knee On One Side Of His Body Only When I've Trapped A Knee Can I Successfully Turn To The Other Side And Complete The Elbow Escape In Dynamic Situations Where My Opponent Is Maneuvering His Way Into The Mount I Generally Favor Trapping My Opponent's Ankle First In These Situations We Get To An Ankle We Lock A Triangle Around It We Take His Knee Off The Mat",
+      "source": "SPEECH",
+      "asr_logprob": -0.04706101211172248,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1085.54,
+      "end": 1113.58,
+      "text": "And Capture The Knee So It's A Two Stage Method Ankle First Knee Second Then From There We Complete The Elbow Escape In The Regular Fashion So We've Got Essentially Knee Centered Methods And Ankle Centered Methods One In A Dynamic Situation One In A Static Situation Let's Quickly Run You Through Some Examples Now In Order To Illustrate The General Principles We've Been Looking At So We've Got Matthias Who's Across My Side",
+      "source": "SPEECH",
+      "asr_logprob": -0.12679036163414517,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1113.58,
+      "end": 1140.94,
+      "text": "And From Here As We're Grappling Down On The Floor I Feel Him Starting To Bring His Knee Across My Stomach From Here I Start The Action Of Turning Away As Mateus Works His Way Into The Mounted Position I Block His Knee With My Elbow Lock Up And I've Trapped An Ankle Our Whole Goal Is To Trap A Knee However So From Here We Force His Knee Inside Our Legs Then From That Position I Can Start The Action Of Turning And Facing My Opponent Now He's Back In A Guard Position Alternatively",
+      "source": "SPEECH",
+      "asr_logprob": -0.09593484828532753,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1140.94,
+      "end": 1167.66,
+      "text": "If Matthias is on top and he's got his elbow across and I see him sitting through in the situation as he steps his foot across my body his body weight starts to change in weight distribution as he comes over to the mounted position I capture his ankle on this side and then from here we're back in a situation where we can easily get our mounted elbow skate working then we switch to static situations where Matthias has actually achieved the mounted position",
+      "source": "SPEECH",
+      "asr_logprob": -0.10425347131159571,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1167.66,
+      "end": 1197.26,
+      "text": "If Matthias is naive and has no real skills, and his feet are far apart, there's no reason why we can't just start going and trapping an ankle. Just like so. We go to the ankle first, then we capture the knee, and then we come back in the opposite direction to actually physically put this man back in guard. Now, if Matthias is perhaps a little naive, but not too bad, and his ankles are relatively close together, in these situations I might go hunting for an ankle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08104555838018934,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1197.26,
+      "end": 1221.22,
+      "text": "I might use my feet to separate my training partner's ankles apart, and as a result we can use those ankle-based methods to trap an ankle, elevate it, finish on the knee, move from this position, start putting our training partner back in guard again. But really, realistically, if you're finding someone who's worth their salt, they're not going to offer you any feet for free. They're going to be locked in very, very tight.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09366776535385533,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1221.22,
+      "end": 1251.15,
+      "text": "And so my favorite method of working in these situations is to form a two-armed frame where we have a secondary arm and a primary arm the elbow of the primary goes inside the knee the elbow of the secondary goes outside the hip we never let the elbow start drifting towards the center line always want the elbow of the secondary outside the hip elbow of the primary goes inside the knee those are always our elbow positions now if my opponent locks onto me see for example with a headlock in like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.08041350678964095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1251.15,
+      "end": 1282.64,
+      "text": "We Start That Action Of Shrimping By Bridging Up On Our Side And Then From Here I Shrimp My Hips Out As My Knee Inverts We Can Use Any Manner Of Mechanical Tricks To Bring Our Knee Inside His Knee Like So Now As He Puts Weight Down On Us In Situations Like This It's Not A Difficult Thing For Us Start Completing An Elbow Escape And Putting Him Back In Guard In This Way We Have A Program For The Mounted Position",
+      "source": "SPEECH",
+      "asr_logprob": -0.05431189756983748,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1282.64,
+      "end": 1306.19,
+      "text": "Based Around Elbow Escaping Of Course I Always Recommend Backing It Up With Bridging Escapes As Well Bridging Escapes Even Though They Don't Have A Particularly Impressive Success Rate In International Competition Are Important In A Beginner's Class For Several Reasons First They Work Very Well On People Who Aren't Very Skilled With Their Weight Distribution And A Lot Of People In Beginner's Class Aren't",
+      "source": "SPEECH",
+      "asr_logprob": -0.05921519763598388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1306.19,
+      "end": 1335.02,
+      "text": "Secondly, as you get better and better opponents who are skilled with their weight distribution you can move your opponent's body weight and force them to base out and as a result you can start hitting good elbow skates so if we have a talented opponent on top of us and we've successfully trapped an arm in just like so I will physically go to bridge and move and I see my opponent pushing out with his legs for base and now from here it's an easy thing for me to start bringing my knees inside my training partner's legs and from here",
+      "source": "SPEECH",
+      "asr_logprob": -0.08124999986453489,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1335.02,
+      "end": 1364.21,
+      "text": "Not a difficult thing for us to start finishing our elbow escapes in the usual fashion and so the true value as you get more and more expertise in the sport of Jiu-Tzu of the bridging escapes tends to be more as a setup a means of moving my opponent's body weight so that we can enter into our elbow escapes but the combination of those two bridging escapes and the elbow escape with the special emphasis on elbow escapes is going to be your best bet",
+      "source": "SPEECH",
+      "asr_logprob": -0.10131579214020779,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1364.21,
+      "end": 1393.12,
+      "text": "For Developing Cast Iron Defense To The Mounted Position And Getting You Out Of That Position And Back On The Attack Let's Go Over Some Additional Material Now On Problems Associated With Escaping From Mounted Position I'm Actually Joined By My Good Friend Sean Williams For This We Toured A Beginner's Class Together Back In 1999-2000 And The Old Gang Is Getting Together Again For B2D Fanatics",
+      "source": "SPEECH",
+      "asr_logprob": -0.16896802238946737,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1393.12,
+      "end": 1410.86,
+      "text": "One Of The Big Problems Associated With Escaping From Mounted Position Is The Use Of Your Training Partner's Feet A Big Part Of Your Opponent's Connection To Your Body Is Through The Use Of His Feet Because It's His Feet Which Lock The Wedges Around Your Hips",
+      "source": "SPEECH",
+      "asr_logprob": -0.09579613308111827,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1410.86,
+      "end": 1440.99,
+      "text": "If We Can Fight Our Opponent's Feet Successfully That's Going To Greatly Facilitate Our Escape From Mounted Position Let's Look First At What The Problems Are There's Different Ways This Problem Can Be Expressed Sean Williams Is Mounted On Top Of Me His Feet Can Work In Various Kinds Of Ways To Solidify The Wedges Of His Knees Around My Hips Some People Will Have Their Feet Close Together Some People Will Go The Extra Distance And Actually Cross Their Feet And Some People Will Grapevine Their Feet Into Your Legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.07101690317275094,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1440.99,
+      "end": 1468.43,
+      "text": "Whenever This Occurs This Can Complicate Your Escape From The Mounted Position Grapevines For Example Can Complicate Your Attempts To Bridge Your Way Up Even If I Trap Sean Williams Arm And Lock It In When He's Grapevined In Sufficiently Strongly When I Go To Bridge He's Connected Into My Legs And As A Result My Bridge Gets Subverted Okay This Can Be A Real Problem When Sean Williams Goes To Lock His Feet Tight Together",
+      "source": "SPEECH",
+      "asr_logprob": -0.07365535077853845,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1468.43,
+      "end": 1493.94,
+      "text": "This becomes a big problem whenever we go into elbow escapes. It's very difficult for me now to access my training partner's feet and get traditional elbow escapes to work. It can even be difficult to bring my knee inside, the form of elbow escape that we favor. And so learning to fight your opponent's feet is a big, big part of getting out of the mounted position. We're going to look first at the idea of great lines. This is a very common problem that many people run into problems with.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07596726020177205,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1493.94,
+      "end": 1521.5,
+      "text": "The Feet Lock In And They Hook Into Our Angles Like So And This Strongly Negates My Opponents My Ability To Bridge Effectively From Bottom Position So What Should We Do Whenever We're In A Tight Grapevine Your Opponent Will Want To Flare And Hook His Feet In To Maximize His Grip Upon Your Legs Understand That As Long As He Does So It's Very Difficult For Me Just To Kick Out In Straight Lines What We Need To Do Is To Turn Our Toes In The Same Direction His Toes Are Pointing",
+      "source": "SPEECH",
+      "asr_logprob": -0.07388771300093602,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1521.5,
+      "end": 1549.5,
+      "text": "If There's A Discrepancy In Angle Long And Tight Short It's Difficult For Me Just To Get Away It Feels Like He's Hooked In Those Sticks Are Very Sticky So What We Want To Do Is Turn Our Feet So The Toes Point In The Same Direction And Extend Out To The Side And That Will Easily Get Our Foot Out On One Side Of The Body Once We Escape One Side We Take The Second Foot We Stand On Top Of The Heel And We Easily Extract",
+      "source": "SPEECH",
+      "asr_logprob": -0.10600630897994436,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1549.5,
+      "end": 1578.67,
+      "text": "Now We Place Our Feet In The Inside Position Okay When We Get The Inside Position We Put A Foot Down Straight So When Sean Tries To Reattach The Grape Vines My Feet Are No Longer Available Remember In Order To Get Grape Vines In His Feet Have To Go Inside Mine As A Result He's Now Hooked In Successfully But When We Turn Out To An Angle And Extend Out To The Side We Brush Easily Away From His Grape Vines We Pommel Our Foot On Top Of His Heel",
+      "source": "SPEECH",
+      "asr_logprob": -0.05435075353959511,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1578.67,
+      "end": 1601.54,
+      "text": "Pressure Down And Escape Now We Take The Inside Position Our Feet Are Inside His And We Have An Extended Leg So When He Tries To Hook In A Second Time It's Very Difficult Indeed And Now We Can Go Into Our Various Forms Of Escape So This Is One Simple Way To Deal With The Problem Of Grape Vines When We See Someone Who Has Locked Their Feet Tight In Here Now It's A Different Kind Of Problem",
+      "source": "SPEECH",
+      "asr_logprob": -0.08331947932217984,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1601.54,
+      "end": 1629.23,
+      "text": "Now we need to untangle their feet. So how are we going to do this? We're going to take our foot and place the heel of our foot on top of our training partner's heel. We're going to push out and away to the side and unlock the feet. Now there's a danger he's simply going to bring his feet back in and re-lock them. We don't want that. We're going to have to repeat the same work twice. So when we see our opponent locks his feet tight, we take our feet and find his and press them apart like so. Once we get that pressure apart,",
+      "source": "SPEECH",
+      "asr_logprob": -0.08012354651162791,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1629.23,
+      "end": 1657.38,
+      "text": "We now take our leg and extend the leg straight between his legs so when he tries to bring his feet back together it's a difficult thing and now from here we'll be able to find our knee inside our opponent's knee if my opponent has locked his feet all the way underneath me like so the onus is on us to put hands on the hips and shimmy past his feet like so and then we repeat the process clearing our training partner's legs out of the way and going back to a position where",
+      "source": "SPEECH",
+      "asr_logprob": -0.07496995328424069,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1657.38,
+      "end": 1684.78,
+      "text": "Our Leg Is Flat Along The Floor The Other Foot Is Up Close To Our Buttocks So When He Tries To Re-Lock His Feet Underneath Us It's Difficult The Only Way He Can Lock Feet When My Two Knees Are Off The Mat And My Heels Are Away From My Buttocks So The Onus Is On Us Once We've Found Our Journey Putnam's Feet And Separated Them To Get Knee Down To The Floor And Foot Close To The Buttocks Now When He Tries Either To Grapevine Or",
+      "source": "SPEECH",
+      "asr_logprob": -0.10182510479157712,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1684.78,
+      "end": 1716.02,
+      "text": "To Hook His Feet Together It's Impossible Remember Grapevining Requires That My Two Soles Of My Feet Be On The Floor And That My Two Knees Be Relatively Bent Once We Separate And We Go To This Position Here One Extended Leg And One Foot Flat On The Floor With The Heel Very Close To The Buttocks It Becomes Impossible For Him Either To Cross His Feet Or To Grapevine My Legs And Now We Can Start Going Into Our",
+      "source": "SPEECH",
+      "asr_logprob": -0.0781250031827723,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1716.05,
+      "end": 1750.03,
+      "text": "Characteristic Escapes From This Position Now We Just Looked At The Basic Concept Of Foot Fighting From The Bottom Of The Mounted Position Let's Go Further Now And Start Talking About The Goal Of Foot Fighting One Thing We Always Want To Avoid In Jiu Jitsu Is Getting Into Fights Without A Purpose Every Time You Get Into Some Kind Of Physical Confrontation There Has To Be A Guiding Purpose A Goal Towards Which You Are Fighting Otherwise It Just Turns Into A Meaningless Dogfight With No Sense Of Direction",
+      "source": "SPEECH",
+      "asr_logprob": -0.08387784341519529,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1750.03,
+      "end": 1778.19,
+      "text": "Whenever We're Engaged In A Foot Fight From The Bottom Of The Mounted Position We Have A Definite Sense Of Purpose Of Goal And That Is The So-Called Long Short Position What Is This? My Opponent's Mounted We Know That A Big Part Of His Connection To Me Overall From The Mounted Position Is Going To Be Through His Feet And He Has The Choice Of Grape Vines Which Is Typically Used Against Bridging Or His Feet Together Locked Or Just Touching",
+      "source": "SPEECH",
+      "asr_logprob": -0.09546130838848296,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1778.19,
+      "end": 1807.95,
+      "text": "Which Is Typically A Defense Against Elbow Escape Variations Whenever Someone Goes For Either Of These Options We Want To Use Our Foot Fighting As A Method Of Preventing Him From Connecting To Us In This Fashion It's Going To Greatly Facilitate Our Escape From Mounted Position Now If I Fight My Opponent's Feet If I Fight My Opponent's Feet And Get Them Apart In This Sense I Don't Want To Have Situations Where He Just Relogs Them And We End Up Right Back Where We Were If He Has Grapebinds On Me",
+      "source": "SPEECH",
+      "asr_logprob": -0.10346638680506154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1807.95,
+      "end": 1835.62,
+      "text": "And I Turn Out Of A Grapevine I Don't Want Him Just Grapebinding Me A Second Time This Is Not What We're Looking For So Ultimately What We're Going To Look For Is A Very Interesting Position Very Simple Position But An Important One And This Is The Long Short Position Where One Of My Legs Goes Long And Turns Outwards And One Of My Legs Goes Short And The Foot Comes All The Way Up To The Buttocks Like So So My Heel Is Up To My Bow Now When My Opponent Goes For Any Kind Of Hold With His Feet",
+      "source": "SPEECH",
+      "asr_logprob": -0.09375000112697858,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1835.62,
+      "end": 1865.6,
+      "text": "Whether It Be Great Lines Or Locked Feet It's Very Very Difficult And At The Same Time It Greatly Facilitates My Ability To Bring Legs Along The Mat To Start To Generate Escapes If I Do Decide To Switch To A Bridge Let's Say For Example I Track An Arm Then I Can Go Quickly Enough From This Position Into A Bridge That He Won't Have Time To Hook In And Make His Great Lines And Stop The Bridge So Always When We're Engaged In A Foot Fight Our Goal And Purpose Is Very Simple And Very Direct",
+      "source": "SPEECH",
+      "asr_logprob": -0.097207995162147,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1865.6,
+      "end": 1894.72,
+      "text": "First We've Got To Get Rid Of The Connection Of His Feet If It's Grapebinds It's Done By Turning Pommeling And Going To This Position The Long Short Position If My Opponent Hooks In Then We Have To Find His Feet With Our Feet That Takes Some Degree Of Dexterity On Your Part Nothing Crazy But Some And Then From Here We Push Them Apart We Get Our Foot On The Inside We Go Back To The Long Short Position",
+      "source": "SPEECH",
+      "asr_logprob": -0.07078598244021637,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1894.72,
+      "end": 1923.54,
+      "text": "Now When He Tries To Re-Cross His Feet It's Impossible When He Tries To Switch To Grape Vines It's Impossible And Then Once Again From Here We Have Great Ability To Go Into The Various Forms Of Escape From Mounted Position So Let's Understand This Very Clearly When Someone Gets Mounted On Us A Big Part Of Their Ability To Connect Successfully To Us Is Through Their Feet The Two Main Options Will Be Grape Vining And Locking The Feet In Like So",
+      "source": "SPEECH",
+      "asr_logprob": -0.08600983568639667,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1923.86,
+      "end": 1954.54,
+      "text": "We Need To Be Able To First Untangle Their Feet If It's Grape Vines It's Typically Done By A Turn Out Followed By A Pommel And Then We Go Long Short When My Opponent Tries To Re-Go Back Into My Legs It's Impossible Okay And From Here A Relatively Simple Thing For Us To Go Into Our Various Escapes If My Opponent Begins With Crossed Feet It's Important I Be Able To Find His Heels Here Sean Williams Has A Particular Lock Of His Feet",
+      "source": "SPEECH",
+      "asr_logprob": -0.10373641615328581,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1954.54,
+      "end": 1982.1,
+      "text": "You Can See That My Right Foot Is Having A Hard Time Finding His Heel That Tells Me The Left Foot Will Be The Appropriate One Okay You Have To Do Some Experimenting There With Your Feet To Find The Correct Side To Push Now We Get Our Foot Inside We Go Back Down And We Find Ourselves Back In That Long Short Position When He Tries To Relock His Feet It'S Very Very Difficult And Really Simple For Us Now To Go Into Our Elbow Escape",
+      "source": "SPEECH",
+      "asr_logprob": -0.076554843461981,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1982.1,
+      "end": 2011.73,
+      "text": "I'm going to do the same thing, but with a change in angle so you can see our feet more clearly. Now, as Sean Williams locks his feet in here, we need to be able to uncross those feet. If I try my right foot, I physically cannot see his feet right now, so I have to do this by feel. I take my foot and I find I'm having a hard time with my right foot. So I switch and left foot finds his heel very, very easily. And as a result, he can quickly pass our foot to the inside position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11289062288900216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2011.73,
+      "end": 2041.5,
+      "text": "I Go Long Leg Short Leg He Tries To Thread His Legs Back In And Make Control Very Very Difficult Indeed You Have These Synthes For Us Now To Start Brushing Through And Going Into Our Various Elbow Escape So Once Again You Will See That Whenever You're Upon Across The Seat You Will Have A Top Heel And A Bottom Heel Our Goal Is To Find The Top Heel I Can't Physically See It With My Eyes So I Must Feel It With My Feet There Has To Be A Certain Sense Of Feeling On Your Part Here",
+      "source": "SPEECH",
+      "asr_logprob": -0.2654937004842678,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2041.5,
+      "end": 2071.47,
+      "text": "Here My Right Foot Is Not Cutting When I approach Nothing Is Happening So I Go Across The Other Side And Find That My Left Foot Goes Against His Left Foot Okay If Sean Switches With Grip With His Feet Now My Right Foot Must Find His Right Foot And I Will Be Able To Separate Quite Easily Okay We Cannot Go Across Here I Feel For The Foot It's Left On Left That's What We're Looking For Left On Left Breaks The Grip Switch Feet Sean",
+      "source": "SPEECH",
+      "asr_logprob": -0.13470873352393364,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2071.54,
+      "end": 2099.7,
+      "text": "From Here Left On Right Doesn't Work So We Have To Go Right On Right And Then From Here You Can Quickly Get Back Inside Hit The Elbow See We're Looking For Seen In This Way You Can See That It's A Fairly Simple Business To Separate Your Training Partners Feet To Win A Foot Fight Not Just By Untangling His Feet But By Untangling His Feet And Then Getting To A Position",
+      "source": "SPEECH",
+      "asr_logprob": -0.11301491570404985,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2099.7,
+      "end": 2133.47,
+      "text": "The Long Leg Short Leg Where He Can't Re-Untangle Back Into You In This Way You Win A Battle You Have A Sense Of Direction You Know What Victory Looks Like Untangling His Feet And Getting To This Long Leg Short Leg Position Where He Can't Simply Repeat The Same Process And Hold The Mount For Long Periods Of Time Now Another Common Problem Associated With Escaping From The Mounted Position Is The Problem Of Distance Very Often When You Have A Skilled Opponent On Top",
+      "source": "SPEECH",
+      "asr_logprob": -0.11956845465160551,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2133.47,
+      "end": 2161.71,
+      "text": "He'll be looking to go from a situation where he's wedged in position over your hips to one where he comes to what is often described as a high mount, where his wedges start coming up towards your diaphragm and chest. This is often a prelude to strangleholds and armlock attacks and it also creates some pretty obvious problems when we go through our standard escapes from mount in position. Let's have a look at the problem itself and then start looking at some solutions.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11362932843737084,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2161.71,
+      "end": 2189.94,
+      "text": "Sean William has had a good job getting to the mounted position and you'll notice that normally when these things start off it's kind of hip to hip, his hips are over my hips but very often you'll have an opponent who walks his knees up towards your armpits okay and this creates new problems first it's much easier for Sean to access my neck and go into strangle holds secondly it's very easy for him to make a turn around my shoulder line and start threatening arm locks from this position",
+      "source": "SPEECH",
+      "asr_logprob": -0.12569616336633663,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2189.94,
+      "end": 2218.59,
+      "text": "And then a bad situation just gets worse and worse. Not only is it bad in terms of his offense, it's also terrible news for me as someone interested in getting out of this position because now I find it enormously difficult to access his feet to get any kind of elbow escape action done. Interestingly, the higher Sean comes up on me, the less effective my bridges become because bridging is contingent upon the idea of my hips being underneath my opponent's hips. Now...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1281411033315757,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2218.59,
+      "end": 2247.33,
+      "text": "When I go to bridge, he's so high up on me, he barely feels my bridge. Okay, so it's very, very destructive, not only in terms of his ability to attack me, but my ability to defend myself and get out of here. So it's very much in our interest to keep our opponent down the body. Let's have a look at how we can stop someone from getting up into a plane mount. One of the first things we always want to get into a habit of is getting a frame across our training partner's body like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10937500199110343,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2247.33,
+      "end": 2276.02,
+      "text": "When We Lock Up Our Hands Here We've Got A Bar When Sean Williams Tries To Come Up The Body Down That's A Very Difficult Thing And That Will Stop Him In His Tracks So It's A Good General Habit When Someone Gets Into The Mounted Position Take One Of Our Hands Give A Small Bump And Get Our Hand Across If We Don't Give A Bump It Can Be Quite Difficult To Get A Hand Across When He's Powering Down With His Hips And You Feel Like I Can Never Get My Hand Inside So Very Often Here It's A Good Idea Just To Give A Quick Bump",
+      "source": "SPEECH",
+      "asr_logprob": -0.07842547750243774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2276.02,
+      "end": 2302.21,
+      "text": "And The Hand Goes Through Quite Easily Okay Now Once We've Got That Forearm Across And Our Hands Locked When Sean Williams Tries To Come Forward Up Into A High Mount There's A Lot Of Resistance Okay It's More Or Less Impossible And From Here We Can Start To Control The Distance And Go Into The Various Forms Of Escape That We Favor Now An Obvious Question Is Okay Well Wait About What If I'm A Day Late And A Dollar Short And The Guy Does Get To The High Mount",
+      "source": "SPEECH",
+      "asr_logprob": -0.1745793249171514,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2302.21,
+      "end": 2331.28,
+      "text": "How Do I Recover From Here Okay Well First Of All Notice That Bridging Is Pretty Much Ineffective At This Point Because He's So Far Over Your Hands So To Bring His Hands Back Down To The Man We Need To Put A Knee In The Center Of His Spine And Bring Him Forward Like So Now I Put The Forearm Across And I Lock My Hands In We Are Now Going To Engage In Shoulder Walking Even If My Opponent Has His Feet Locked Underneath My Body Here We Are Going To Walk Backwards On Our Shoulders",
+      "source": "SPEECH",
+      "asr_logprob": -0.11691337889223768,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2331.95,
+      "end": 2359.49,
+      "text": "And Shimmy Down The Man And Put Him Back In A Position Where We Can Go To Work Once We Get Into A Conventional Situation Where His Hits Are Over Our Hips Now We Go For Our Conventional Escapes All The Same Escapes That We Saw Before Will Now Work As We Saw The Conventional Escapes That We Saw Will Be Very Problematic The Moment Your Opponent's Hips Go From Above Your Hips To Above",
+      "source": "SPEECH",
+      "asr_logprob": -0.09215389752900728,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2359.49,
+      "end": 2390.11,
+      "text": "Your Sternum And Chest Now It's A Serious Problem It's Going To Be Very Difficult For Me To Hit Bridging Escapes And Even More Difficult To Hit Elbow Escapes You Can See I Can't Even Form Effective Frames Here I Can't Even Get My Elbow Inside His Knee This Is A Serious Problem That's Why We Put The Hand Across Coming Down Tight Now Sure And We Start Walking Backwards On Our Shoulders Kind Of A Shimmying Sidewinder Like Motion I'm Just Going To Do That Motion One Time Solo So You Can See What It Looks Like",
+      "source": "SPEECH",
+      "asr_logprob": -0.08880615065572783,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2390.11,
+      "end": 2417.3,
+      "text": "It Looks Like I'm Trimping But Really I'm Not What's Involved Here Is A Frame I Lift My Hips And I Sidewise From One Shoulder To The Other It Is Not A Movement Of My Hips So Much As It's A Movement Of My Shoulders The Power Of The Move Actually Doesn't Come From The Shoulders It Comes From Your Hips Being Off The Floor So That Your Legs Are Pushing You Now",
+      "source": "SPEECH",
+      "asr_logprob": -0.10299059171830455,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2417.3,
+      "end": 2442.13,
+      "text": "The Friction With The Mat Prevents My Body From Moving Here But When I Take A Shoulder Off The Floor And Move The Friction Is Gone And As A Result We Move And We Put The Guy Back Down Our Body But Let's Have A Look At This Again Sean Williams Is Mounted He Does A Good Job Of Coming Up High First Things First We Bring The Hand Across Second Thing We Lock It In Place Hands Down On The Floor Now Sean",
+      "source": "SPEECH",
+      "asr_logprob": -0.11184210667484686,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2442.13,
+      "end": 2478.72,
+      "text": "Sean Takes A Strong Mounted Position And We Are Going To Now Take Our Hips Off The Mat And We're Going To Walk Shoulder To Shoulder Until We Can Shimmy Down To A Position Where He's Locked Back In A More Conventional Mount Now From Here We Know What To Do So He Picks The Cross Face Locks In A Tight Mounted Position We Start Without A Single Shoulder Bridge And Then End Up Back In The Safety Of Guard Position This Is An Easy Way To Deal With That Very Common Problem",
+      "source": "SPEECH",
+      "asr_logprob": -0.12105724006612724,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2478.72,
+      "end": 2512.22,
+      "text": "Of A High Mounted Position Now We're Starting To Go Through Some Troubleshooting For Your Escapes From Bottom Mounted Position One Of The Greatest Sources Of Trouble In Escaping From The Mounted Position Is The Problem Of Back Exposure Always Remember That The Link Between Mounted Position And Rear Mounted Position Is A Very Close One If I Turn Or Over Rotate To A Degree Where My Elbow Passes My Training Partner's Center Line",
+      "source": "SPEECH",
+      "asr_logprob": -0.10451211666270178,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2512.22,
+      "end": 2539.97,
+      "text": "You can run into a lot of problems when you're trying to escape from mount by exposing your bat to your opponent and making a bad situation much worse. Let's have a look first at what the problem is and then look at ways to make sure that it doesn't occur in your case. So, Sean Williams is mounted on me. Let's use, I'm going to escape in this direction to my left, so let's use my right elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10114247664328545,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2539.97,
+      "end": 2570.85,
+      "text": "As The Yardstick Of How Much Back Exposure I Generate When I Go To Escape How Many Times Have You Been Watching A Mixed Martial Arts Match Someone Will Get In A Mounted Position And The Guy On Bottom Will Panic Turn And Start To Expose His Back To His Opponent It's Very Prevalent In Mixed Martial Arts Because Of The Danger Of Punches It's Less Prevalent In The Sport Of Jiu Jitsu Because We Don't Have To Deal With Punches But It's Still There The Problem Occurs",
+      "source": "SPEECH",
+      "asr_logprob": -0.0749040573443237,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2570.85,
+      "end": 2600.05,
+      "text": "When My Elbow Starts To Pass Sean Williams' Centerline Okay, Let's Use Sean Williams' Centerline As The Yardstick When My Elbow Passes That Centerline You Are Now In The Realm Of Back Exposure Your Opponent Can Help That Process By Shucking Your Elbow By And Making Things Even Worse By The Time Your Right Elbow Goes In Line With Your Opponent's Right Hip Or Vice Versa Left Elbow To Left Hip You Have Now Exposed Your Back To Your Opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.09102299493157638,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2600.05,
+      "end": 2629.07,
+      "text": "And You Have Turned A Bad Situation Into A Crisis Situation It's A Crisis For Two Reasons First There's A Tremendous Exposure Of My Arm To Arm Lock Attacks Shawn Williams Rotates Around My Shoulder Room It's Only A Matter Of Time Now Until He Steps Into Jujukitami Or Any Other Form Of Arm Lock Attack You Think Even Worse Once My Elbow Goes In This Direction He Can Start To Access My Collars And From Here The Strangles Come On Very Very Quickly And Deep",
+      "source": "SPEECH",
+      "asr_logprob": -0.16306818371469325,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2629.07,
+      "end": 2658.98,
+      "text": "This Is A Serious Serious Problem The Mounted Position Is Bad Enough As It Is You Don't Want To Make It Any Worse By Exposing Your Back Now How Can We Use This Knowledge Of The Relationship Between Our Elbow And Our Training Partner's Centerline And Hip To Safeguard This Well You Probably Guessed Already Our Whole Goal Is To Ensure That Our Elbow Never Goes Past The Centerline And Certainly Never Gets Close To Going Right Elbow To Right Hip Our Whole Goal Is To Keep Our Elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.07735078466368152,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2658.98,
+      "end": 2688.66,
+      "text": "In This Case My Right Elbow On Our Opponent's Left Hip Anytime I Start Going Beyond That Mark Bad Things Start To Happen So Let's Be Sure That When Someone Gets In The Mounted Position We Keep Our Elbows Disciplined And Right Elbow Stays On Left Hip And Vice Versa Even As Sean Williams Hits A Tight Headlock Puts His Arm Out Wide At The Base Locks His Feet In Tight You Will See In These Situations When I Go Into My Escapes",
+      "source": "SPEECH",
+      "asr_logprob": -0.0752137376452392,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2688.66,
+      "end": 2721.89,
+      "text": "My right elbow, still visible on the camera, never loses position. And as a result, even though I did turn and my back came off the ground, no part of my back was exposed to my opponent in the course of the elbow escape. This is a super important theme. Once again, when we form our frames, you must be defensively responsible with your elbow positions. And there's a clear demarcation line that you can easily obey.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07081652873305865,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2721.89,
+      "end": 2749.76,
+      "text": "Locks Into The Left Hip The Good News Is It's Actually Rather Easy To Do When Your Opponent Is In The Most Common Forms Of Mounted Position Which Involve A Cross Face Grip Like So If Your Opponent Sits Up Straight You Will Not Be Able To Generate The Same Kind Of Locking Into Your Opponent's Hip Anymore And I Often Recommend In These Situations We Use Our Hands And Our Training Partners Hips As A Substitute And Bump Him Down To The Floor As He Locks In With His Feet",
+      "source": "SPEECH",
+      "asr_logprob": -0.09929220391134931,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2749.76,
+      "end": 2779.78,
+      "text": "Now I keep my elbow so far outside his hip because of my hand position that it's relatively easy for us to go into our various rooms of escape from here. But because most of the time our opponents are interested in locking down chest to chest and they work with a cross face, most of the time that will be our frame we work with. Now Sean Williams holds on to a tight mounted position, everything in close and tight. We know now that our elbow stays in good position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14101956799776869,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2779.78,
+      "end": 2813.68,
+      "text": "We Can Elbow Escape Without Fear Of Back Explosion If Our Opponent Is More Upright Then We Can Perform Similar Actions With Our Hands On The Hips His Feet Lock In Tight And Again We Elbow Escape Without Back Exposure Using This Simple Rule Of The Relationship Between Your Elbow And Your Opponent's Hips And Centerline You Can Make Sure That The Risk Of Back Exposure As You Go To Escape Is Minimized",
+      "source": "SPEECH",
+      "asr_logprob": -0.10181451580857717,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2817.94,
+      "end": 2846.59,
+      "text": "Okay, it's time for us to switch topics now. We've looked at escaping from the mount of position. Let's look now at escaping from side pins. I'm going to start off with a statement here. When you first start off the sport of Brazilian Jiu-Jitsu, you are going to spend more time in the bottom of side control getting pinned than probably all the other pins put together. It's by far and away statistically the most common pin at all levels of the sport, all the way to the World Championship level.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09973254222590644,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2846.59,
+      "end": 2875.18,
+      "text": "More People Get Held Down And Frustrated In Side Control Than All The Other Pins Put Together As I Said It's Absolutely Critical That We Have A Strong Method Of Getting Out Of Side Pins And Back On The Attack One Thing Doesn't Change It's Always Our General Methodology Our General Methodology As We've Said Before Is To Create Movement In Our Opponent To Loosen The Reinforcement Of The Wedges He's Placed Around Our Head And Our Hips And Then From There",
+      "source": "SPEECH",
+      "asr_logprob": -0.056659961395924635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2875.18,
+      "end": 2904.96,
+      "text": "We Need To Get Inside Our Opponents Wedges I Need To Get My Limbs Inside His Limbs That's Always The Battle It Comes Down To That Can You Get Your Limbs Inside His? When I Say Get Limbs Inside Sometimes It'll Be Hands Sometimes It'll Be Elbows Sometimes It'll Be Shoulders Sometimes It'll Be Knees Sometimes It'll Be Ankles But Something Has Got To Get Inside His Limbs There's Going To Come A Point Where You Start Getting More And More Points Of Your Limbs Inside More And More Points Of His Limbs",
+      "source": "SPEECH",
+      "asr_logprob": -0.07683424146279044,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2904.96,
+      "end": 2933.89,
+      "text": "Once you get to a certain critical point, you're going to be able to put them back in guard pretty readily. There are other forms of escape from side position. We'll be looking at them too. But there's no question, as always, the dominant form of escape in jiu-jitsu always has been and always will be variations of the elbow escape, where I ultimately end up putting my opponent back in guard. Let's have a look at variations of the elbow escape from side pin situations.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07947716503762282,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2933.89,
+      "end": 2966.0,
+      "text": "And Teach Them In Light Of Our General Theory Of Escapes The Idea Of Generating Movement In Our Opponent And Getting Our Wedges Sorry, Our Limbs Inside His Wedges Okay, We're Gonna Have Mateus Start Off Across My Side From The Situation The First Thing I'm Going To Assess When It's Time To Get Out I Will Ask Myself How Is Mateus Holding Me? What Kind Of Problem Is He Presenting To Me? You Can Clearly See That He Has A Cross Face",
+      "source": "SPEECH",
+      "asr_logprob": -0.11422936719598122,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2966.0,
+      "end": 2997.22,
+      "text": "Here He Also Has An Underhook On The Far Side This Is One Kind Of Side Pin It's One Of Many He Might For Example Take His Arm Across Here And Apply A Reverse Cross Face And Then Post His Hand Down Here By My Hip Now He's Presenting A Different Problem To Me It's One Thing To Escape From One Kind Of Pin It's Quite A Different Thing To Escape From Another Then He Might Choose To Sit Through Down Onto His Hip Now It's A Different Kind Of Pin Again",
+      "source": "SPEECH",
+      "asr_logprob": -0.0638146040101464,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2997.22,
+      "end": 3025.02,
+      "text": "Then He Might Come Back Up To His Knees Put An Arm Underneath My Arm Grab My Elbow And Then Sit Through In The Other Direction And This Too Is A Different Form Of Pin You Can See In A Very Short Space Of Time Mateus Has Gone Through Four Different Pins And Each One Of Those Pins Requires A Different Response On My Part There Is However No Doubt That Probably The Most Common Form Of Pin In The Sport Of Jiu Jitsu Is This One Here",
+      "source": "SPEECH",
+      "asr_logprob": -0.07175781168043613,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3025.02,
+      "end": 3059.34,
+      "text": "The Top Head and Arm Where My Opponent Has Trapped My Arm With An Underhook On The Far Side Has A Cross Face Here And Has Either Locked His Hands Or In Some Cases Utilized My Gi And Locked It Up Like So Okay We're Going To Look At The Basic Case Of Locked Hands First Since That's Probably The Most Common Form Of Side Pin That We Deal With In The Sport In A Situation Like This Let's Start Off By Understanding That Mateus Currently Owns All The Inside Real Estate",
+      "source": "SPEECH",
+      "asr_logprob": -0.0760995367610896,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3059.54,
+      "end": 3089.78,
+      "text": "His Knee Is Inside My Arm His Right Knee Is Inside My Hip His Shoulder Is Inside My Shoulder His Head Is Inside My Opposite Shoulder And His Underhook Is Inside And Underneath My Left Arm So I Have Literally No Limbs Inside Him Okay As A Result It Is Very Very Difficult For Me To Escape So The First Thing We Got To Start Doing Is Generating A Little Bit Of Motion So That I Can Get This The Near Side Elbow Inside My Opponent's Hip",
+      "source": "SPEECH",
+      "asr_logprob": -0.09301297261186366,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3089.78,
+      "end": 3119.55,
+      "text": "Here's a general word of advice for you. Most of the elbow escapes from the side position begin with the placement of this elbow inside his hip. You can clearly see that I can't currently get the elbow inside. Matthias is too tight to me. So how am I gonna get my elbow in this side? I'm gonna do it by turning in what seems to be the wrong direction. I'm gonna shift my feet and hips",
+      "source": "SPEECH",
+      "asr_logprob": -0.056794239898745935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3119.55,
+      "end": 3144.14,
+      "text": "So that I can generate motion in this direction and get my elbow inside. Once again, if Matthias is sufficiently tight in his body positioning, I can't get my right elbow inside and form my first frame. I can't get my first instance of inside limb positioning. So I'm going to start by turning my body away from my opponent. And as a result, my elbow goes in very, very easily.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06015624877284555,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3144.14,
+      "end": 3172.56,
+      "text": "Now, how I place my nearside frame is very important. Don't go in too far with your forearm all the way down here. Now Mateus can manipulate my arm position very easily by sitting on top of my arm and crushing it. Don't go out too far with your elbow out here. Now Mateus could seize my elbow, pull it and extend it out of position. I've lost it again. The ideal point to place your arm is about halfway down the forearm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06109374828636646,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3172.56,
+      "end": 3198.74,
+      "text": "Right In The Bone Of Your Cheney Partner's Hip Once We've Done This You've Got Your First Act Of Inside Positioning It's Not Much But It's A Good Start My Whole Goal Now Is To Increase The Number Of My Limbs Inside His Okay Now From Here I Want To Get My Knee Inside But As Mateus Holds Me Tight And Drives With The Cross Face It Can Be A Difficult Thing For Me To Achieve",
+      "source": "SPEECH",
+      "asr_logprob": -0.09613487124443054,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3198.74,
+      "end": 3224.61,
+      "text": "So the first thing I'm going to do is try to move Matthias' head from my left side to my right side. I'll explain soon why that's a very significant thing. The way we're going to do this is we're going to bridge into our opponent. I don't bridge up. That doesn't move Matthias. Instead, I'm going to bridge across as we always do by having one foot flat and the other foot turned outwards on my toes.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05919164594034759,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3224.61,
+      "end": 3252.18,
+      "text": "I'm going to use a bicep crossface to move Matthias' head from my left side to my right side and as a result it's very easy for me now to shoot my hips out and bring my knee inside. Once my knee goes inside Matthias' knee you're starting to look a lot better. I now have an elbow inside his knee and a knee inside his knee. We've got two items of inside body positioning.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06576236378360581,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3252.18,
+      "end": 3282.75,
+      "text": "There's No Reason Now Why I Can't Start The Action Of Now Bringing A Knee Inside His Hip Now I've Got Three Examples Of Inside Body Positioning My Elbow Is Inside His Knee My Knee Is Inside His Hip And From Here We're In A Position Where We Can Start To Go To Work I've Got His Knee Trapped On This Side So We've Made A Strong Start Now All I Need To Do Is Shift My Hips All The Way Out Like So And As A Result It's Very Easy For Us",
+      "source": "SPEECH",
+      "asr_logprob": -0.06899857697161761,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3282.75,
+      "end": 3311.34,
+      "text": "Lock Up A Guard And Find Ourselves In A Good Attacking Position From Bottom Once Again Let's Change The Angle On This In A Situation Where Mateus Is Across My Side You Can See He's Locked His Hands He's Got His Head In Good Inside Position Inside The Shoulder He's Underneath And Inside My Left Arm He's Wedged Out My Right Elbow And His Right Knee Is Inside My Hip So I Have No Means",
+      "source": "SPEECH",
+      "asr_logprob": -0.08980082204708686,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3311.34,
+      "end": 3342.54,
+      "text": "Inside No Items Of Inside Positioning Here You Could Hold Me All Night Like This So I'm Gonna Start By Moving My Body In What Appears To Be The Wrong Direction So That I Can Get My Elbow Inside His Hip I Position My Forearm About Halfway Up It's Length Right There On The Hip Now From Here I Start The Action Of Bridging To Move Matthias' Head Now I Throw My Hips Out And My Knee Goes Inside His Knee",
+      "source": "SPEECH",
+      "asr_logprob": -0.10172193930769453,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3342.77,
+      "end": 3375.57,
+      "text": "With my knee in the inside position, my elbow in the inside position, now it's not a difficult thing for us to bring our knee inside his hip. Now we engage in that serpentine motion that we use so often to shift our hips out to the side and return into a guard position. This kind of movement focused on first attaining inside limb position, usually one item at a time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06221064814814815,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3375.57,
+      "end": 3400.43,
+      "text": "Until We Build Up Enough Inside Positioning That We Can Move Our Body Weight Underneath Our Opponent Is Always The Story Of Escape From Side Pins Via Elbow Escape We're Going To Look At Many Variations Of This Critical Move Time Spent In This Critical Part Of The Game Will Be Of Tremendous Service To You In Your Fundamental Years In The Sport Of Juditsu",
+      "source": "SPEECH",
+      "asr_logprob": -0.07540546206733849,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3404.21,
+      "end": 3434.61,
+      "text": "Let's talk a little bit about some basic theory and conceptual elements of getting pinned across side. Let's give a fundamental definition of what it is to be pinned across side because it's going to help you a lot when it's time to get out. The only way I can be considered as pinning my opponent across side is for one fundamental concept to be in place. Just lie down. Every side pin has a fundamental element inside of it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05485920255983269,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3435.28,
+      "end": 3465.42,
+      "text": "It Requires That My Head Be On One Side Of My Opponent's Body And My Hips Be On The Other If My Head And My Hips Are On The Same Side Of The Body It's Almost Impossible For My Opponent To Be Pinned He Can Easily Just Shift Out And Put Me Back In Guard The Only Way I Can Effectively Pin People Across Side Regardless Of The Type Of Pin Is Where My Hips Are On One Side Of His Body And My Head Is On The Other Now He's Pinned",
+      "source": "SPEECH",
+      "asr_logprob": -0.06596403231598297,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3465.42,
+      "end": 3496.37,
+      "text": "Was Strong Enough To Simply Push My Head From One Side To The Other I Now Have No Body Weight Effectively On Top Of Him And So Mateus Can Easily Move And Put Me Back In Guard So Once You Understand This Fundamental Concept About Side Position That It Requires That The Hips Be On One Side Of The Body And The Head Be On The Other That That's Going To Open Up A Lot Of Illumination As To How We're Going To Get Out Of This Position With That In Mind Let's Start Looking At That Right Now",
+      "source": "SPEECH",
+      "asr_logprob": -0.07207206978991225,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3496.75,
+      "end": 3527.81,
+      "text": "Okay, Mateus is on top of me in a side pin. You can clearly see that Mateus' head is on my left side and his hips are on my right side. In any situation like this, if I'm able to move Mateus' head to the same side as his hips, this will greatly facilitate my escapes. So one of the first things I like to do whenever I'm in any kind of pin from a cross side is to move the head. The only way I can move the head",
+      "source": "SPEECH",
+      "asr_logprob": -0.06748512188593546,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3527.81,
+      "end": 3556.82,
+      "text": "Is By Bridging You Will Not Be Able To Move It Merely By Pushing With Your Arms What's Involved Here Is My Legs And Moving The Head Across You Can Clearly See Now That Mateus' Head Is On The Same Side As His Hips And As A Result It's Extremely Easy For Me To Employ My Legs To Hit Effective Elbow Escapes So One Of The Big Targets For Any Master Of Side Control Escapes Is Always Your Opponent's Head",
+      "source": "SPEECH",
+      "asr_logprob": -0.061947227156949496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3556.82,
+      "end": 3581.06,
+      "text": "I'm always looking for effective ways to move the head. The good news is, there's lots of effective ways. The two most common methods we use are bicep crossfaces and forearm crossfaces. In a forearm crossface, my hand goes here on my training partner's shoulder and my intention from here is to engage in that same bridging action and move my opponent's head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06326219421334384,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3581.06,
+      "end": 3608.72,
+      "text": "So That Matthias' Head Moves To The Same Side Of My Body As His Hips And As A Result It'S Very Easy For Me To Get The Inside Position And From Here We Put This Man Back In Guard Position If I Cannot Attain A Forearm Crossface And My Arm Is Shut Out Then In These Situations We Will Employ A Bicep Crossface Where I Take My Bicep I Don'T Hold My Opponent By The Head I'M Not Headlocking Him That'S Not What We Want",
+      "source": "SPEECH",
+      "asr_logprob": -0.09661697302389582,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3608.72,
+      "end": 3638.83,
+      "text": "From here, look how my arm straightens and I move Matthias' head by pointing and reaching. And then from here, it's relatively easy for us to complete that elbow escape. Learning to move our opponent's head to the same side as his hips dramatically increases the ease with which you can enter into your opponent's legs and employ a successful elbow escape. I always ask my students whenever they can,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07257153686270656,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3638.83,
+      "end": 3672.05,
+      "text": "Attack The Head Move The Head To The Same Side As The Hips And Everything Gets Easier You Can't Always Do It But When You Can It's A Wonderful Thing Now I Want To Go Over Some Fine Details Of The Side Elbow Escape That Make A Real Difference When It's Time To Work Against Strongly Resisting Opponents The First Element Has A Dreadful Name I'm Sorry Penetration Points It's Very Very Important That",
+      "source": "SPEECH",
+      "asr_logprob": -0.07111055139572389,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3672.05,
+      "end": 3700.24,
+      "text": "When You Go To Penetrate With Your Limbs To Get Inside His Limbs You Do So At This At The Most Efficient Target Points And This Often Throws Beginning Students Off Okay, The Taz Is Across My Side You'll Notice That His Right Knee Is Right There In My Hip So Often I See Young Athletes Trying To Work By Bringing Their Knee Along The Floor To Reclaim The Guard Position And You Can See What's Happening",
+      "source": "SPEECH",
+      "asr_logprob": -0.13971077809308438,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3700.24,
+      "end": 3729.9,
+      "text": "My Knee Is Getting Blocked Out By Mateus' Knee Because His Knee Is Inside Position His Position Is Inside My Hip And Inside My Knee So When I Bring My Knee Across The Floor I Simply Can't Get Inside His Knee And Complete An Elbow Escape This Is Such A Common Error Even If Players Don't Bring Their Knee Across The Floor They Still Bring It Too Low And As A Result They Run Into Their Opponent's Thigh And I See All Day People Trying To Bring Their Knee In",
+      "source": "SPEECH",
+      "asr_logprob": -0.06665039381810597,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3729.9,
+      "end": 3760.38,
+      "text": "And Experiencing Failure Understand Something The Proper Place To Insert Your Knee And Penetrate Inside Your Opponents Thigh Is Here At The Hip That's The Best Place For Me To Work The Moment You Start Trying To Go Below The Hip You Run Into The Thigh Or The Knee And His Inside Position Beats You Every Single Time The Best Place For Me To Gain Inside Position Is To Take The Point Of My Knee And Put It",
+      "source": "SPEECH",
+      "asr_logprob": -0.06649025633770933,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3760.38,
+      "end": 3791.25,
+      "text": "In The Pocket Of His Hip Now I'm Going To Move Out Shrimping For Every Inch That I Move Out My Knee Moves In An Inch Once My Knee Takes The Inside Position Look How I Bring It Down Inside Mateus' Knee Until My Knee Is Inside His Knee That's What I'm Looking For Once My Knee Takes The Inside Position It's So Easy For Me To Draw Him Around",
+      "source": "SPEECH",
+      "asr_logprob": -0.06294899665076158,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3791.98,
+      "end": 3820.4,
+      "text": "And Lock Up The Leg And Then From Here We Know The Story Once We Have One Knee We Always Go Across To The Other Side And Complete The Elbow Escape Something Interesting Is Happening With My Frank Underneath You So I'm Going To Demonstrate This Solo When I Bring My Knee In My Knee Inverts And Points Down Towards The Floor If My Knee Is Higher Than My Foot I Can Never Get My Knee Inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.056470789744154266,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3820.4,
+      "end": 3849.94,
+      "text": "I Have To Create Conditions Where My Foot Is Higher Than My Knee And At The Same Time With My Frame Arm My Hand Is Higher Than My Elbow And As A Result My Elbow And My Knee Meet In Front Of Mateus And They Form A V Shape That V Shape Enables Me To Push Off Mateus And Reclaim Guard Position Okay So Let's Have A Look At This In Detail Mateus Is Across My Side And Locked Up",
+      "source": "SPEECH",
+      "asr_logprob": -0.05797697368421053,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3849.94,
+      "end": 3879.2,
+      "text": "First Things First We Always Get Our Elbow Frame Inside First Then I Find The Appropriate Point Of Penetration Right There At The Hip I Position My Foot Higher Than My Knee And For Every Inch That I Move Out My Knee Moves Inside An Inch As A Result I Can Now Take My Knee Inside You Will Notice That I Have Formed This V Shape",
+      "source": "SPEECH",
+      "asr_logprob": -0.07812499897554517,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3879.2,
+      "end": 3909.89,
+      "text": "Which Follows The Contours Of Mateus' Hips It Forms A V Which Locks On To The Left Hip And This Side Of The V Locks On To His Right Hip So When Mateus Tries To Drive Back Into Me I Can Easily Hold Him Off With That V-Shaped Frame And This Makes It Very Easy Now To Go Down And Capture The Knee Once We Capture The Knee We Capture The Hip On The Far Side And We Easily Put Our Training Partner Back In Guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.05092727859443593,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3909.89,
+      "end": 3945.22,
+      "text": "Let's have a look at this critical concept from a variety of angles. From here you can clearly see I begin as always by turning my elbow inside and forming my initial frame. Then I position my knee at the point of the hip and I make my foot go higher than my knee. For every inch that I move out I now have an ability to slide my knee in. Now my knee goes inside his and it's such an easy thing now to draw him around with our knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05358270043977583,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3945.22,
+      "end": 3982.72,
+      "text": "We Capture The Leg There's The Second Active Elbow Escaping We Move Our Hips Out To The Side With That Serpentine Motion That We Value So Much And From Here We're In The Perfect Position Now To Go On The Offense From Another Angle The Elbow Goes In I Set My Knee And Position My Foot Higher Than My Knee So That Every Time I Go To Move Out I Now Get An Ability To Move My Knee Inside His",
+      "source": "SPEECH",
+      "asr_logprob": -0.08666236867609713,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3982.72,
+      "end": 4012.3,
+      "text": "Once We Capture The Leg At The Knee Now I Can Go Across To The Other Side My Elbow Goes Inside His Knee My Knee Captures His Hip We Move All The Way Around The Corner And We Lock Up Our Training Partner's Guard And We're In A Position Now To Go On The Attack This Idea Of Inserting Our Limbs At The Appropriate Points So We Can Penetrate To The Inside Position Is Absolutely Key To Getting Out Of The Side Position",
+      "source": "SPEECH",
+      "asr_logprob": -0.07565370118435548,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4012.66,
+      "end": 4043.31,
+      "text": "Proper use of these insertion points dramatically lowers the amount of effort you have to use to escape from these troublesome pins. In addition, the use of that V-shaped frame enables us to control the movements of strong heavy pinners and put them back in guard. If there's one common complaint that I get when it's time to coach escaping from side pins, it's this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05623998340123739,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4043.31,
+      "end": 4071.5,
+      "text": "How Do You Deal With A Strong Crossface? So Many Times Athletes Come To Me And Say I Can Drill These Moves I Can Do Them Well When I Drill But The Moment I Go Live With An Opponent They Just Lock On A Devilishly Strong Crossface And I Can't Even Breathe Forget About Actually Put The Guy Back In Guard And I Feel My Neck's Being Cranked It's So Uncomfortable And I Can't Turn Into Them To Put My Opponent Back In Guard What Should I Do?",
+      "source": "SPEECH",
+      "asr_logprob": -0.0864346565848047,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4071.5,
+      "end": 4094.96,
+      "text": "First off, understand that crossface is a problem for all of us, okay? No matter what level you're at, crossface is always something we struggle to work against. Nonetheless, there's still some good practical things we can do to bring the crossface down to manageable levels so we can start to hit an effective elbow escape, put that guy back in guard. First, let's have a look at the problem. Okay, the problem is my opponent gets the cross side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10069444805684716,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4094.96,
+      "end": 4118.42,
+      "text": "and he comes in here he puts his hands underneath my armpit and drives his shoulder along the line of my jaw so that my head is forced to look in this direction now understand something my elbow escape needs me to go in this direction that's why this crossface is such a pain in the butt because he's driving me in the exact opposite direction I need to go in order to initiate my elbow escape",
+      "source": "SPEECH",
+      "asr_logprob": -0.06388147784078993,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4118.42,
+      "end": 4148.1,
+      "text": "It Doesn't Help That I Have My Frame Arm Inside His Hip That Won't Stop Him From Driving Across The Jaw In This Fashion Now As Mateus Goes To Apply Pressure You Will Hear My Voice Change He's Compressing My Vocal Chords Okay And As A Result It's Difficult For Me Even To Talk To You In Fact Done Properly A Crossface In This Position Can Even Have A Strangulation Effect And In Extreme Cases You Can Even Put Some To Sleep With A Good Crossface",
+      "source": "SPEECH",
+      "asr_logprob": -0.08311012245359875,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4148.1,
+      "end": 4176.77,
+      "text": "Usually It's Not Quite That Extreme But It Definitely Can Happen And It Can Definitely Make It Much Much Harder For You To Get Your Escapes Going So What Should I Be Doing In These Situations Where Someone Is Making My Life Miserable With A Crossface And Preventing Me From Getting Any Kind Of Escape My Elbow Escape Is Designed To Go To My Right But My Opponent's Crossface Pressure Is Forcing My Head To The Left Okay What Should I Be Looking To Do In These Situations As My Task Goes To Apply His Crossface Pressure If My Hips Are Static",
+      "source": "SPEECH",
+      "asr_logprob": -0.06304931960767135,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4176.77,
+      "end": 4206.38,
+      "text": "You Will See It's Very Very Hard For Me To Do Anything But Suffer In This Position So As Matthias Locks Tight And Drives In With The Head What We're Going To Do Is We're Going To Start Walking Our Hips Away From Our Opponent's Hips Now He's Forced To Go To Follow Me And The Act Of Following He Has To Relieve The Cross Face Pressure There's No Way To Walk Without Relieving The Pressure So As He Drives The Shoulder Into Me He's Static When He Does The Drive But As I Go To Walk",
+      "source": "SPEECH",
+      "asr_logprob": -0.08769530958185594,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4206.61,
+      "end": 4236.32,
+      "text": "And He Goes To Follow The Pressure Gets Alleviated To Some Degree And Then In One Motion We're Going To Start The Action Of Inserting Our Knee Right There At The Hip In The Correct Point And As A Result We're Able To Capture The Inside Of Our Training Partners Knee My Knee Goes To The Inside We Shift Our Hips And From Here We Get Him Back In Guard There's A Sense Here In Which I Get My Opponent Walking Towards Me And Then I Change Direction And Insert My Knee Before He Can React",
+      "source": "SPEECH",
+      "asr_logprob": -0.07253502013868299,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4236.32,
+      "end": 4264.24,
+      "text": "This Is An Effective Way Of Alleviating Some Of The Pressure Of A Strong Crossface Mateus Pins Me Across My Side I Have My Forearm In Place As He Goes To Put A Heavy Crossface Pressure You'll Hear My Voice Changing I Start The Action Of Walking Away From Him If He Doesn't Follow Me There's No Reason Why I Can't Put Him Back In Guard Even With The Crossface Okay So He Has To Follow Me",
+      "source": "SPEECH",
+      "asr_logprob": -0.07871304051850432,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4264.37,
+      "end": 4293.76,
+      "text": "As He Goes To Follow Me The Pressure Starts To Alleviate Why? Because The Action Of Walking Means He Can't Focus On That Shoulder Now As He's Walking To His Right And I'm Moving Away I Just Change Direction Right There At The Hip Now As He Tries To Get Away From Me We've Already Formed The V-Frame And As A Result It's Too Late From Here We Elbow Escape And Put Him Back In Guard That's One Possible Way",
+      "source": "SPEECH",
+      "asr_logprob": -0.08639705889657431,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4293.76,
+      "end": 4323.12,
+      "text": "To Alleviate The Effects Of A Crossface Let's Look At Some Others Understand That The Crossface Is Only Possible If Matthias' Head Is Down Here Tight To My Shoulder So What I Will Often Do In These Situations Is Move My Training Partner's Head As I See My Opponent Putting On Strong Crossface Pressure It's Hard For Me Just To Move His Head In This Direction So What I Will Often Do Under These Circumstances He Goes Into Apply Pressure",
+      "source": "SPEECH",
+      "asr_logprob": -0.0700444264300898,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4323.12,
+      "end": 4352.3,
+      "text": "I Will Put My Forearm In Place And In One Motion I'll Start Bridging Into Him With My Hips As I Feel Him Applying His Crossface Pressure I'm Going To Switch Direction Not With The Intention Of Putting Him Over But Just With The Intention Of Making Him Do That Basing Out Let's Look At What Happens If He Doesn't Basing Out As He Puts Pressure On Me In This Situation I Straighten Out My Left Leg And I Push In A Direction My Left Leg Is Facing And I Take Him Over",
+      "source": "SPEECH",
+      "asr_logprob": -0.06844429088675458,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4352.3,
+      "end": 4384.8,
+      "text": "Okay, now realistically it's unlikely you're going to take a good person over with this but what you will do is you'll get a reaction. So he goes into drive, I push into him and then I switch my legs and he bases out. That immediately creates a situation where I can get my legs back in and start to elbow escape off his reaction. Another excellent way to deal with cross-face pressure.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14025734803255865,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4384.8,
+      "end": 4414.61,
+      "text": "As Soon As My Opponent Goes In And Goes To Apply That Pressure It's For Me To Use My Own Crossface From Bottom Position I'm Going To Shift My Hips And I'm Going To Apply He's Got A Shoulder Crossface I'm Going To Apply A Bicep Crossface And From Here I Shoot Everything Directly Overhead Even When He's Got A Very Strong Crossface From Here My Bicep Crossface Is Also Strong And I Move His Head Out Of The Way Now I Can Turn",
+      "source": "SPEECH",
+      "asr_logprob": -0.09028596944122944,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4416.85,
+      "end": 4440.22,
+      "text": "In On My Opponent And Put Him Back In Guard Essentially We Create A Crossface Versus Crossface Situation Now I Know What You're Thinking Wait A Minute He's On Top Shouldn't His Crossface Be Stronger Than Your Bottom Crossface No Why Because His Crossface Is A Combination Of A Percentage Of His Body Weight But My Bottom Crossface Is A",
+      "source": "SPEECH",
+      "asr_logprob": -0.1143092118007572,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4440.22,
+      "end": 4470.9,
+      "text": "Big Percentage Of My Leg Strengths Okay We're Involved In The Action Of Bridging From Here I Bridge And Extend And From This Position It's The Strength Of My Hips And Legs Bridging Which Moves Mateus' Head So You Can Clearly See Mateus Is Going To Put On A Strong Crossface You Can Hear My Voice Changing In Respect Of The Strength Of The Crossface Now From Here I Start My Action Of Moving His Head And As A Result",
+      "source": "SPEECH",
+      "asr_logprob": -0.1135156224668026,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4471.6,
+      "end": 4507.78,
+      "text": "We're Back In Position Countering His Top Shoulder Crossface With Your Bottom Bicep Crossface Happens To Be My Favorite Way Of Countering A Strong Crossface Attack From On Top The Other Two Methods Work Well But When Push Comes To Shove Countering With A Bicep Crossface From Bottom With A Strong Bridge Is Always My Favorite Method Now I Want To Talk To You About A Super Important Topic When It's Time To Hit An Elbow Escape From",
+      "source": "SPEECH",
+      "asr_logprob": -0.07202646767302436,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4507.78,
+      "end": 4536.99,
+      "text": "From Bottom Side Control. You've heard me talk earlier in this video about the true nature of bridging and the true nature of shrimping and how these two movements are often misunderstood. If people used bridging and shrimping less as a warm-up before class and more as a technical study in physical excellence, they'd have a lot easier time getting out of bad pens, believe me. As I said, most people always misunderstand the bridge",
+      "source": "SPEECH",
+      "asr_logprob": -0.09453125140733189,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4536.99,
+      "end": 4564.38,
+      "text": "As In Terms Of The Height Of The Bridge Rather Than The Attempt To Displace Body Weight Okay Remember It Doesn't Matter How High I Bridge Up If My Opponent's Body Doesn't Move Side To Side I Can Go As High As I Want When I Come Back Down Your Opponent's Still On Top Of You The Idea Is Not To Move Body Weight Up It's To Displace Body Weight To One Side Or The Other",
+      "source": "SPEECH",
+      "asr_logprob": -0.06934691212150489,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4564.38,
+      "end": 4586.0,
+      "text": "And The Only Way We Can Do This Is What We Call Asymmetrical Bridging If My Two Legs Are Symmetrical And I Bridge Straight Up He's Not Going Anywhere It's Only When I Make My Feet Asymmetrical With A Knee Pointing To The Side And A Knee Pointing Up The First Leg Sorry This Is My First Drive Leg The One Which Is Flat On The Floor",
+      "source": "SPEECH",
+      "asr_logprob": -0.05629595465519849,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4586.0,
+      "end": 4613.01,
+      "text": "The Foot That's Flat On The Floor Is The First Drive Leg So When I Initiate A Drive I Come Up Onto The Point Of My Shoulder One Foot And The Ball Of The Other Foot Then I Switch As My Right Leg Leaves The Ground And Loses Power The Left Foot Takes Over And As A Result I'm Able To Get Up Like So That Fundamental Movement Is Also Part The First Part",
+      "source": "SPEECH",
+      "asr_logprob": -0.05909338701776294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4613.01,
+      "end": 4640.35,
+      "text": "Of Arguably The Most Important Body Movement In All Of Escapes In All Of Juditsu The Rising Shrimp Unfortunately Most People Understand Shrimping As Sliding Yes There Are Sliding Versions Of The Shrimp And Yes They Do Have Their Place And Yes They Can Be Useful Under Certain Circumstances But When It's Time To Get Out Of A Powerful Pin Whether It's Mounted Or Side You Want To Focus On A Rising Shrimp The Rising Shrimp",
+      "source": "SPEECH",
+      "asr_logprob": -0.06491623465547856,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4640.35,
+      "end": 4667.12,
+      "text": "Starts Exactly The Same Way As A Bridge The Idea Is To Put Everything Into Three Points My Shoulder The Ball Of My Foot And The Ball Of The Other Foot Just Like So And As A Result I'm Displacing My Opponent's Body Weight Out To The Side I'm Not Taking Him Up And Then Trying To Work From Here I'm Moving Him To The Side So That His Center Of Gravity Is Moving Off Me",
+      "source": "SPEECH",
+      "asr_logprob": -0.05140984161146756,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4667.12,
+      "end": 4697.36,
+      "text": "And as a result, I can invert my knee and start to bring it in between us and form frames between elbows and knees that actually capture one of my opponent's legs. Once I capture one knee, I can always go across and capture the second leg later. That's the eternal pattern of escape. It is absolutely critical that you foster and develop the ability to generate power off the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05278320256620646,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4697.36,
+      "end": 4724.18,
+      "text": "If You Cannot Generate Power Off The Floor Using Proper Bridging Mechanics And The Rising Shrimp You're Going To Be A Very Frustrated Jiu Jitsu Player In Bottom Position But If I Can Move My Opponent's Body Weight Then I Can Ultimately Put Them Back In Guard At Will That Is What You As A Practitioner Of This Sport Have To Develop Let's Go Over Some Solo Drills First To Ensure That You've Got This Crystal Clear",
+      "source": "SPEECH",
+      "asr_logprob": -0.061452962688564025,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4724.18,
+      "end": 4751.7,
+      "text": "And then once we feel we're confident applying it with our own body we'll go back to our partner and go to work so let's have an imaginary opponent out to our right hand side let's get our arms in some kind of defensive frame whether it be two arms in one arm over doesn't really matter the main thing is that we have our near side frame in okay that's the truly important one now from here i need to be able to move his body weight we're not going to bridge up",
+      "source": "SPEECH",
+      "asr_logprob": -0.06809129763175459,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4751.7,
+      "end": 4781.52,
+      "text": "We're going to start by putting our feet in this asymmetrical position and then from here I start to look in the direction of the bridge. Don't have your head down where your own head will limit how far you can go. Have your ear down towards your opponent and from here the whole thing is a bridge and a reach that puts us up onto three points. My shoulder, the ball of the foot and the other ball of the foot. And from here you have a position of power. The more extended your hips and the straighter the line of your body, the more powerful you are.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05475153807611739,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4781.52,
+      "end": 4806.77,
+      "text": "Here, I lack power. This is not a mechanically strong position because my body has not extended. Only when there is hip extension can you move body weight. So our whole idea is to come up onto three points of our body with full hip extension. Again, it's not about the height of your bridge. You will see that when I perform this bridging mechanic, my hips are actually still very low to the ground.",
+      "source": "SPEECH",
+      "asr_logprob": -0.071821736341173,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4807.34,
+      "end": 4833.2,
+      "text": "Okay and from here with that full extension now I can form frames and bring knee and elbow together that's going to enable me to capture a first leg at the knee once we capture the first leg then we can go through and capture the second hip and we can put people back in guard but it's absolutely critical that you be able to hit your opponent with a significant force from bottom position",
+      "source": "SPEECH",
+      "asr_logprob": -0.08583734194055581,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4833.3,
+      "end": 4863.17,
+      "text": "The Only Way You Can Apply Significant Force From Bottom Position Is To Use This Method Where We Come Up There's The Asymmetrical Leg Position And There's The Explosion Which Opens My Chest And My Hips To My Opponent And Moves Body Weight You Can Add Your Bicep Crossface You Can Add Your Forearm Crossface But Ultimately It's Now About An Ability To Move Away From Him And Form A Frame Between Knee And Elbow And As A Result We Can Capture One Leg",
+      "source": "SPEECH",
+      "asr_logprob": -0.06600088211444188,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4863.17,
+      "end": 4894.66,
+      "text": "And Go Across To The Second Hip Let's Have A Look At This With A Partner Now You'll Notice Mateus Is Out To My Right Hand Side Once We Get Into A Position Like This We Get This Key Frame In Place Now Even As Mateus Goes To Apply A Strong Crossface You Can Hear My Voice Changing As The Power Of His Crossface Is Employed Now Even From A Disadvantageous Situation Like This I Can Easily Move His Body And Explode Up Off The Floor",
+      "source": "SPEECH",
+      "asr_logprob": -0.060117189176380634,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4894.66,
+      "end": 4916.53,
+      "text": "Now As Mateus Tries To Recover His Position My Hips Are So Far Away From Him That It's Easy Now To Get That First Leg Captured Once I've Captured The First Knee Then It's All About Capturing The Second Hip And From Here We Move Around The Corner And There's The Second Hip Captured My Opponents Back Now In A Situation Where I Can Go On The Attack",
+      "source": "SPEECH",
+      "asr_logprob": -0.07704254715557558,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4916.88,
+      "end": 4946.59,
+      "text": "This Ability To Come Off The Floor And Hit Your Opponents Body With Your Bodyweight And Move Them In This Constructive Fashion Is The Key To Getting Out Of These Powerful Side Pins One More Time Here's Matthias' Strong Body Position Okay From Here We Lock In Position My Body And Now Look How Everything Is That Expansion Of My Chest And Hips If Matthias Lets Go And Walks Away From Me Now",
+      "source": "SPEECH",
+      "asr_logprob": -0.09910463148288512,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4946.59,
+      "end": 4977.07,
+      "text": "You'll see that's the body position we work with. I look in the direction of the bridge like I'm looking down towards the floor and from here everything's off the mat except my shoulder and the balls of my two feet. As a result we can move away knee and elbow frame and we're back in business. So here we are in the midst of a strong pin from this position. I position my feet. We're ready to go in one motion. There's the movement that we're looking for. I've captured the first knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09723772248253226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4977.07,
+      "end": 5009.66,
+      "text": "Then the second hit and we're back in business. Learning to use your body in this fashion to come up off the floor and get the majority of your surface area of your body off the mat leaving only one shoulder and the balls of your two feet is the key to getting out of this position. You must master the idea of hip extension. Hip extension occurs when we bridge",
+      "source": "SPEECH",
+      "asr_logprob": -0.08372738222150426,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5009.66,
+      "end": 5038.05,
+      "text": "And Now My Upper Body Down To My Knees Is A Relatively Straight Line The More Bent That Line The Less Powerful You Are In This Position And The More Likely You Are To Be Returned Flat On Your Back This Is Where He Wants Me From Here I Want Myself Up Off The Floor In A Position Where The Only Thing In Contact With The Mat Is My Right Shoulder And The Bowls Of My Feet And As A Result Now I Can Start Shrimping",
+      "source": "SPEECH",
+      "asr_logprob": -0.04476562656462193,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5038.05,
+      "end": 5066.69,
+      "text": "Now I can start framing with knee and elbow and putting people back in guard. Understand this and you'll put a lot of people back in guard pretty damn quickly whenever you're being pinned across side. I'll just briefly cover some small tricks of the trade that I often use to gain a little bit of comfort in what is often a very uncomfortable situation. I'm sure you've all had the unpleasant experience of being pinned across side where you just felt you're getting hammered.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05162693421865247,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5066.69,
+      "end": 5091.78,
+      "text": "Guy's got a strong cross face, his weight's all on your chest and you're like, oh my God, this is terrible. And there's thoughts going through your mind where you just wanna quit just from the pressure and discomfort of a side pin. I'm sure we've all been in that situation at some point. Let's just look at a few simple tricks to just relieve pressure, okay? It's a lot easier to escape when you're feeling relaxed than when you're completely stressed out by the...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07901785600753057,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5091.78,
+      "end": 5116.45,
+      "text": "Maximal Physical Pressure Of Your Opponent Pinning You So A Few Simple Tricks Which I Often Employ Just To Take The Heat Down A Little Bit So I Can Think A Little More Rationally A Little More Clearly And Take My Time To Hit My Various Escapes Probably The Single Most Common Problem You'll Run Into Here Is Crossfacing So A Trick Which I Often Employ When Someone's Got A Strong Crossface Is Just A Simple Overwrap Grip",
+      "source": "SPEECH",
+      "asr_logprob": -0.11629232089035213,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5116.45,
+      "end": 5145.28,
+      "text": "As my opponent goes to apply a crossface, I will go wrist deep around my training partner's shoulder. As he goes to apply the crossface, I will physically put my chin inside the shoulder. Things become problematic when my opponent has an uncontested control of my chin and jawline. That's when all the problems start. So very often when I feel someone really putting some pressure on me here, I'll put my hand wrist deep inside and I'll put my elbow all the way through, just like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06975973130397077,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5145.28,
+      "end": 5171.74,
+      "text": "Come In On The Shoulder I Start An Action Of Turning My Head Inwards If My Head Is Just In Perfect Alignment And He Applies The Crossface It's Actually Starting To Strangle Me Here It's So Tight Okay So What I Do Is I Put The Hand In Wrist Deep Don't Just Put Your Fingers In Go In Wrist Deep He Goes To Apply The Crossface And I Physically Turn My Head Into My Own Shoulder So When He Goes To Apply The Crossface",
+      "source": "SPEECH",
+      "asr_logprob": -0.06961633663366337,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5171.74,
+      "end": 5201.65,
+      "text": "It's very very difficult for him even if he comes up off his toes it's hard for him to be effective however if the hand comes out and my head goes to neutral you can hear my voice changing as he applies pressure okay so I want to turn my head towards my own shoulder and that always in conjunction with the hand here relieves pressure he goes to drive on me and look how I can move with the cross face and relieve a little pressure okay now from situations like this we can start",
+      "source": "SPEECH",
+      "asr_logprob": -0.0747265637665987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5201.65,
+      "end": 5228.45,
+      "text": "Other Methods Of Small Things We Can Do To Take A Little Pressure Off Sometimes You Feel The Pressure Is Not So Much The Crossface As Your Opponent Just Literally Just Squeezing Tight With His Hands And You Feel Like Your Chest Is Being Compressed In These Situations Okay Whenever We Feel That Kind Of Thing I Always Go Back Into The Hips And I Start Threatening Here Now He's Got To Start Sitting Through Towards Me Like So Sitting Through",
+      "source": "SPEECH",
+      "asr_logprob": -0.056884766866763435,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5228.45,
+      "end": 5258.46,
+      "text": "Good To Keep My Knee Out Of His Hips And That Always Relieves The Pressure Of A Tight Squeeze With The Hands Okay So If He's On Two Knees And He Squeezes As Tight As He Can Just Squeezing You Can Hear My Voice Getting Disrupted By The Power Of Squeeze As He Goes To Squeeze As Tight As He Can In These Situations The Guy Always Threatened With The Knee Now He's Got To Sit Through To Relieve Pressure And Take The Knee Out Of The Hip And That Always Release Pressure On Both The Crossface",
+      "source": "SPEECH",
+      "asr_logprob": -0.09730113685623673,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5258.46,
+      "end": 5270.35,
+      "text": "and the squeezing of his arms. Now these simple tricks will often create an alleviation in these.",
+      "source": "SPEECH",
+      "asr_logprob": -0.30078124432336717,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5270.35,
+      "end": 5298.3,
+      "text": "Unpleasant Kinds Of Pressure That We Often Feel In Bottom Side Control So Here McChaser Is Going To Put Pressure On Me And Look How As He Goes To Squeeze With The Hands I Threaten With The Knee He Sits Through In Relation Takes My Knee Out But Loses The Pressure Of The Hands Now He Goes To Cross Face Me I Pull Down With My Hand Right So And I Turn My Head In Towards My Own Shoulder And As A Result I Can Start To Fight Hands In And Then Ultimately Put My Training Partner Back In Some Variation Of God",
+      "source": "SPEECH",
+      "asr_logprob": -0.12048037337862756,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5298.3,
+      "end": 5331.17,
+      "text": "So simple tricks like this they have their place when you feel you're just under complete duress and physical pressure. I'll often employ simple elements like this just to take a little bit of heat off the bottom of side control and let me think a little more clearly, buy a little more time and then focus on what I need to do to escape and get out. One of the most frustrating things that can ever occur is you develop a lot of time, develop a strong elbow escape and then your opponent reacts by taking one of his hands",
+      "source": "SPEECH",
+      "asr_logprob": -0.06045728033288903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5331.17,
+      "end": 5357.76,
+      "text": "And Blocking Your Hip With His Hand And Now You Can't Bring Your Knee Inside And You Can't Get Any Kind Of Elbow Escape To Work What Do We Do Now? Let's Have A Look At The Problem First Mateus Is Across My Side And He Has His Hands Locked In The Regular Position He Feels That I've Got A Strong Elbow Escape So He Takes This Hand Here And He Blocks My Hip Sometimes They Grab The Gee Pants Sometimes They Just Put A Hand On The Floor It's Up To Him",
+      "source": "SPEECH",
+      "asr_logprob": -0.0754013764202048,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5357.76,
+      "end": 5385.66,
+      "text": "Now, typically in these situations, they usually take the second arm and go over the head. Why? Because if he doesn't take the second arm over the head, there's nothing to prevent my head from moving away from my opponent. So he needs to take his second arm and lock open my head. And now when I try to elbow escape and bring my knee in, you can see his elbow blocks my knee from entering. I can't get the knee inside. I can't get anything going here. So what do I do now?",
+      "source": "SPEECH",
+      "asr_logprob": -0.062253657761994784,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5385.66,
+      "end": 5412.59,
+      "text": "Under These Circumstances I Often Recommend Shrimping Away He Can Grab My Gee Pants That's Fine From Here I Look To Shrimp Away From My Opponent And I Take My Hand And I Put My Hand Inside His Bicep So I Pommel My Hand Inside The Bicep Just Like So Now When I Go To Shrimp Away From The Opponent I Elbow Escape Not On His Leg But On His Bicep Just Like So And I Bring My Knee Inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.0727634836061328,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5412.59,
+      "end": 5439.42,
+      "text": "And As A Result Now I Can Reach My Training Partner's Knee My Opponent Now Will Need To Recover His Position And From Here We End Up Back In The Safety Of Guard Position So If I Feel I Have An Opponent Across My Side And He Intelligently Changes His Hand Position To Shut Down My Elbow Escape From Here I Got To Modify My Elbow Escape Now So I Turn On To My Side I Bring My Hand And Elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.07027138126523871,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5439.42,
+      "end": 5458.74,
+      "text": "Inside His And As A Result I Can Shrimp Out Bring My Knee Inside My Training Partner's Bicep And As A Result It's Not A Difficult Thing For Us It's Not Moving Away From Our Opponent And From Here We Can Quickly Put Him Back In Guard This Is A Nice Simple Expedient To Deal With This Hand Trap Situation",
+      "source": "SPEECH",
+      "asr_logprob": -0.09864583472410837,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

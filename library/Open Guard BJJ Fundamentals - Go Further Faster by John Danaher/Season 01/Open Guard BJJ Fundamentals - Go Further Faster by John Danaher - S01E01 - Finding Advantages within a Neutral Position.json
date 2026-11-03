@@ -1,0 +1,1840 @@
+{
+  "video_file": "Open Guard BJJ Fundamentals - Go Further Faster by John Danaher - S01E01 - Finding Advantages within a Neutral Position.mp4",
+  "chapters": [
+    {
+      "title": "Volume 1",
+      "start": 0.0,
+      "end": 5669.6
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 5.01,
+      "end": 33.26,
+      "text": "Welcome to Go Further Faster, Open Guard. Of all the videos in this series, this was the most difficult. Not because of the content, but because the topic itself is so vast that it was difficult to narrow things down into a manageable curriculum that you can apply in a competitive situation. The first great problem of your development in Open Guard is the complexity problem. There are so many options.",
+      "source": "SPEECH",
+      "asr_logprob": -0.017712402064353226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 33.26,
+      "end": 63.87,
+      "text": "that there is a danger that you will react too slowly to be effective in a competitive situation. The way I urge you to overcome this problem when you start your Open Guard journey is to put your primary focus not upon a vast number of possible moves from Open Guard, but rather upon the much smaller number of principles that underlie success from Open Guard. In addition, there are a set of high percentage moves that express these principles.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03627873451887876,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 63.87,
+      "end": 91.07,
+      "text": "and which have proven their effectiveness in the modern game at all levels in all weight categories for all body types these should be your focus in training open guard they are the focus of this video the second great problem you will face is the offense defense problem as you are trying to attack your opponent from open guard he'll be trying to attack you with guard passes the big question is",
+      "source": "SPEECH",
+      "asr_logprob": -0.032734374900658926,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 91.07,
+      "end": 120.64,
+      "text": "How can you reconcile your desire for offense with your need for defensive responsibility so that your attacks don't make you vulnerable to being passed? You must learn the notion of offensive and defensive cycles. You will need to learn the characteristics of an offensive cycle and attack only when engaged in an offensive cycle. You will need to learn the characteristics of a defensive cycle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.017333984375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 120.64,
+      "end": 151.02,
+      "text": "and learn to switch priority to guard retention and defense every time you enter a defensive cycle. In addition, you must learn to finish every defensive cycle in an offensive guard, so that you are not permanently on the defense, but rather able to use counter-attacks at the completion of every defensive cycle. In this video, you will learn techniques to cover the four main scenarios that you will constantly find yourself in every time you work from open guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.039448832253833395,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 151.02,
+      "end": 181.47,
+      "text": "The first is where your opponent is on two knees, the second where he is on one knee, the third where your opponent is standing, and the fourth is where your opponent is in a split squat, often referred to as a headquarters position. By learning to use a small set of proven guards and high percentage techniques that express an even smaller set of fundamental open guard principles, in all four of these main scenarios, you will find every day you train,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04908288027281347,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 181.47,
+      "end": 221.82,
+      "text": "you become more and more effective in a short period of time and not suffer from paralysis caused by an overabundance of options in addition by learning to balance your desire for offense with your need for defensive responsibility your guard will not be passed every time you attempt an offensive move and you will be able to hold open guard position long enough to get the breakthrough on tough and skilled opponents we're going to be going through",
+      "source": "SPEECH",
+      "asr_logprob": -0.025483631728483096,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 221.82,
+      "end": 251.18,
+      "text": "a deep analysis of various kinds of guard position. Understand immediately that guard position is heavily, heavily emphasized in the sport of Brazilian Jiu-Jitsu. In fact, to a far greater degree in Brazilian Jiu-Jitsu than any other style of grappling. There are a multitude of different grappling styles out there in the world. Probably the single most distinctive feature of Brazilian Jiu-Jitsu in comparison with the other styles.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04019442391158505,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 251.18,
+      "end": 272.45,
+      "text": "of grappling out there is the incredibly heavy emphasis it puts on the idea of working from bottom position with your legs in front between you and your opponent guard position as one of the core elements of the sport it's worth asking right from the start okay what is the actual value what is the combat value",
+      "source": "SPEECH",
+      "asr_logprob": -0.039615886223812895,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 272.45,
+      "end": 297.36,
+      "text": "of guard position because if you're anything like me on your first day when you first come into the sport of jutsu and you see guard position it doesn't look very special um in fact on the contrary it looks kind of strange it looks rather like something more from a kama sutra than it does from a combat manual um so what is the actual value of guard position why why does jutsu put such a heavy emphasis on it why is it the most favored position",
+      "source": "SPEECH",
+      "asr_logprob": -0.07466172680412371,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 297.36,
+      "end": 321.36,
+      "text": "if we're going to fight from underneath people well part of it is just simple reality if you get into a grappling situation with your opponent there's almost always going to be a top athlete and a bottom athlete okay one athlete is going to find himself underneath the other in some way shape or form now there's a bunch of ways you can hold yourself underneath someone and uh it's",
+      "source": "SPEECH",
+      "asr_logprob": -0.03243215308573685,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 321.36,
+      "end": 344.4,
+      "text": "pretty clear over the course of the last 20 years of mixed martial arts, it has shown very clearly that there are two bottom positions which have proven to be the most effective in combat. These are guard position and turtle positions. Variations of these two have had by far and away the most success in bottom position combat sports.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09386836974458261,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 344.4,
+      "end": 372.5,
+      "text": "anything other than those two tends to be very very destructive there's a reason why most people even untrained people generally favor top position in combat sports and fight situations guard position represents one of the very few positions where you can realistically expect not only to survive in bottom position but actually actively go out and attack even dominate and defeat an opponent why is this what is it about your legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.04314864421949575,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 372.5,
+      "end": 400.27,
+      "text": "working from bottom position that makes it so effective well physiologically it's very important to understand the human body has a massive strength discrepancy between our upper body and our lower body think about how much you can push with your arms versus how much you can push with your legs and how long you can do those two actions for and you will quickly see that your legs are massively stronger than your upper body",
+      "source": "SPEECH",
+      "asr_logprob": -0.028844320783164443,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 400.27,
+      "end": 424.7,
+      "text": "whenever we go to fight bigger stronger opponents especially from bottom position as much as possible we want to wrestle stronger people with our legs against their upper body and that's exactly what guard position makes possible if i have an opponent here in front of me regardless of the kind of guard that i go to employ it's going to be my legs working against my opponent's upper body okay that's not an even fight",
+      "source": "SPEECH",
+      "asr_logprob": -0.027633101483921944,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 424.7,
+      "end": 452.45,
+      "text": "even for someone who was bigger and stronger than myself, it's not going to be the case that their arms are bigger and stronger than my legs. And as a result, from situations like this, we can often go on the attack and go on to defeat opponents just because it's their arms versus my legs. So that's a big part of it. Another big part of it is the fact that once someone comes into my guard, they are very much limited in what they can do to attack me. As long as...",
+      "source": "SPEECH",
+      "asr_logprob": -0.019586010618466085,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 452.45,
+      "end": 475.17,
+      "text": "my legs form a barrier between myself and my opponent, they can never effectively go for upper body submissions. So for example, if Mateus attempted a classic upper body submission, an American lock, while he's still inside my guard, he has no real realistic chance of success. In fact, not only is he unlikely to succeed, because I can easily post on my training partner's hips and use my own hips.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06971507633433623,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 475.17,
+      "end": 505.04,
+      "text": "to bring my elbow inside, but just the mere act of doing so has now made him extremely vulnerable and put him in a very poor position indeed. So too, when he went to apply, say for example, a kimura in a situation like this, it's very unlikely, even if the man gets a fully locked in kimura, that he'll be able to get my hand behind my back in a position like this. That's a prerequisite of kimura success. And it's very likely that I will be able to employ the strength of my legs to now put myself in a very good attacking position out to my opponent's side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03415009441475073,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 505.04,
+      "end": 533.14,
+      "text": "So upper body submissions are very, very unlikely to work. In particular, strangulations are even more hazardous. If my opponent attempted, for example, cross collar strangulations in a position like this, it would be almost suicidal and would only set himself up for failure. See, I'm in a position where I can use my legs to easily attack my opponent. So there's a sense in which the moment you get your legs between yourself and your opponent,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05237735279144779,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 533.14,
+      "end": 563.2,
+      "text": "He can really only attack my legs with submission holds. He can't attack my upper body until he gets past my legs. He can't attack strangle holds or take my back until he gets past my legs. So it's this incredible safety valve whenever you're in bottom position. It greatly limits what your opponent can do in terms of offense. So there's this first element, this idea that it puts the strongest part of your body, your legs, against one of the weaker parts of your opponent's body, his arms and upper body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.012413780666417904,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 563.2,
+      "end": 585.42,
+      "text": "and it greatly reduces the kinds of attacks your opponent can bring to bear against you. For reasons like this, guard position is by far and away the favored method of fighting from underneath people. Reality is if you grapple long enough, you're going to find yourself in bottom position at some point.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07492315573770492,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 585.42,
+      "end": 618.03,
+      "text": "And it's up to you to fight from the best possible bottom position. And that, as we've been trying to point out, is going to be some variation of guard position. These guard videos will be essentially an attempt to flesh out a complete picture of how we can use these various guard positions to dominate from bottom position. What if I told you there was a fundamental contradiction built into the sport of Brazilian Jiu-Jitsu?",
+      "source": "SPEECH",
+      "asr_logprob": -0.02929687583714389,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 618.06,
+      "end": 648.14,
+      "text": "that some of the prime directors of the sport clashed with each other. Well, there is such a contradiction within jiu-jitsu. No one ever talks about it. No one ever seems to address it. And yet it strikes at the very heart of what we're going to be talking about with regards to guard position. What is this contradiction? In your first day in jiu-jitsu, you probably got taught something like this. You must get some form of dominant position",
+      "source": "SPEECH",
+      "asr_logprob": -0.05425781238824129,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 648.14,
+      "end": 678.51,
+      "text": "before you can attempt submission holds this is one of the great cliches of the sport and there's a lot of truth to it most of the time we are looking to get some kind of dominant position before we can go into various kinds of various kinds of submission hold you hear this all the time even white belts can repeat it like a mantra position before submission and yet we get told if we're in bottom position we should be attempting submission holds from bottom guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.02944548253941795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 678.51,
+      "end": 708.99,
+      "text": "If there's other options too, you can sweep people, you can stand back up to your feet, but submissions from guard are a big part of the sport. Now, you should also understand that by its very definition, guard is a neutral position. If you look at the way guard is scored in the sport of Jiu-Jitsu, this affirms immediately it is indeed regarded as a neutral position. If I come out at the beginning of the match and I pull guard, I don't score any points.",
+      "source": "SPEECH",
+      "asr_logprob": -0.030255011142284242,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 708.99,
+      "end": 738.29,
+      "text": "No one considers the act of pulling guard going into a dominant position. There's a reason why guard pulls or escapes back to guard don't score points. It's regarded as a neutral position, not a dominant one. You only get rewarded for dominant positions. If I pass your guard and get into side control and from side control to mount, I score because I've gone from a neutral situation to a dominant one. But if I just claw my way back to guard position from a bad situation, I score nothing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.044456846941085086,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 738.29,
+      "end": 768.35,
+      "text": "If I just pull guard, I score nothing. This is a recognition of the fact that guard is identified as a neutral position. Both athletes can do good things from there. Now, that should strike you as a clear contradiction. We get taught, first get dominant position, then attempt your submission holds. And yet, from bottom position, we're taught to attack out of a neutral position, guard. So there's a clear contradiction there. How are we going to resolve this contradiction?",
+      "source": "SPEECH",
+      "asr_logprob": -0.02254971575857413,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 768.35,
+      "end": 798.27,
+      "text": "is a big part of how this lesson plan throughout this video is going to be structured the fundamental problem of guard position is that by its very nature it's defined as neutral but we are supposed to attack from dominant positions from advantage situations or advantageous situations so how are we going to resolve this apparent contradiction the answer has to do with small movements",
+      "source": "SPEECH",
+      "asr_logprob": -0.03676970173483309,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 798.27,
+      "end": 825.38,
+      "text": "positionings and placements that we can make inside a neutral position so that we can get some form of advantage within what would otherwise be a neutral position a huge part of what we're going to be looking at throughout this video involves exactly this the attempt to make small micro adjustments within a neutral position that can make it weakly dominant",
+      "source": "SPEECH",
+      "asr_logprob": -0.033611238892398664,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 825.38,
+      "end": 851.06,
+      "text": "and if I can achieve even a small measure of dominance, then I can attack with a much higher percentage chance of success. Guard position per se doesn't confer any great advantage, but certain adjustments I can make within a guard position definitely do create a sense of advantage. Our job throughout this video is going to be to flesh out what are some methods we can employ, some concrete...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04654947811594376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 851.06,
+      "end": 883.39,
+      "text": "uh practical methods that we can employ to create advantage within what would otherwise be a neutral position now if god is as it's defined a neutral position and we're only supposed to in the sport of jutsu attack from dominant positions our whole question is how can we find dominance or advantage within a neutral position like god let's have a look at some concrete uh steps that we can make we'll be looking at these throughout the video let's give you a quick",
+      "source": "SPEECH",
+      "asr_logprob": -0.0421076944117905,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 883.39,
+      "end": 914.03,
+      "text": "a brief early look at some of them. Okay, working from a given guard position, in this case a closed guard. Here, I think most people would agree, neither one of us has any kind of measure of dominance over the other, and the point system would get to reflect that. If I pull guard in a position like this, I don't score anything. It's 0-0. This starts to change, however. If I could take one of my training partner's arms and bring it across the center line,",
+      "source": "SPEECH",
+      "asr_logprob": -0.11660879312290086,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 914.03,
+      "end": 942.48,
+      "text": "and then from here start to trap my training partner's arm across the body once the elbow passes the center line for the first time we start to get back exposure okay as a general rule in the sport of jitsu the closer we get to our opponent's back and the more angle angular advantage we can get our opponent the better things are going for us and so by bringing the arm across the center line we're starting to create a sense of advantage over our opponent the advantage of back exposure okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.0510179911448498,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 942.48,
+      "end": 969.73,
+      "text": "As I move further and further around behind my opponent, that measure of advantage increases to a greater and greater extent. Even if my opponent should go to recover now and start to bring his head back up, the arm position means that there's going to be a good opportunity now for other forms of attack. So, for example, a Jujugutami in this position. So once we start bringing arms across the center line, we're starting to create a sense of advantage over our opponent. So this is one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0885908049091978,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 969.73,
+      "end": 995.81,
+      "text": "very concrete sense and we'll be spending a lot of time later on the video on exactly this method of creating advantage another common easily attainable sense of advantage is to get opponent's hands down to the mat as long as his hands are in good grips on my upper body like so here he can be very very effective again you can quickly stand up and open up my guard but if i can start to work to get hands down towards the mat then things start to open up",
+      "source": "SPEECH",
+      "asr_logprob": -0.04033717246432053,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 995.81,
+      "end": 1023.84,
+      "text": "Once hands go down to the man, now it becomes possible for us to shift our body into various forms of attack, which greatly facilitate attacks from bottom position. Another form of advantage goes in the exact opposite of pulling the elbow across the center line. When our opponent goes to react and pull away from that, very often we can start to extend arms out and away. And once arms go away from the center line, then we can go into other forms.",
+      "source": "SPEECH",
+      "asr_logprob": -0.034379199788134585,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1023.84,
+      "end": 1054.83,
+      "text": "of attack out of this situation okay from here we've seen that once arms get pushed away from the body and out to the side then it becomes quite easy to go on the attack in various kinds of ways so if we get a hand out to the side like so away from the center line that's almost as good as getting elbows across the center line and from here there's a vast array of attacks that we can go to work with if we can get opponents stance broken so that their head",
+      "source": "SPEECH",
+      "asr_logprob": -0.042534722222222224,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1054.83,
+      "end": 1082.82,
+      "text": "is lower than their hips this too will confer a certain measure of advantage so for example if i'm able to get a solid collar grip on my training partner and he goes to stand up in my guard from a situation where he goes to stand if i can keep his head lower than his hips this will confer a certain measure of advantage which will make it relatively easy for me to go into various kinds of turning attacks into arm bars etc etc if my opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.04017856995483021,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1082.82,
+      "end": 1108.67,
+      "text": "Finds himself in a situation back down on two knees where I can take the lock of my feet from his lower back, which does very little to avert his posture, to one where I can get the lock of my feet over my training partner's shoulders, the so-called top lock. Now we control much higher on our training partner's spine. Understand your opponent's spine as a lever. Now we're up at the end of the lever.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02415154569892473,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1108.67,
+      "end": 1134.22,
+      "text": "When he tries to posture up and get away from us from here, it's very, very difficult. When I lock down here at the short end of the level, it's very easy for him to posture up. But the higher my lock goes in these situations, the more difficult postural defenses become. As my opponent tries to pull up and away from me, we can easily control his movement in ways which will quickly set up various forms of submission hold from bottom. So these are some very practical...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05028822815533981,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1134.22,
+      "end": 1158.51,
+      "text": "and easily attainable methods by which we can take a neutral position like guard and make small adjustments in the position of our training partner's arms, head, the relationship between his head and his hips, his hand position, et cetera, et cetera. We'll be looking at these in great detail later on the video, don't worry. And we can take a neutral position and turn it into a dominant position. It may not be dominant in the sense of...",
+      "source": "SPEECH",
+      "asr_logprob": -0.052734376307814676,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1158.51,
+      "end": 1181.55,
+      "text": "the mounted position is a truly dominant position the back position is probably the most dominant position so there might be what we call weekly dominant but that's fine weak dominance is better than neutrality and we can turn a completely neutral situation and turn into even a weekly dominant situation you're attacking chances and success rates are going to start rising very quickly",
+      "source": "SPEECH",
+      "asr_logprob": -0.04925896227359772,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1184.85,
+      "end": 1213.89,
+      "text": "Now, my goal in this video is to make you highly competent in open guard across the four main scenarios in which you can expect to find yourself against a talented opponent. No one's interested in you performing open guard moves on a complete beginner, some kind of neophyte. What we are interested in doing is performing your open guard moves on people that are good. Now, good people will go through four main scenarios with varying degrees of sophistication.",
+      "source": "SPEECH",
+      "asr_logprob": -0.036557404324412346,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1213.89,
+      "end": 1240.22,
+      "text": "you've got to know how to deal with these the content of this video is largely about dealing with these four situations but it would be nice if i explained to you what are the four scenarios what are we looking for uh before we get into the actual content of the video okay let's understand that anytime we're an open guard there are four main scenarios in which you need to be effective if you're ineffective in any one of these scenarios your opponent can use that against you and exploit that weakness okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.05046874858438968,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1240.22,
+      "end": 1270.5,
+      "text": "the first scenario is one where my opponent is standing over me this is arguably one of the trickier ones to deal with because your opponent has a mobility advantage he's standing and you're either on your ass or on your back okay so this your opponent definitely has some kind of mobility advantage in these situations and always what our first thought in these situations is how are we going to take away that mobility advantage the general answer to this throughout this video will always be the notion of connection",
+      "source": "SPEECH",
+      "asr_logprob": -0.021952311508357525,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1270.5,
+      "end": 1298.72,
+      "text": "I want some kind of connection to my opponent which takes away that mobility advantage that he has. Once I connect at four points with both of my feet and both of my hands, wherever he moves, he will carry me with him. So his mobility advantage is taken away from him because his moving around the mat simply carries me with him, regardless of whether I'm tied into his upper body or into the lower body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0630514730425442,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1298.72,
+      "end": 1323.5,
+      "text": "okay here he goes to move around same thing you're connecting this time at the lower body and as a result his mobility counts for nothing so long as we have connection you take away that mobility advantage if i lose the connection and now and now things can get ugly very quickly he can quickly form angles on me cover distance etc etc okay so that's the first and arguably the most common and arguably the most problematic scenario",
+      "source": "SPEECH",
+      "asr_logprob": -0.05200489466807928,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1323.5,
+      "end": 1353.73,
+      "text": "where our opponent is standing over us, where he has a mobility advantage that we have to negate through connection. Second very common scenario is one where our opponent drops to one knee. Now, there's different levels of sophistication with which our opponent can do this. If he drops to one knee and he's far away from me, this is not a particularly good thing on his part, okay? I can still move freely and it's relatively easy for us in these situations to go into all the offense that we're looking at in this video, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.04543585529583588,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1353.73,
+      "end": 1381.15,
+      "text": "That's typically not what a skilled opponent will do. Typically what they'll do is they'll close distance and they will use the connection of elbow and knee here to shut down my offense from open guard. And used in this way, this is an intelligent and well-reasoned approach on the part of my opponent. It presents certain kinds of problems to me that we'll look to overcome in this video. So again, if he's naive and there's distance between us and he goes down to one knee, well, he's just taking away his mobility advantage at no real benefit.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04186197898040215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1381.15,
+      "end": 1408.69,
+      "text": "and as a result it's relatively easy for us to go into all the offenses we'll be looking at in this video but used intelligently where my opponent closes this and connects elbow and knee and as a result his knee is on top of my hips his elbow blue tight was only he's going to be quite difficult to attack in these circumstances and we'll have to look at some specialized methods of attack later on in the video now the third uh scenario which you must be effective is where our opponent has two knees down on the mat",
+      "source": "SPEECH",
+      "asr_logprob": -0.10243867073103646,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1408.69,
+      "end": 1433.89,
+      "text": "Again, this can be done in a very naive fashion and can also be done in an intelligent fashion on the part of my opponent. If my opponent's naive and he's just on two knees in front of me, down on the floor, this is the most desirable situation from my perspective as the user of open guide. He's killed his mobility advantage. If he's on two knees and tries to walk around me, he's no faster than I am.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07962100841897599,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1433.89,
+      "end": 1448.66,
+      "text": "at least as fast as him on my butt as he is on two knees okay secondly by taking a kneeling position he's narrowed his base okay if someone stands up and spreads their feet they can have a very wide basin deep but when they kneel down",
+      "source": "SPEECH",
+      "asr_logprob": -0.06625884490193061,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1448.72,
+      "end": 1468.88,
+      "text": "their base becomes relatively narrow. If they do attempt to widen their base on the knees, they actually become very vulnerable to simple negative off-balancing. So it's not even smart for them to widen their base in those situations. So if someone is naive and just plants their two knees in front of you and gives you distance to work with, this is the most desirable situation.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09079527042997189,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1468.88,
+      "end": 1495.66,
+      "text": "This is a very, very good time for you to be attacking and taking it to your opponent. And we'll be looking at a bunch of simple ways for us to attack someone in these situations to put them down to the floor and take advantage of that naivety. Now, a more skilled and more tactically sound opponent can use two knees down on the mat to make things much more difficult for you than that. They're going to use, again, distance and connection to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.061040087857029655,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1495.66,
+      "end": 1522.74,
+      "text": "Use two knees profitably. Say for example, my opponent was in headquarters position, a split squat. Okay. And from here, he just dropped down to two knees. Now he's bound me up in a way where he's close enough to me that even though he's on two knees, I can't really take advantage of this. I can't just go automate into my sweeps. He's sitting on my leg. As he brings the knee forward and sits on my legs, it's hard for me to work so effectively from this position. Even worse.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11880387905342825,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1522.74,
+      "end": 1552.74,
+      "text": "when he gets a hold of my belt on the outside here and freezes me in place if he didn't do that then there's still things i could do from bottom position to to off balance him and cause problems okay but if he gets a situation where he sits on one of my legs two knees down and controls the outside of my hip this could potentially be a problem okay so again um if my opponent's naive and just puts two knees down like so this is open season at this point you just go outside attack and you can do whatever you want but if he's smart and he sits on a leg pins the leg down",
+      "source": "SPEECH",
+      "asr_logprob": -0.05226934491287148,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1552.74,
+      "end": 1580.91,
+      "text": "then it could be more problematic and so that's the third uh common scenario that we have to be effective with if we're going to call ourselves masters of open guard now the fourth scenario is arguably the most common in the modern sport of jiu-jitsu this is the split squat situation or often referred to as a headquarters this is a very good staging position for your opponent to enter into a wide variety of guard passes",
+      "source": "SPEECH",
+      "asr_logprob": -0.0699908105766072,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1580.91,
+      "end": 1609.84,
+      "text": "It's extremely popular in modern jujitsu and it's popular for a reason because it's damn good. It's an effective way to shut down a lot of my offense from open guard long enough for him to go into his guard passes. The idea behind a split squat is that my opponent partially sits on a hip by taking his foot to the same side as the hip that he's compressing. He joins elbow and knee so he has a good structure here and he has a hand available to either control my sleeve",
+      "source": "SPEECH",
+      "asr_logprob": -0.051971727041971116,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1610.32,
+      "end": 1638.94,
+      "text": "My knee at the outside, my knee at the inside, my collar. There's a bunch of different things. He goes collar, he'll probably go across and control the opposite hand, like so. And there's a bunch of things that my opponent can do out of this posture, okay? Now, this posture gives him the same kind of width of base associated with standing, but also the lowering of height of kneeling. So it combines the best of both worlds.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12789947962023548,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1638.94,
+      "end": 1667.12,
+      "text": "It also creates situations where he steals the inside position with his knee. It makes it impossible for me to go into many of his standard moves, smoking guard. Now, don't get me wrong. There's good things we can do from here, and I'll be showing you some later on in this video. Just because he gets here means it's over by any switch of imagination. This is a scenario in which you must be effective. You must be able to deal with this scenario. As things stand in this situation, I would give a slight advantage to my opponent here in this position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11744576791101251,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1667.12,
+      "end": 1696.58,
+      "text": "okay so a large part of what we're going to be looking at is how to take that advantage away from him in these situations and get back to situations where we have an advantage over our opponent okay we'll also look at some direct attacks out of this position but i cannot emphasize enough to you you must be able to deal with this commonly seen and very effective passing staging position on the part of your opponent okay so once again the four scenarios that we must be effective if we're going to make progress towards our goal",
+      "source": "SPEECH",
+      "asr_logprob": -0.0373722965327593,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1696.58,
+      "end": 1726.96,
+      "text": "of being an effective open guard player first scenario my opponent is standing over me second scenario my opponent on two knees third scenario my opponent posts one knee up like so and the fourth and arguably the most problematic scenario the split squad or headquarters position like so okay and from here in all four of these scenarios we're going to have to be effective much of the content of this instructional video is built around dealing with these four scenarios",
+      "source": "SPEECH",
+      "asr_logprob": -0.06529017901491552,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1726.96,
+      "end": 1754.61,
+      "text": "you must be effective against all four now we're about to start getting into the actual nuts and bolts of attacking from bottom position and uh and working effectively from underneath a tough opponent one of the key elements that's going to run throughout this video and throughout the rest of your time in the sport of jiu-jitsu is your ability to manipulate this the gi",
+      "source": "SPEECH",
+      "asr_logprob": -0.045216179873845345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1754.61,
+      "end": 1781.81,
+      "text": "okay so often i see people teaching the sport of jiu-jitsu and they do a fine job demonstrating the moves even concepts principles etc etc but no one ever sits you down one day and tells you how to grip the gi for maximum effect when i look around me all the time i see people wearing the gi but i see very few people truly using the gi",
+      "source": "SPEECH",
+      "asr_logprob": -0.04859058115933392,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1781.81,
+      "end": 1811.12,
+      "text": "There's a massive difference between putting the gi on and actually using it to maximum effect. And a big, big part of whether you can use the gi to maximum effect is how you grip it. The gi, in a sense, is just a mechanism that enables you to maximize gripping effectiveness on an opponent and he upon you. So a big part of your ability to succeed in the sport of jiu-jitsu is your ability to grip this uniform.",
+      "source": "SPEECH",
+      "asr_logprob": -0.028091756171210014,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1811.12,
+      "end": 1838.4,
+      "text": "with maximum effect let's start off by just talking about okay how we're gonna how we're gonna change you and make you a more effective gripper in the sport of jiu-jitsu um probably the single most effective uh uh or the single easiest element for a human being to grip since the dawn of time has been some form of rope okay um if you look at",
+      "source": "SPEECH",
+      "asr_logprob": -0.05152652187174872,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1838.4,
+      "end": 1863.55,
+      "text": "When you want to exert a strong pulling force upon something in nature, we almost always do it through some kind of rope effect. Understand that ropes that we use every day for pulling, climbing, etc., etc., can be mimicked in the jacket. There are certain elements of the gi which enable you to use similar pulling forces that you would on a rope for maximum...",
+      "source": "SPEECH",
+      "asr_logprob": -0.045358757243344656,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1863.55,
+      "end": 1896.77,
+      "text": "traction in whatever pull that you want to impart upon your opponent let's investigate this now when you look at the construction of a jacket you're going to start to notice a few things about it there are certain parts of the jacket that become very similar and create a rope-like effect that you can use with tremendous effect to control an opponent okay i'm going to point out some of the more obvious ones first the more obvious elements of the rope",
+      "source": "SPEECH",
+      "asr_logprob": -0.036670469835902865,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1896.77,
+      "end": 1930.69,
+      "text": "on a jacket are the lapels itself okay if you look at the lapels of a jacket they mimic rather closely the effect of a rope-like object the belt the lapels are essentially a belt woven into a set of sleeves and just as a rope can be pulled tight etc crossed or what have you so too can this lapel face me and so the lapel",
+      "source": "SPEECH",
+      "asr_logprob": -0.05489583323399226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1930.69,
+      "end": 1961.58,
+      "text": "provides a rope-like effect which can be used with tremendous effect upon an opponent okay so it's literally like a rope around your opponent's head and shoulders and it could be used just as a rope can be used to impart a tremendous pulling effect it can lift you right off the floor so too it can be used on our opponent to lift and move him right off the floor so that's the most obvious rope-like effect okay the second one if you just tuck everything in is your opponent's belt itself okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.05624241642292264,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1961.58,
+      "end": 1985.38,
+      "text": "the belt provides a rope facing this way which can be used to impart enormous control of your opponent's center of gravity the hips okay when he tries to move away from me this is just an incredibly powerful mechanism to draw people in okay even when he walks away on his knees and tries to move as far away from me as possible it's just such an easy way to pull someone in using that belt",
+      "source": "SPEECH",
+      "asr_logprob": -0.03981933444738388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1985.38,
+      "end": 2014.4,
+      "text": "okay so the lapel and the belt are the two most obvious senses in which there is a rope around your opponent's body one is around the head the lapel and the other is around his hips and center of gravity so understand this right from the start when someone puts a gi on they have a rope around their head and they have a rope around their hips and center of gravity now what are the two most important parts of the human body to control",
+      "source": "SPEECH",
+      "asr_logprob": -0.027622768225578163,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2014.4,
+      "end": 2044.24,
+      "text": "you want to control someone it's the head and the hips and so the gi presents an opportunity for you to put enormous amounts of control over an opponent through these rope-like effects of the lapel and the belt one for the head one for the hips now there's a third element of a rope-like effect woven into the gi which is much less obvious the belt and the lapel pretty obvious but there's a third one it's much less obvious",
+      "source": "SPEECH",
+      "asr_logprob": -0.04848845234221738,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2044.24,
+      "end": 2073.57,
+      "text": "This is the idea of a seam that runs down our opponent's sleeves. The seam of the jacket, regardless of manufacturer, runs down the back of the sleeve, like so. It presents a thinner rope, but it's a rope nonetheless, and it can be exploited with tremendous effect. Notice that the rope runs the length of the arm. I can grasp the seam right down here by the sleeve cuff, and when Matthias goes to pull his arm away from me,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03265380936985215,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2073.57,
+      "end": 2099.02,
+      "text": "it's incredibly difficult okay it's an enormously strong control of my opponent's arm that enables me to completely control his hand if he went for example to grip my hand he could never get to it because i control the the hand itself through his jacket and if i want to move his arm and take him out of balance it's so easy using this grip okay so too i can go higher on my opponent's sleeve and come up here to the tricep",
+      "source": "SPEECH",
+      "asr_logprob": -0.03793733170175034,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2099.02,
+      "end": 2126.29,
+      "text": "Now, when I grip the seam, I'm controlling the shoulder. I'm much closer to the shoulder now. So when I pull, the shoulder is taken out of position. So this too presents a rope on the back of my training partner's shoulders. When I control both of them, now I have complete control. You can see a line of tension running between my two hands, which gives me complete control of Matthias' two shoulders. When he tries to pull away from me and walk away, it's almost impossible.",
+      "source": "SPEECH",
+      "asr_logprob": -0.037073205673584235,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2126.29,
+      "end": 2156.24,
+      "text": "and we have a tremendous ability to turn his shoulders from one side to the other and create push-pull effects. So this is another sense in which the seam functions as a rope, and you must learn to exploit it. Predominantly, this will be done at the cuff here and at the tricep here. Now, there's another seam running through the jacket, which is, again, even less obvious, but equally important.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05159684057746615,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2157.17,
+      "end": 2186.34,
+      "text": "There is a seam that runs down the back of every sleeve. And there is also a seam that runs around the cuff of every sleeve. We have to be able to exploit this cuff. When I grip, it's like a rope around the end of my training partner's wrist. So that when I turn up and he goes to pull away, you'll see a line of tension runs through my training partner's jacket. And we can use this to completely control someone's ability to pull away from us and disengage. So we get an initial grip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.022020188053097346,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2186.34,
+      "end": 2212.64,
+      "text": "We turn it and create a line of tension running through our training partner's jacket that gives us tremendous control over our training partner's arms. Understand that I am not allowed in this water jiu-jitsu to put fingers inside my training partner's cuff. So we must always work on the seam on the outside, four fingers on the outside, like so. And as a result, we now completely control our training partner's hand. When he goes to grip me, it's so difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0761138625664286,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2212.64,
+      "end": 2242.77,
+      "text": "You have complete control. When he goes to yank away from me, it's so difficult. My whole body, if Mateus stands up and walks away from me, my whole body will move along the neck before the grip itself breaks. It's an incredibly strong and robust rope-like effect that we can use. So let's quickly summarize the four ropes of the gi. That just as we employ a simple rope to climb and exert tremendous pulling strength in everyday life,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05996295225988958,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2242.77,
+      "end": 2261.82,
+      "text": "and we can do it here in jiu-jitsu. The first and the most obvious is the lapel. That's essentially a rope around our training partner's head. When he tries to pull away from us, almost impossible. And we can use it to both pull and push to control our opponent's head and shoulders. The second is the belt.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0630806606967707,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2261.82,
+      "end": 2290.83,
+      "text": "which is a rope around my training partner's center of gravity and hips. When he tries to walk away or move him, it's so easy to draw him in using the belt. It's an incredibly strong control over your opponent's body. The third is the seam that runs down the back of every sleeve. And we can exploit this either at the end of the lever or up here at the shoulder girdle. And this provides tremendous control of an opponent with both pulls and pushes.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04778251104583644,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2291.22,
+      "end": 2318.93,
+      "text": "The fourth is this, the seam that runs around the cuff. And this provides hand control. When my opponent goes to grip you, it's so difficult. And when we want to grip them, it's so easy. So these are the four ropes of the jacket. And you must learn to exploit them for what they are. An incredible mechanism by which you can control the head, the hips, and the arms and shoulders.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03912908427247947,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2318.93,
+      "end": 2347.98,
+      "text": "And as a result, if you can control all four of these, you're going to start controlling people very, very well on the mat. And if you can control them, you can finish them. Now, understand that these are the main epicenters of grip control when we work with the jacket. But the true magic of the jacket, and indeed the pants as well, is that we can use a different form of gripping, flat gripping, which enables us to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.022194601369626595,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2347.98,
+      "end": 2373.42,
+      "text": "manipulate and control any part of my opponent's body that is covered by the material cloth of the gi. What is flap gripping? This is where we take four fingers and we use a thrust into the jacket to create a flap of cloth like so. It doesn't matter where you go. You can go literally anywhere on the jacket. Four fingers go in and create a flap of cloth.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05224609412252903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2373.94,
+      "end": 2400.45,
+      "text": "Now, as my opponent goes to pull away, we use that flap of cloth. In this case, I've chosen the elbow. When he goes to yank away, it's such a difficult thing. Now the elbow belongs to you and you can start moving people around the mat. If you come in this direction, we can use this at the pocket of our training partner's jacket. Here, I take four fingers and I put them in and I create a flap of cloth. When the task goes to pull away, I don't even have the lapel. We just have the...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09142562131251185,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2400.45,
+      "end": 2430.1,
+      "text": "the the flap of cloth and as a result we have tremendous pulling and pushing control of our opponent okay you turn around this direction please i can use this gripping here four fingers thrust into the back and as a result we create a flap of cloth when he goes to pull away from me now you've got tremendous control of your opponent okay you can easily start moving people around the mat you can use this in any way shape or form from the pants",
+      "source": "SPEECH",
+      "asr_logprob": -0.07769097396069102,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2430.1,
+      "end": 2459.34,
+      "text": "I go in four fingers, create a flap of cloth, and now I have a complete grip. If Matthias tries to walk his leg away from me, you see that I have complete control of it. We can use this to create a simple flap of cloth on 100% of the surface area of the body, covered by the jacket, to create instantaneous control. It's a tremendously effective method to come in and make grips on people. This does not rely on any rope-like effect, but rather on a flap of cloth.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0330239405872625,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2459.34,
+      "end": 2488.77,
+      "text": "here i create one at the back of the shoulders so i take four fingers thrust in lock there's a flap of cloth now as we go to moving around you'll see that i have complete control of the test two shoulders through this grip as a result we can start to turn people and get them out of balance okay so when it comes time to grip the gi the two dominant strategies that we go to employ are to first to employ the rope-like elements of the jacket",
+      "source": "SPEECH",
+      "asr_logprob": -0.08939144454504314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2488.77,
+      "end": 2511.3,
+      "text": "these are the lapels which control the head the belt which control the hips the seam that controls everywhere from the hand to the shoulders and the cuff seam which gives hand control then as a distinct category of grips we can use flaps",
+      "source": "SPEECH",
+      "asr_logprob": -0.054093071300050484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2511.3,
+      "end": 2538.77,
+      "text": "of cloth which are created when we take four fingers and thrust them anywhere into our training partner's jacket and create a flap of cloth which gives control of that area that we happen to have grip here i've chosen the forearm he goes to yank away and you see it's almost impossible okay and so by gripping in this manner you can get tremendous pulling and pushing power on the the entire extent of your opponent's body",
+      "source": "SPEECH",
+      "asr_logprob": -0.040257353993023146,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2538.77,
+      "end": 2568.24,
+      "text": "once you understand these subtleties of gripping you're going to become a much much more effective player down on the mat i often have my students warm up before class just with simple gripping drills which we usually practice in the standing position where they will come out and just make grips upon each other and they just practice coming out and getting a good grip and seeing the grip through motion and playing with the grip in various ways and they grip up in various",
+      "source": "SPEECH",
+      "asr_logprob": -0.02976392646846564,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2568.24,
+      "end": 2599.54,
+      "text": "ways shapes and forms to get good control of their opponent and walk around with each other just like so now you can see my hands are working in an efficient fashion i found two rope-like effects on my opponent when he goes to yank away from me you see me have excellent control and as a result we're going to move the opponent around the mat and insert tremendous positional control over him okay all of these same gripping strategies work just as well down on the floor when i lock up",
+      "source": "SPEECH",
+      "asr_logprob": -0.06675781399011611,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2599.95,
+      "end": 2629.12,
+      "text": "Like so, when he goes to pull away from me, it's so difficult. And from here, he can be very, very effective from bottom position. We just practice these various kinds of gripping movements, controlling the rope-like elements of the gi, or creating flaps of cloth from where we can go to push, pull, take people out of balance, etc, etc. Understanding how to truly use the gi is a huge, huge part of your development. Focus first.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07552083604263538,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2629.12,
+      "end": 2660.62,
+      "text": "on identifying and manipulating the rope-like elements of the gi as you gain an expertise start experimenting with creating flaps of cloth using a four finger thrusting grip which will make any part of the gi an effective push and pull instrument and you can use these in a multitude of different ways that we'll be looking at throughout this video now let's go into what i believe is the most significant part of this video",
+      "source": "SPEECH",
+      "asr_logprob": -0.04682736203256177,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2662.13,
+      "end": 2692.26,
+      "text": "Most open guard videos will simply show you a collection of moves, and that's fine. You learn a few moves here, you learn a few moves there. Sometimes they work, sometimes they don't. But in truth, I could sit here all day and show you open guard moves, and none of them will work in a competitive situation with a resisting opponent, because they lack the key ingredient that truly makes the moves of open guard and the position in general effective. This is the notion of Kazushi.",
+      "source": "SPEECH",
+      "asr_logprob": -0.027666110690068274,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2692.26,
+      "end": 2724.48,
+      "text": "off balancing. Let me put it to you this way. You can know a given move and be completely unable to apply it in a live situation because your opponent's stance and balance is strong. It's extremely difficult to apply even the most basic moves of jiu-jitsu in someone who's in a strong stance and strong sense of balance. But it's incredibly easy to perform those same moves on someone whose stance is broken",
+      "source": "SPEECH",
+      "asr_logprob": -0.04894037296374639,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2724.48,
+      "end": 2752.22,
+      "text": "and they're out of balance that's going to be the determinant of whether you're successful or a failure from open guard can you break your opponent's stance and can you break his balance this is referred to as kazushi which applies to the idea of breaking both stance or balance now you'll often hear people say okay balance breaking is important i understand that and then they never teach it to you",
+      "source": "SPEECH",
+      "asr_logprob": -0.04267207127583178,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2752.22,
+      "end": 2780.99,
+      "text": "They never give you the concrete steps that actually enable you to break someone's balance under pressure. You hear people throw the word around. Kazushi, it's really important. But they never actually show you how to generate Kazushi, how to create it. I want to do exactly that for you now. I want to show you the concrete steps that actually enable you to take a resisting person and break their balance, break their stance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.022351212046119603,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2780.99,
+      "end": 2811.39,
+      "text": "I'm going to do it first in a general way, and then I'm going to show specifically how to do it from each one of the various guards that we employ throughout this video. Because I promise you, if you can break a man's balance, you can do whatever you want with them in an open guard situation. If you can't break their balance, chances are they'll do everything they want to pass your guard. Let's start off with just the notion of the raw materials.",
+      "source": "SPEECH",
+      "asr_logprob": -0.024926516753022033,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2811.39,
+      "end": 2843.31,
+      "text": "of breaking someone's balance from an open guard situation. The fundamental raw materials that you must work with are the shoelaces of your feet and the soles of your feet. Your shoelaces can be used to pull on an opponent's legs and the soles of your feet can be used to push on an opponent's legs. And between the pull and the push, you can create substantial amounts of Kazushi on an opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0421128859010975,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2843.31,
+      "end": 2873.73,
+      "text": "and start tripping and off-balancing them very, very quickly. If we have a standing opponent in front of us, when we use our feet, stand feet apart, when we use the shoelaces of our feet, it's important we develop the idea of flexing our toes back towards ourselves so you can form a hook on a training partner's leg. When we go to pull the leg, nine times out of ten, the geography that you're working with,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03804607765406978,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2873.73,
+      "end": 2899.14,
+      "text": "is that between the knee and the ankle that's where we do the pulling when we do the pushing we contour the sole of the foot around our training partner's thigh and we work between the hip and the knee so when we push it's typically between the hip and the knee with the sole of the foot and when we pull it's typically between the knee and the ankle with the shoelaces of the foot",
+      "source": "SPEECH",
+      "asr_logprob": -0.01961360992975982,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2899.14,
+      "end": 2928.22,
+      "text": "And between these two, you'll be pleasantly surprised what kind of a pull you can get to off-balance someone and what kind of a push you can get to off-balance someone. Okay? Now, if that's the raw material we work with, what are the symptoms of Kazushi? What lets you know you've been successful with a Kazushi on your opponent? Simple. If you can put his hand on the mat, you've knocked him back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02724202514703696,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2928.22,
+      "end": 2958.06,
+      "text": "in a way where he had to stabilize himself with a hand then that's been a successful attack on your opponent's balance if you can make your opponent take a step that's a successful attack upon your opponent's balance if you can drop him to a hip that's a successful attack upon his balance if you can drop him to an elbow or in extreme cases down to his head those are very successful attacks on his balance but nine times out of ten what it requires",
+      "source": "SPEECH",
+      "asr_logprob": -0.04141464941604163,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2958.06,
+      "end": 2988.91,
+      "text": "for for you to say you've been very successful with some kind of kazushi attack upon your opponent is the ability to put his hands on the mat or to make your opponent take a step i'm going to say that again because it's extremely important for everything you do from open guard you know you've been successful with some kind of attempted kazushi upon your opponent if you can make his hands touch the mat or make your opponent take a step forwards or backwards if you can do those two things you're gonna you're gonna",
+      "source": "SPEECH",
+      "asr_logprob": -0.027822819274832617,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2988.91,
+      "end": 3014.66,
+      "text": "be very very successful from open guard situations okay so let's start looking at this now okay from any given um situation where i have an opponent in front of me um from any given guard one of the most desirable things i can do is to be able to determine where and when my opponent is stepping so for example if i'm holding him like so and his foot is far back",
+      "source": "SPEECH",
+      "asr_logprob": -0.023309004762651103,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3014.66,
+      "end": 3043.82,
+      "text": "I can make my opponent take a step towards me, make your body as resistant as possible. You don't want to be stepped forward. If I pull my left hand to my right hand, he's got to take a step. So that would be a good example of Kazushi. If my opponent doesn't take a step, he's going to fall flat on his face. So the fact that he had to take a step to recover balance means I broke his balance. So there's a sense now in which I am determining where he stands.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03456333721987903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3043.89,
+      "end": 3072.5,
+      "text": "And if I can command where he stands, I'm going to have an easy time taking my opponent out of bounds and knocking him down to the floor. This can be done in different directions. So, for example, from Dalla Jiva situations, if I have a grip on my opponent, doesn't even matter which side we're gripping, from here, if I can push on my opponent and get my band stepping backwards, now we can come up into situations where we can go on the attack. So I'm forcing him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07251420799981464,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3072.5,
+      "end": 3100.38,
+      "text": "to take a step backwards so this would be another example of forcing my opponent to take a step here i use the sole of the foot to push and as a result we're able now to force my opponent into a stance that he didn't want to adopt i forced him to adopt that stance and as a result from here we can go on and continue in various kinds of attack so if i can make my opponent step wherever and whenever i want that's a huge thing for my success or failure from open guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.028320312244342824,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3100.38,
+      "end": 3129.36,
+      "text": "okay if i can trip my opponent using either the shoelaces of my feet like so or using the soles of the feet and off balance my opponent's hands to the mat that's a huge huge thing okay i'll say this again if you can snap your opponent's hands down to the mat at will if you can make your opponent take a step either forwards or backwards at will",
+      "source": "SPEECH",
+      "asr_logprob": -0.022160456611368902,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3129.36,
+      "end": 3157.23,
+      "text": "you are going to be highly successful from open guard. You are going to find it's very easy to employ all of the moves that I show you throughout this video. If you can't do those things, you'll win some, you'll lose some. Sometimes the move will work, sometimes they won't. We're going to look now at each one of the specific guards that we use throughout this video and show how Kazushi is used for each one of them.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03196207728857795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3160.88,
+      "end": 3183.01,
+      "text": "Now, we look at the idea of Kazushi. We've stated it's incredibly important and that the successful application of all of the moves that we're looking at from open guard in a live competitive situation almost always relies on your ability to create an off balance in your opponent that either forces a hand to the mat, drops their ass to the mat going backwards.",
+      "source": "SPEECH",
+      "asr_logprob": -0.056165539433021806,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3183.01,
+      "end": 3209.84,
+      "text": "or forces them to take a step to catch their balance if you can do these things reliably against tough opponents you're going to have a lot of success from open guard let's quickly look at some of the main forms of guards that we're going to be using throughout this video and just show the most basic elements of kazushi so we can snap hands down to the mat drop them on their butt or put a shoulder down to the floor break their balance in some way and make them step forwards or backwards",
+      "source": "SPEECH",
+      "asr_logprob": -0.02612546455151964,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3209.84,
+      "end": 3237.1,
+      "text": "This is going to be the raw material that you work with to apply the moves later on in the video. So let's look first at the guard, which I'm suggesting throughout this video is the single most important open guard that you work with. This is on a standing opponent. And we have a cuff grip on one side. We have a cross collar grip, just like so. And from here, I have a foot and my training partner's bicep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03828938720592608,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3237.1,
+      "end": 3265.39,
+      "text": "So when my opponent goes to pull away from us here, you have excellent control of the head through the cross collar grip. You have excellent control of the lead hand here, which controls my training partner's elbow. And you have excellent control of the far elbow through your foot on the bicep. If Mateus goes to pommel his hand out, we have to make sure that our foot, moving around, our foot follows our training partner's hand. I kind of set my foot stationary and he just goes right through and controls it. So always you want a sticky foot right here in the bicep and elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04348352713178295,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3265.39,
+      "end": 3295.38,
+      "text": "Now, this foot can change position. It can be starting here on the bicep, but at any given moment, I can just place my foot here on my training partner's thigh. Notice that when I do so, I contour my foot to Matthias' thigh. I don't just put my heel where it can slip off. I don't put my toes on where it can slip inside. I physically grab his leg just like so. And look how easy it is for me now to simply push on my training partner's thigh and snap his hands down to the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03358062068704797,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3295.38,
+      "end": 3325.09,
+      "text": "Okay, it's just such an easy thing for us to do. And this will set up almost all of the main attacks that we work with from this position. So let's say we start off with an opponent here working from guard. He goes in to grab my D-pants, for example. And from here, we're snapping grips off and moving around with our training partner. We get a foot in place, we move our way up, and we go into this position here. See, base is out and gets into a wide pound with strong base. We're looking to break his balance and get his hand down to the mat. So we place our foot on board, and then from here, let's push.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07073479810276546,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3325.09,
+      "end": 3352.3,
+      "text": "and we snap the hand down to the floor. Once his stance is broken in this way, you're going to find it's very, very easy to go into a wide array of attacks from this position that we'll be looking at later on in the video, okay? So that's a simple method of attacking. I often refer to this as he's a guruma, okay? He's a guruma is normally done as a throw in the standing position where we get a hold of a training partner, and we block our training partner anywhere.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05709402775391936,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3352.3,
+      "end": 3380.9,
+      "text": "around the knee region and as a result we're able to go through and block and knock the man down to the floor okay but it can also be done down on the mat the idea is that we push hiso means knee we push on our training partners thigh just above the knee and move our opponent around and stumble them down towards the floor so here we are we start off he's got his feet far back and we're working in a fairly standard kind of open guard situation we just place our foot right there at the knee push",
+      "source": "SPEECH",
+      "asr_logprob": -0.07710280304200182,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3380.9,
+      "end": 3405.1,
+      "text": "And as a result, we're able to take that man out of balance. Whenever we make the push, you want to make sure it's a push and not a kick. We never kick our training partner. It's always a good, healthy push that brings his hand down to the mat. That's going to lead into all the various switches, moves, et cetera, et cetera, that we employ from open guard situation. So that's a simple, practical way to get our opponent's hand snapped down to the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.037109375482908,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3405.1,
+      "end": 3434.43,
+      "text": "in this very very common guard situation another obvious candidate here is de la java guard when we work from de la java guards we've got our foot locked around our training partner like so we could have any vast number of different grips from here we can be gripping the deep pants gripping the sleeve there's a vast number of ways we could work but once again we can take our foot and place it right here in our training partner's thigh and that same principle of pulling with our",
+      "source": "SPEECH",
+      "asr_logprob": -0.09659090728470773,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3434.43,
+      "end": 3464.51,
+      "text": "cross lapel grip and pushing on the thigh with a Hezoguruma type action. As a result, we can snap our opponent's hand down to the mat. In addition, we can create situations where gripping a hold of sleeves, we can make the man take a step in a given direction. I push and I step, I make him step backwards, and as a result, we're able to come up and into various forms of attack from open guard. So these are simple ways in which, from a De La Riva type situation, we can get our opponent's hands",
+      "source": "SPEECH",
+      "asr_logprob": -0.11395919175187419,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3464.51,
+      "end": 3487.39,
+      "text": "down to the man by pulling here while we apply the Hezogoruma action or I can not pull so much just push and as a result we can go from a De La Heta type guard to a sit-up type guard okay and work from this position so again we're getting the man stepping where we want him to step we're snapping hands down to the man and we're getting that man out of balance okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.16352371306254945,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3487.39,
+      "end": 3508.08,
+      "text": "another classic example of making people step getting them out of balance occurs in spider guard situations now we're going to be looking at quite a few different variations of spider guard here's a commonly seen one but we have a straight collar grip and a grip here on our training partner sleeve cuff and as a result we're able to get into this grip here just like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.04374465019735571,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3508.08,
+      "end": 3536.67,
+      "text": "From situations like this, it's pretty easy for us to get our opponent stepping and moving. If his feet are far back from us, it's not a difficult thing for us to use this action to get that man stepping, getting hands down to the floor, making him take a step forward with his feet. And as a result, we can easily snap hands down to the mat. And from there, as a result, we'll be able to go into various forms of attack from open guard situations. We can change this into double cuff.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05085163422532984,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3536.67,
+      "end": 3560.72,
+      "text": "Spider guards. And once again, from situations like so, it's not difficult for us to make our opponent take a step forward when we get inside and get those feet moving. And as a result, we're determining where and when he steps. This can be extended when we go through and add the idea of a lasso guard. And from here, once again, we can even step people all the way down to the shoulder. They come back up to their feet.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06801707474226804,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3560.72,
+      "end": 3580.24,
+      "text": "Now you're really breaking their balance. Okay. You're not just getting hands down to the mat. Now you're getting shoulders and elbows, even foreheads down to the mat. The idea is as I get an angle on a given training partner from here, it's not difficult for us to start sending the man over and breaking balance in ways that we bring her all the way down to the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11511671381542482,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3580.5,
+      "end": 3604.99,
+      "text": "X guard is another fine example of a given guard where I can snap my opponent both forwards and backwards, make them take steps, snap hand down to the floor, and exert considerable kazushi control over an opponent. So if we start off in a classic X guard type situation, we have our hand here around our training partner, blocked above the knee, a foot behind our training partner's knee like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05826430686985154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3604.99,
+      "end": 3634.77,
+      "text": "and our legs forming the shape of an X. From here, it's not a difficult thing for us to bring knee and ankle together and extend and lift our training partner's foot and force the hands down to the mat. I can trip my opponent backwards and make his butt touch the floor by sliding the foot down and breaking his balance backwards. It's an easy thing from here to make our opponent take a step away by extending or by bringing knees into chest to take a step in towards us.",
+      "source": "SPEECH",
+      "asr_logprob": -0.046836322929599494,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3634.77,
+      "end": 3663.22,
+      "text": "So we can bring a foot closer and knock the man down. So X guard two is a classic example of a guard where by extending my legs or contracting my legs, make my opponent put a hand on the floor. By tripping with my feet, I can put his buttocks on the floor. By extending or contracting my legs, I can make him take a step forward or back. So once again, from the classic X guard situation, we're in here and here. Look out by lifting and extending.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03486143706260987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3663.22,
+      "end": 3690.94,
+      "text": "I can snap both hands to the mat. By dropping a foot down, we can make him snap down to the buttock. And we can make an opponent take a step away, like so. And we can make an opponent take a step towards, like so. And as a result, it's an easy thing for us to not get man out of balance. So too with ashigurami. From a situation where I...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08381076140536202,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3690.94,
+      "end": 3718.06,
+      "text": "I have an opponent standing over me. It's an easy thing from here to create strong off-balancing with Ashigurami. Look how by turning out in this direction, I force his buttocks and a hand down to the floor, and we knock that man down to the mat. Another way we can use it, I can place my foot in the cross-buttock position and bump forward and force his hands down to the mat and force him to take a step forward with his legs. As he goes in to recover, now we're getting off him backwards.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08450520976136128,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3718.06,
+      "end": 3739.89,
+      "text": "And by applying forces in these different directions, you're forcing your opponent to take a step, snap a hand defensively to the mat, or drop to his buttocks on the floor. If we can do these things reliably from the various guard positions that we're going to be using throughout this video, force an opponent's hand to the mat, force an opponent to sit down to a buttock, force an opponent to take a step, you're winning the Kazushi game.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03955078225582838,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3739.89,
+      "end": 3767.94,
+      "text": "If you can do these things consistently on your toughest opponents, you're going to find all the moves that we employ throughout this video are so much easier to apply and so much more successful in the application that it will transform your open guard game. I urge you to make a serious study of this idea of Kazushi. Know that success consists of snapping hands to the mat, dropping your opponent's butt to the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.048299632177633396,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3767.94,
+      "end": 3799.86,
+      "text": "making them take a step to recover their balance. If you can do these things, you can win from open guard. Now, another crucial principle for your open guard development is the feet off the floor principle. I don't care how strong, tough, well-balanced your opponent is. If you get his feet off the mat, that's a serious problem for your opponent. If you can lift your opponent's feet off the mat,",
+      "source": "SPEECH",
+      "asr_logprob": -0.035968223314606744,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3799.95,
+      "end": 3827.68,
+      "text": "Unless your opponent is extraordinarily skilled and talented at returning to the ground in good position, nine times out of ten, you're going to sweep them over and get your points. It's just a huge, huge advantage mechanically to take your opponent's body off the mat. Remember, there's two things in grappling we've got to be connected to. You've got to be connected to your opponent, and you've got to be connected to the floor, because those are the two things which enable you to exert control over an opponent.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04970613395402191,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3827.68,
+      "end": 3856.18,
+      "text": "The moment your opponent's feet and body leave the mat, one of those is gone. And now, unless he has extraordinary skills, he's going to fall as a result. The quintessential example of your opponent's feet leaving the mat is going to be Tomoe Nage. There are many other examples, but Tomoe Nage is the one we focus on in this video. The idea is simple. As long as my opponent's feet are rooted to the floor, standing square, standing.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04725796681847058,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3856.75,
+      "end": 3880.98,
+      "text": "As long as my opponent's feet are rooted to the floor, he has some degree of base to work with. And there's some degree to which he can keep his balance above me. But the moment we get in on a training partner and we start taking his feet up off the floor and he loses that critical connection with the mat, that's when things start going south for our training partner.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03426408326184308,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3880.98,
+      "end": 3907.31,
+      "text": "once the feet come up off the floor you can turn a man in any given direction and you can land him on your left side you can land him on the right side at this point you pretty much own your opponent okay there are yes there are counters here there's handstand counters out of this cartwheel counters but these are difficult to employ and rather easy to counter on my end too but in a situation like this where we put our training partner over",
+      "source": "SPEECH",
+      "asr_logprob": -0.05065247088998229,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3907.41,
+      "end": 3932.13,
+      "text": "Feet off the floor is just never a good thing mechanically for your opponent. It just completely subverts his ability to create a base of support underneath himself and recover from the initial sweep attempt. Another classic one here if I have a standing opponent on top of me, a shin sweep. When we get double shins inside here and get a hold of both of our ankles, a common thing here is people go and grab our lapels. Not a bad response on their part because now it connects them to me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06555866977235056,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3932.13,
+      "end": 3957.15,
+      "text": "okay as a result it's a little harder for me to knock them down to the floor but you can see in situations like this it's not a difficult thing for me to take my training partners two feet off the mat and once the feet go off the mat i don't care how hard he holds on to my lapels i don't care what he does with his base he's going for a ride he's going to fall down okay um in the case of even the humble tripod sweep if i have an opponent",
+      "source": "SPEECH",
+      "asr_logprob": -0.045973558408709675,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3957.15,
+      "end": 3984.02,
+      "text": "working here in front of me there's ways to manipulate a tripod sweep where i can get both of my training partner's feet off the mat okay if i have my opponent like so and i take his foot and physically lift it up off the mat while i take his second foot and physically lift it up off the mat you go from a fairly innocuous looking tripod sweep where typically only one this is a standard tripod sweep now one foot comes off the mat and the guy falls okay but you can",
+      "source": "SPEECH",
+      "asr_logprob": -0.04450757666067644,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3984.02,
+      "end": 4013.17,
+      "text": "greatly increase the amplitude and the effectiveness of the tripod sweep by actively pulling both feet off the mat at the same time and you'll notice you get a much more dramatic sweep which is far harder for your opponent to counter and resist than a standard one anytime you can get your opponent's two feet off the mat it's money in the bank it's going to be a tremendous addition to your overall effectiveness sweeping people from open guard when you can get those feet off the mat do it",
+      "source": "SPEECH",
+      "asr_logprob": -0.03653971497745564,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4017.23,
+      "end": 4024.69,
+      "text": "A truly important principle in the application of your sweeps from open guard is going to be the double direction principle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04136149073019624,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4024.69,
+      "end": 4048.93,
+      "text": "This is the idea that the most efficient applications of forces upon our opponent are typically referred to as coupled forces, where you have a force going to the east and a force going to the west at the same time in different locations. It creates very strong turning forces upon your opponent. Just as two hands on a car wheel, when you want to turn a car rapidly, better to have two hands going in.",
+      "source": "SPEECH",
+      "asr_logprob": -0.033273719430687916,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4048.93,
+      "end": 4074.29,
+      "text": "One pushing, one pulling in opposite directions creates a much stronger turn than a single hand on the wheel. So too when we go to sweep people. If I just put a pushing force on my opponent in one direction, that's one thing. But if I put a pushing force on one part of his body and a pulling force on the other, we tend to get much better reactions. So for example, with Matthias, he's on front of me on two knees and he puts his knee up like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04430803684961228,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4074.29,
+      "end": 4103.76,
+      "text": "if i just make a strong stance matthias if i just push on matthias with my right hand okay that's one thing okay i'm pushing him i'm exerting a good force but you can see the application of force is not particularly efficient insofar as it doesn't create a coupled force on the man but if i have a pushing force on one part of his body and a pulling force on another part of his body now even small applications of force will drop the man down to his butt",
+      "source": "SPEECH",
+      "asr_logprob": -0.04463744069476729,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4103.76,
+      "end": 4133.54,
+      "text": "okay because we have a push with one hand and a pull with the other whenever possible we want to employ this principle of coupled forces or double direction forces okay two different forces in two different directions at the same time on two different parts of his body this creates tremendous turning effects on an opponent which are very very difficult for my opponent to stop in terms of sweeping potential so if we have a training partner on two knees a classic example",
+      "source": "SPEECH",
+      "asr_logprob": -0.028343023407424606,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4133.54,
+      "end": 4161.65,
+      "text": "of uh double directionality in in forces might be for example uh a spider scissor sweep where we put a foot here in our training partner's bicep and from here i come down to the side and onto my elbow as my training partner's elbow goes high up above his head now just look in the direction of the of the sweep where i want my training partner to land you can see i've got a left foot pushing over here to the east and a right leg hooking over here to the west okay so that",
+      "source": "SPEECH",
+      "asr_logprob": -0.05355578215322762,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4161.65,
+      "end": 4183.47,
+      "text": "One foot is pushing in one direction, the other foot is hooking in the other. And as a result, you get a very strong turning force that knocks our man down to the floor. That would be one fine example. Any form of scissor sweep is always going to be a very good example of double directionality in operation. In sumigashi, if I get a hold of my training partner and I put...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06014737258241935,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4183.47,
+      "end": 4208.0,
+      "text": "my training partner up into a tripod position like so here my left foot is exerting a force in a given direction okay but if my right foot comes out and hooks onto my training partner's legs so that is my left foot lifts to the east my right foot goes to the west and we knock him down very very easily this can be done in many ways with sumigation okay um so anytime we get this opportunity",
+      "source": "SPEECH",
+      "asr_logprob": -0.05977032952998058,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4208.0,
+      "end": 4240.59,
+      "text": "to exert a force in one direction and then use another part of our body on another part of his body to go in the opposite direction at the same time that's money in the bank okay you're going to get much better sweeping effects using this method than just applying a single force on one part of your opponent's body look for double direction whenever you can it's a vital vital part of your open guard development another truly important principle with regards your development from open guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.027135970665419354,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4240.59,
+      "end": 4271.22,
+      "text": "is the arm trap principle. And there's two figures heavily in this video. The idea behind an arm trap is that whenever you go to sweep an opponent from open guard, his primary forms of defense are to base out with a leg or an arm in the direction of the sweep. Okay, so for example, if I'm going for a standard form of sumageshi, down the knees, on a training partner, if I control the arm, he's got to base out with his leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06602328584766855,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4273.49,
+      "end": 4301.52,
+      "text": "If I don't control the arm, he'll just base out with the arm and kill the sumageishi right there. So you can see what happens here. Whenever you go to sweep a given opponent in a given direction, he's either got to post out with a leg or an arm in the direction of the sweep. The arm is one of the best methods for my opponent to post out. In the case of sumageishi, I need my opponent's head to be lower than his hips for a successful sweep. When I can do that,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03475871022823637,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4301.81,
+      "end": 4335.6,
+      "text": "I'll put the man over every time. But when my opponent can put his arm successfully on the floor, I can never get his head lower than his hips. And as a result, the move is now doomed to failure. I'm going to have to switch off to something else now. But what if I were to take my opponent's arm on a given side and trap it across my center line, like so? Now he would have no capacity to base out on the side of that trapped arm. In this case, it's Matthias' right-hand side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03892895413769616,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4335.73,
+      "end": 4364.38,
+      "text": "If you can ever get your opponent's arm across the center line into an arm trap by any given method, I'm demonstrating one now, you're going to be able to sweep a lot of people. I'll demonstrate it on the other side so you can see from the camera. Here I have an opponent in front of me. I go through and I take my training partner's hand across the center line. I bring him in chest to chest and I lock.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06270559085042852,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4364.38,
+      "end": 4393.9,
+      "text": "my training partner's arm in place. If Mateus tried to pull his right elbow out, it's blocked by my elbow. All I have to do now is take his hips up higher than his head. So when Mateus reaches for the floor with his feet, he can't make contact with the mat. From situations like this, Mateus has no capacity to base out with his right arm. He can try to base out with his right leg, but it can't reach the mat because I'm holding his hips higher than his head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04145551909197558,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4393.9,
+      "end": 4424.37,
+      "text": "And as a result, the sweeps come so easy off these arm traps. There's just no real line of resistance. And as a result, we get beautiful sweeps to the mat. Regardless of how you do it. It's coming on this side now with fancy. There's many different ways to do this, but they all have a common feature. Our training partner's elbow going across the center line. Okay? Regardless of whether I attack with straight sumageshi or a yoko sumageshi in this case, the arm is trapped across my body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11853448404320355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4424.37,
+      "end": 4455.31,
+      "text": "When Matthias tries to base out, it's so difficult on that side. He knows I'm sweeping to the right, but the right arm is trapped across my center line, so there's no basing out on his part. If he tries to base out the right foot, it's inadequate. You can easily take the man over in the direction of his trapped arm. Whenever you can trap the arm across the center line, you'll always find that sweeps in that direction are radically easier than in cases without a trapped arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.048989393568913873,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4455.34,
+      "end": 4483.28,
+      "text": "Use the arm trap principle from open guard whenever you can. It's particularly important in situations where your opponent is on two knees. It's mostly utilized in cases of sumigeshi or hook sweeps, which we'll heavily emphasize in this video. Again, whenever you can get an arm trap upon your opponent, use it to sweep in the direction of that trapped arm. You'll soon find your sweeping percentages radically increase with the use of this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06069711522086636,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4483.28,
+      "end": 4514.59,
+      "text": "excellent excellent sweeping principle another crucial principle which often manifests itself in open guard sweeps is the action reaction principle as you learn the various sweeps from open guard there's a natural tendency that we all have to try and perfect the mechanical details of the move to the point where you can break through resistance and just sweep your opponent anyway that's a good thing",
+      "source": "SPEECH",
+      "asr_logprob": -0.040768045984523396,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4514.59,
+      "end": 4544.56,
+      "text": "That's an important part of your development and not something you should avoid. However, there's also the reality that our opponents are very talented and they know the same moves and they know the resistance to them. They know how to stop and counter them. So there has to be a development on your part insofar as you want to perfect the mechanical details of the move, but also recognize the reality that when you run into a sufficient level of resistance, you've got to go with the resistance rather than just try to smash through it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.023863636956296185,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4545.14,
+      "end": 4572.67,
+      "text": "This becomes very, very important as the level of your jitsu increases and the level of your opponents increases. So, for example, I have a standing opponent in front of me. From here, I'm working with double koji. When I pull my training partner in towards me, my intention is to pull him onto my open guard. Now, Matthias knows that, and so very often what he'll do is start a strong pullback reaction.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0646421338922234,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4572.67,
+      "end": 4595.65,
+      "text": "okay and perhaps he might even try to go and break my grips now by taking two hands on and popping the hand off okay you can see what's happening here i'm trying to pull matthias onto my open guard my intention here may be for example to pull him into ashigurami okay that that might be one thing i could do here i could pull matthias in from this position fire up into ashigurami and then go for our various attacks from here so",
+      "source": "SPEECH",
+      "asr_logprob": -0.08003826454585912,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4595.65,
+      "end": 4624.32,
+      "text": "you know you hit the move successfully two three four five times and matthias is highly intelligent and very skilled and he starts to realize okay i see what he's trying to do he's trying to pull me into his ashikorami so when i make contact here he starts pulling away from me and you can see the weight is going on to the heels what i need is matthias's weight on his toes that's what makes it easy for me to take him out of balance and pull him into whatever open guard i want to okay so matthias recognizes this and",
+      "source": "SPEECH",
+      "asr_logprob": -0.0477430554281952,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4624.32,
+      "end": 4651.34,
+      "text": "He starts a defensive action where the weight sinks onto the heels, the buttocks come down, and from here he pops my grip off, boom. And now he's successfully resisted the move that he saw me trying to employ. And this is the eternal pattern of jiu-jitsu. You're trying to employ a move on an opponent, he knows what the move is, identifies it, and correctly counters it, and you go from there. As you go higher and higher in rank, the game just becomes more and more about dealing with that kind of scenario.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04260460805084746,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4651.34,
+      "end": 4680.66,
+      "text": "So when I feel that initial resistance on Mateus' partner, I feel his weight sinking back. This is the perfect time now to go with his resistance and knock him down in a backwards direction. I wanted to take him forwards. He exerted a force in a backwards direction. And rather than just try to pull, pull, pull, I went with his line of resistance and we've knocked him down and we've scored. Remember, guys, the ultimate thing here is to score. No one cares what you score with so long as you score. You had an original intention to score with Ashigarami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06665426882959548,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4680.75,
+      "end": 4711.47,
+      "text": "It got stopped and you scored with double kochi. You still scored, just not with your original intention. That's the pattern you want to work with. Always looking for an initial attack that creates a reaction in your opponent and you feeding off that. So, for example, we've got the face on two knees here in front of us. I would love to be able to go in and score my opponent's belt and attack with sumageishi. If I can successfully cover my training partner's hands in these situations, then sure, we can go in and score with sumageishi.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0869059882873346,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4711.47,
+      "end": 4739.95,
+      "text": "Now, Matthias knows I need to cover the hand and arm. So as I attempt the sumageishi, he plants that hand out on the mat and stops my sumageishi, rather than just try to horse it through from this position. I go through underneath my training partner's arm and change the position I've set up. So I've seen a defensive reaction and it's fed into something else. Now we go for another form of sumageishi, utilizing a different grip, the shoulder crunch. And from this situation, it's pretty easy for us.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07011045027395775,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4739.95,
+      "end": 4771.86,
+      "text": "to send the man over. Alternatively, I could go for right sumageshi and Mateus stops me. Okay? And then right from here, I could just sit back in the opposite direction and switch left sumageshi and end up with a successful sweep. So as I feel this offensive reaction to my right, I feed off that as he pulls, pulls, pulls to my left, I switch and I go left sumageshi. Okay? This constant action reaction is a",
+      "source": "SPEECH",
+      "asr_logprob": -0.0892857122330033,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4771.86,
+      "end": 4797.6,
+      "text": "big big part of successful open guard games now let's understand that there are two main lines of force with action reaction there is forward and backward and there is side to side so for example we look initially at a standing opponent here because of the standing nature of the uh of the action typically most of the action reaction is forwards and backwards okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.04245174714528462,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4797.6,
+      "end": 4828.18,
+      "text": "I'm trying to pull him forward onto various forms of guard. I'm demonstrating Ashigarami, but it could have been any other kind of guard. And Mateus, his lines of resistance are backwards. My attack is forwards, his lines of resistance are backwards. And bang, we knock the man down to the floor. When we're down on the knees, on the other hand, usually the lines of resistance tend to be more side to side. So as I attack, left Sumigeishi, and my opponent bases out and resists.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0941648219539001,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4828.18,
+      "end": 4856.34,
+      "text": "Then from here, they can come up and then make a switch into right swing against you, okay? So as a general rule, standing opponents tend to be more forwards and backwards with action-reaction, and kneeling opponents tend to be more side-to-side action-reaction. That's a general rule, but it's not a bad one for you to operate with. Now, this forms another of our critical principles that you must build your open guard game around, action-reaction.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07609675437785111,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4856.34,
+      "end": 4885.33,
+      "text": "Yes, get good at the mechanics of a given move. But when you run into heavy, heavy resistance, don't try to use the same move and just hammer through any level of resistance. Be alert to the fact that as your opponent exerts defensive forces in a given reaction, in a given direction, sorry, you can follow that defensive reaction and score very, very well through the principle of action reaction. Now.",
+      "source": "SPEECH",
+      "asr_logprob": -0.027775253970609155,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4885.33,
+      "end": 4912.61,
+      "text": "One of the most important principles that we employ from open guard, and which is crucial for your development in this aspect of your game, is the idea of wrestling reversals. When most people begin the study of guard position, they work on the assumption that there's a top player and a bottom player, and the bottom player should stay on bottom until they get a successful sweep or a submission hold. As a result, there's almost like a gentleman's agreement.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03212267172304874,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4912.61,
+      "end": 4941.49,
+      "text": "where the bottom guy just works from bottom from his back or from his buttocks, and the top guy works to pass, and the bottom guy looks for sweeps and submissions, and they keep going until one of those occurs. There's nothing in the sport that says that because you start in the bottom position, you can't come up aggressively from bottom and wrestle your opponent down. In fact, this is one of the absolute most high percentage ways to operate whenever you play open guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.022480468824505807,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4941.49,
+      "end": 4969.84,
+      "text": "Because very often, most forms of open guard initiate with a pull. You're always trying to pull people towards you. So, for example, if I have a guy standing over me, most of the common grips involve pulls on your training partner's lapels, which will enable you to pull him into danger, where you can go in for your attacks and start scoring. So as a result, because most of the bottom game involves pulling, there's a tremendous...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03556743342625467,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4969.84,
+      "end": 5000.98,
+      "text": "pull-back reaction from most of your opponents. This creates an action-reaction sequence where you're trying to pull them in, and they're always trying to posture up and pull away. Whenever that occurs, there are going to be a vast number of cases where you're going to be able to come up. Just on two knees for now. You're going to be able to come up from bottom to the end. As I feel this man pulling back, pulling back, you're going to be able to come up and go into takedowns that are normally associated with the sport of wrestling, double legs and single legs.",
+      "source": "SPEECH",
+      "asr_logprob": -0.055378604451051125,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5000.98,
+      "end": 5030.18,
+      "text": "Be aware of this possibility in your open guard game. Again, don't think because you start in the bottom position that you are condemned to always staying in the bottom and just working patiently for your sweep and submissions. There's nothing to stop you coming up and tackling that man down, either with singles or doubles. You must make this a big, big part of your game. Now, the main option you have is between double leg attacks and single leg attacks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.040787067620995196,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5030.18,
+      "end": 5059.97,
+      "text": "If I have an opponent here in front of me, best of all is when we catch a hold of both of our training partner's legs. When you get a hold of both of your opponent's legs from here, it's very, very hard for them to actively resist you. And it's pretty easy for us to keep the two legs together and start getting strong wrestling reversals from bottom. Single legs are easier to get to. It's easier to get to one leg than it is to get to two. But double legs are generally much easier to finish.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04867527070252792,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5059.97,
+      "end": 5088.42,
+      "text": "Now, a natural question for you to ask is, well, wait a minute. I never wrestled a day in my life. How am I going to be able to do this? I don't have a strong double leg. I don't have a strong single leg. Well, I got good news for you. Most of the classic defenses to double legs and single legs involve sprawling the legs back, at least as an initial reaction. But when someone's down on the floor, it's actually very difficult for them to get any kind of effective sprawling action going on.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0201877628554817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5088.42,
+      "end": 5117.98,
+      "text": "because their knees are already on the mat. So when they go to sprawl, it's typically quite easy for them to drop them over and get them to the hip. Now, that would be significantly more difficult if my training partner was standing. In situations where he's standing, I feel the full weight of a sprawl. As the legs go back and back and back, it feels like it's hard work for me to go from here. But if the knees start down on the mat, the knees are so close to me now that when my opponent goes to sprawl, you have such good control on the knees.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05001831072149798,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5117.98,
+      "end": 5143.89,
+      "text": "far, far easier to put kneeling or sitting opponents down than it is to put standing opponents down. And even in situations where you have to work against a standing opponent, you've got some good things in your favor. The truth is you're sitting on your butt, so you've already level changed. The most difficult part of getting in on the legs is a successful beating of your opponent's hands, a good level change, and then going into the legs. When you start in the guard position, the level change is already there.",
+      "source": "SPEECH",
+      "asr_logprob": -0.048934657499194144,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5143.89,
+      "end": 5173.55,
+      "text": "All you've got to do is go forward against that opponent who's already reacting backwards. If you get a hold of two legs or even one leg from there, the takedowns are much easier than they would be in a classic wrestling context where you have to beat your opponent's stance. You have to get past his head, hands. It's a difficult, difficult thing. But when my opponent's standing over me and we're in a situation where I'm trying to pull him in, for example, and he's pulling back, it's going to be very easy in situations like this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.021103276530417,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5173.55,
+      "end": 5201.1,
+      "text": "to knock the man down. Okay? So the general point we're saying here is just because you start on your back or buttocks doesn't mean you have to stay there. There's nothing to stop you coming up from a sitting or a supine situation and coming up to your knees and wrestling for reversals. Even if you're an inexperienced wrestler, the conditions, once you get to a leg,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04076580690263316,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5201.1,
+      "end": 5232.02,
+      "text": "and groundwork are significantly easier than they would be in a standing wrestling situation. So don't carry some kind of inferiority complex around with you. I never wrestled, so I can never hit a double leg. Well, maybe not on the feet against a good wrestler, but if it's someone on your own level and they're standing above you, it's actually quite easy to get to a leg and finish on a leg. This is one of the most high percentage ways to operate in competition. Because as I said, 90% of guard attacks begin with a pull.",
+      "source": "SPEECH",
+      "asr_logprob": -0.032805877974477864,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5232.02,
+      "end": 5261.33,
+      "text": "So as we feel our opponent pulling back, pulling back, and we feel the backwards reaction, that's exactly when we can come up and start dropping people and coming up and scoring either one leg or two for the knockdown and the score. You must keep your mind open to this very, very effective pattern of attack of wrestling reversals, where we create conditions where we can enter with takedowns normally associated with the sport of wrestling, single legs and double legs, from a guard position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.01439951012349304,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5261.33,
+      "end": 5294.48,
+      "text": "and use it as a reversal to score points in the same way you would for conventional jiu-jitsu sweeps from guard position now we're looking at the foundational principles that underlie most of the high percentage sweeps from open guard one of the most important grounding principles is that of double trouble understand that double trouble is a very general principle that extends throughout the sport of jiu-jitsu you see it in the case of leg locks arm locks",
+      "source": "SPEECH",
+      "asr_logprob": -0.03413722898973071,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5294.48,
+      "end": 5319.47,
+      "text": "guard sweeps and takedowns. The idea behind double trouble is that whenever you go to attack one limb of your opponent, whether it be with a submission hold, whether it be with a sweep from guard, whether it be with a takedown from standing position, whenever you go to attack one limb, 90% of the resistance to that attack will come from the other limb. So if I go for an arm lock,",
+      "source": "SPEECH",
+      "asr_logprob": -0.027234024378690828,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5319.47,
+      "end": 5347.25,
+      "text": "on my opponent's left arm, 90% of the initial resistance comes from the right arm. If I go for a heel hook on my opponent's right leg, 90% of the initial resistance comes from the left leg. If I go for a single leg takedown on my opponent's right leg, 90% of my opponent's initial defense will come from the left leg. So too with sweeps. If I sweep on one of my opponent's legs, say for example the left, 90% of the initial resistance will come from the right.",
+      "source": "SPEECH",
+      "asr_logprob": -0.021484374736262635,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5347.25,
+      "end": 5377.54,
+      "text": "So this general principle extends throughout the sport. We're looking at it, in this case, with open guard sweeps. Let's look at a classic attack, a sweep, on one of my opponent's legs out of, say, ashigurami. So if I have a standing opponent on top of me, and I get into an ashigurami position, okay? Once we get into the ashigurami from here, you can see that I have my training partner's right leg under my control through the ashigurami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0430033170016466,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5377.54,
+      "end": 5406.94,
+      "text": "If my opponent were naive and didn't know much about improving his base of support, then it's pretty easy for me just to put pressure inside my training partner's knee and knock them down to the mat. But as you get better and better opponents, someone like Matthias here is not going to just accept the ashigurami. He's going to take his head and move in this direction. He's going to connect himself here to my lapel. And from this position, when I go to tip the initial ashigurami, he's going to use the second leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04720051940530538,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5406.94,
+      "end": 5435.73,
+      "text": "to step in a series of small hops in this direction so as his head position improves and he balances on his second leg look how as i attack Mateus's right leg his left leg becomes his source of base and balance so as i attack he steps and steps and steps and i can't get him down okay you can see what's happening here i launched a sweeping attack on one of his legs and the second leg provided all the resistance and enabled him to stay above me and keep his base",
+      "source": "SPEECH",
+      "asr_logprob": -0.052043876337884654,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5435.73,
+      "end": 5462.74,
+      "text": "So an obvious point here is, well, what if I was able to get to that second leg and control it? Well, then the sweep would be far more successful. So we're going to start with the same initial grip, Ashigarami. But I'm going to take my second hand and I'm going to go through and control my training partner's second leg. I can do it using the gi pants or I can do it just holding the heel itself. Now I'm going to apply exactly the same move.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03718171141075867,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5462.74,
+      "end": 5491.02,
+      "text": "And my opponent's going to do exactly the same defense. He's going to lock on tight. He's going to bring his head down. And he's going to try and hop with the second leg. But of course, I'm controlling the second leg now. So when Matthias goes into his standard defense, he trips and falls very, very easily. I applied the same amount of pressure. I didn't try harder than I did in the first move. But because I was controlling both legs instead of one, my opponent fell down very, very easily. Guys, I can't emphasize enough to you.",
+      "source": "SPEECH",
+      "asr_logprob": -0.036406251311302186,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5491.02,
+      "end": 5520.59,
+      "text": "the importance of double trouble as a general principle throughout the sport and this video focusing of course on open guard it's particularly important i'm going to give you a little piece of advice here which you can take for the rest of your time in jiu-jitsu i don't care how athletically talented how tactically sound or how experienced your opponent is if you get a hold of both of his legs and you exert a pushing force backwards",
+      "source": "SPEECH",
+      "asr_logprob": -0.051220155833812245,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5520.59,
+      "end": 5549.14,
+      "text": "he's going to fall down to his ass it's that simple it's just pure physics okay you can show me the guy with the best base the best reactions all of these things wonderfully talented athletic specimen if i get a hold of both of his legs and i push him backwards he will fall there's no getting around that so as often as possible whenever you can try to get a hold of both of your opponent's legs and exert that pushing force at the very least you'll knock them down to their butt",
+      "source": "SPEECH",
+      "asr_logprob": -0.03004365847172106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5549.14,
+      "end": 5572.51,
+      "text": "You may not always get up on top and score the points, but you will at the very least put them in a defensive framework where they're scrambling to prevent you scoring advantages or coming up and scoring points. There are many, many examples of this in operation. I just showed one out of Ashirami. Another classic example would be a tripod sweep. If I have an opponent here in front of me and we get a hold of our training partner like so, I have a foot here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05832567577268563,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5572.51,
+      "end": 5600.93,
+      "text": "which provides a pushing force on my training partner. I have a hand here that traps one of my training partner's ankles, and I have a foot here behind my training partner's ankle. So when I push on my training partner, when Matthias goes to defend himself in situations like this, it's just so hard to prevent a knockdown because both feet are controlled, okay? But we have a standing opponent here in front of us. Another classic example here would be, say for example, the square stance Matthias, double cold shigari.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06931000789709851,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5600.93,
+      "end": 5627.23,
+      "text": "Okay. Again, the emphasis here is on trapping both legs. Okay. When I go in and make an effective trap behind both of my training partner's legs, it's so hard to prevent the knockdown. At the very least, they're going to fall down to their buttocks. And from there, it's up to us now to control the end of the scramble by controlling the legs and making sure that we come up and score our points. Okay. There are myriad examples of this throughout the sport. Okay. If I head, for example, and then this one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07113820786883192,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5627.23,
+      "end": 5648.3,
+      "text": "grip on my training partner just like so and i come down and get a hold of both my training partner's ankles here we can hit a simple shin sweep we might want to go down to the mat and once again we find ourselves in situations where we can come up and make our score anytime you see this opportunity to get a hold of both of your opponent's legs and exert a pushing force in a backwards direction",
+      "source": "SPEECH",
+      "asr_logprob": -0.07200677836515817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5648.3,
+      "end": 5669.26,
+      "text": "Take it every time because that is one of the absolute surest ways to knock a tough, talented, knowledgeable opponent down to their hips and create situations where you can score from open guard. Throughout this video, we're going to be looking at many, many ways in which we can manifest this important principle. Make it one of your grounding principles when you sweep from open guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.026303775124735647,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

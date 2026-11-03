@@ -1,0 +1,2278 @@
+{
+  "video_file": "New Wave Jiu Jitsu A New Philosophy Of Submissions Escapes by John Danaher - S01E05 - Submission.mp4",
+  "chapters": [
+    {
+      "title": "Kimura Defense - Understanding Kimura So That We Can Escape Kimura",
+      "start": 0.0,
+      "end": 590.0
+    },
+    {
+      "title": "Keeping Your Hand in Front Of You",
+      "start": 590.0,
+      "end": 1708.0
+    },
+    {
+      "title": "Denying Wrist Control",
+      "start": 1708.0,
+      "end": 2141.0
+    },
+    {
+      "title": "Elbow Slipping",
+      "start": 2141.0,
+      "end": 2706.0
+    },
+    {
+      "title": "Freeing Your Head",
+      "start": 2706.0,
+      "end": 3122.0
+    },
+    {
+      "title": "The Best Kimura Defense Drill You Can use",
+      "start": 3122.0,
+      "end": 3769.0
+    },
+    {
+      "title": "Trap Kimura",
+      "start": 3769.0,
+      "end": 4210.0
+    },
+    {
+      "title": "Escaping T Kimura",
+      "start": 4210.0,
+      "end": 4917.0
+    },
+    {
+      "title": "Standing Kimuras",
+      "start": 4917.0,
+      "end": 5447.0
+    },
+    {
+      "title": "Layers of Defense to Kimura - 1st Layer of Defense - Wrists",
+      "start": 5447.0,
+      "end": 5666.0
+    },
+    {
+      "title": "2nd Layer of Defense - The Elbow",
+      "start": 5666.0,
+      "end": 5774.0
+    },
+    {
+      "title": "3rd Layer of Defense - Head Mobility/Body Mobility",
+      "start": 5774.0,
+      "end": 6102.0
+    },
+    {
+      "title": "Counter Attacking vs Kimura",
+      "start": 6102.0,
+      "end": 7084.56
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 12.59,
+      "end": 40.19,
+      "text": "Let's look at one of the scariest of all these submission holds, Kimura. Okay, why do I declare this one to be one of the scariest? Well, because of the incredible shearing forces that it puts on the elbow. I myself and my students are kind of known for our leg locking prowess, but some of the worst injuries I've ever seen inflicted by submission holds came not from heel hooks.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07998728388270666,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 40.19,
+      "end": 69.34,
+      "text": "but rather from Kimoras. They're the only submission holds which, in my experience, reliably separate joints to a degree where the person just simply cannot continue because the joint is completely destroyed. You don't even see that very often with heel hooks, but you see it surprisingly often with Kimora locks. So they are a powerful intimidating lock and it's important that we know exactly how to get out of them. Let's start that journey.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09366319237483872,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 69.34,
+      "end": 95.84,
+      "text": "by understanding what's required for kimuras a big thing that we're trying to push on you in this video is the idea of reverse engineering if we're going to get good at getting out of a submission hold it's absolutely essential that we understand exactly what the other guy has to do to us in order to break us if we have a clear understanding of what's needed to make the move work that's going to make it much easier for you to",
+      "source": "SPEECH",
+      "asr_logprob": -0.031164148106024817,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 95.84,
+      "end": 124.7,
+      "text": "bring about conditions that will make the move not work when you're trying to escape from it. So let's understand right from the start that one of the key elements behind any Kimura attack is the idea of putting the hand behind the back. Once you put the hand behind the back, so much of your opponent's strength is negated. Everyone is strong when their hands are in front of them. Everyone is weak.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04328669915192349,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 124.7,
+      "end": 153.86,
+      "text": "when the hands go behind the back. You see this in everyday life all the time. When police officers want to arrest a really unruly suspect, one who they believe is very threatened, they don't lock the handcuffs in front, they lock them behind. There's a big difference in human strength potential. When the hands are in front, they're very strong. When the hands are behind, very few people are strong in that position. So if we can put the hand behind the back, things are looking good.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0551938667755436,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 153.86,
+      "end": 185.1,
+      "text": "Second thing, let's come closer to the cameras here. There must, at all times, be a fulcrum that goes above my training partner's elbow on the upper arm. When we lock the Kimura, I have to have the fulcrum of my elbow in the area between the elbow and the shoulder. If Placido's elbow ever slips inside,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07496995345140114,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 185.52,
+      "end": 214.72,
+      "text": "so that my elbow is below his elbow, there's going to be no breaking pressure. Always, I need my elbow as a fulcrum above his. The second his elbow slips inside so that my elbow is below his, all breaking pressure is lost. So there is a play, a crucial play, for control of the elbow. I want my elbow above his, he wants his elbow above mine.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05268787175771736,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 214.72,
+      "end": 243.5,
+      "text": "This will determine successful failure with Kimura. And the way this is determined is through my control of the wrist. I have to have some form of control over his wrist and at the same time lock that wrist control in place with my own wrist. So I have a hand on his wrist and a hand on my own. Because I have control of his wrist, now when I place that breaking fulcrum above his elbow, it's locked in place.",
+      "source": "SPEECH",
+      "asr_logprob": -0.053523936725043235,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 243.5,
+      "end": 271.6,
+      "text": "If either the wrist control is lost or the elbow control is lost, the whole game is lost. I can't be in here below the elbow. I need to be above the elbow and hold that in place by controlling the wrist. If Placido ever takes my hand off his wrist and pulls it free, it's going to be hard for you to hold my control in place. If Placido ever slips his elbow,",
+      "source": "SPEECH",
+      "asr_logprob": -0.0713334498419003,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 271.6,
+      "end": 300.5,
+      "text": "inside so that my elbow is below his elbow the game is lost okay so I can lose it in two ways I can lose it at the elbow and I can lose it at the wrist okay so first things first we want the hand behind the back secondly we want to make sure that we always have a robust control of the wrist and hand through a hand on his wrist and a hand on my own wrist this figure 4 grip locks me in place and helps keep my elbow above his elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.05879510186382176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 300.5,
+      "end": 330.8,
+      "text": "anytime the hand goes in front he feels stronger anytime i lose control of the wrist the game is lost anytime the elbow slips so that his elbow is now above mine the game is lost the other crucial ingredient in all kimuras is the idea of head control if the head can move there's very little pressure that i can put on the arm what enables me to put pressure",
+      "source": "SPEECH",
+      "asr_logprob": -0.047270903464507415,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 330.8,
+      "end": 357.95,
+      "text": "is to immobilize my training partner's head. Once the head is trapped and can't follow my movement, that's when the breaking pressure comes on very, very quickly. Almost all of the major Kimuras involve some form of head control. Again, if the head is free to move, it's very, very hard to put any kind of serious breaking pressure on people. They can move around in response to the Kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03274227628547154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 357.95,
+      "end": 385.36,
+      "text": "So the key elements behind Kimura will always be hand behind the back makes my opponent substantially weaker and makes the whole process of defense substantially more difficult. My elbow above his elbow is a breaking fulcrum. My hands controlling his wrist and some form of head control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08984375212873731,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 385.36,
+      "end": 409.39,
+      "text": "which immobilizes my opponent's head to a degree where he can't follow the movements of the Kimura. If the head control is lost and he can move in response to the Kimura, it's hard for me to get breaking pressure on him. So those are the key elements. There are other key elements. There are other important elements to Kimura. In a stressful situation where your arm is about to be broken, I want you...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06445312346129314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 409.39,
+      "end": 439.31,
+      "text": "not to have so many things on your mind that you can't focus on the essential things. The most important elements when it comes time to escape, the ones that are going to take you in a stress-filled situation where your arms are under tremendous pressure and you've got three to four seconds to get the hell out of there, let's keep everything down to the basics. And those basics are, I can't tolerate my hand being put behind my back. That puts me at a big disadvantage, okay? So that's one major concern. Try to avoid letting your hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.04463808633323409,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 439.31,
+      "end": 467.5,
+      "text": "go behind you the moment your hand goes behind you everything becomes more difficult okay so first concern try to prevent the hand going behind you second concern understand that your opponent controls your arm at two critical points the wrist through the figure four grip if you can ever free your wrist you're looking good that's a wonderful thing your elbow his elbow has to be above yours if you can slip your elbow",
+      "source": "SPEECH",
+      "asr_logprob": -0.01557491946583375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 467.5,
+      "end": 494.83,
+      "text": "to a situation where your elbow is placed advantageously and his in a mechanically disadvantageous position you're pretty much escaped at that point the danger has been significantly reduced and you can start working your way out and counter-attacking and then fourthly after the hand behind the back control of the wrist and control of the elbow is control of the head your opponent will almost always have to exert some kind of a mobilization on your head",
+      "source": "SPEECH",
+      "asr_logprob": -0.07217684709890322,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 494.9,
+      "end": 523.7,
+      "text": "If you can keep your head from being immobilized, you can move in response to the threat of the Kimura and generally extricate yourself from trouble. So those are the main things that I want you guys focusing on. You know what he has to do. Those are the four main points he needs. Almost everything we do will be denying him those four things. I will, to the greatest degree possible, deny him the attempt to put the hand behind the back. I'm going to do everything I can to keep my hands in front of me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.011387567886191866,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 523.82,
+      "end": 553.68,
+      "text": "He's going to need some kind of wrist control with his figure four grip. I'll be looking for opportunities to deny wrist control whenever I can. He must keep his elbow placed in a mechanically advantageous position so it functions as a fulcrum over which he can break my elbow. I will always be looking to slip my elbow into a position where he no longer has mechanical advantage, where he can't use his elbow as a fulcrum to break my elbow. And then I will always be looking to deny him the ability to immobilize my head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.025274761415765446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 553.68,
+      "end": 578.86,
+      "text": "I'll always be looking to free my head so that as I get put under the stress of the Kimura, I can move in response and hopefully get myself out. Those are the four key elements that I want you to focus on with Kimura. There are others that are important, but those are by far and away the four most important. As I said, this is not a situation where you have time to think about all the little details. You've got...",
+      "source": "SPEECH",
+      "asr_logprob": -0.025451659651783604,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 578.86,
+      "end": 608.78,
+      "text": "two three four seconds to get out of there okay so let's focus on those four things almost everything that we do to get out of the various kimuras that we look at will have those four elements in mind now we've looked at what the other fellow needs in order to break you with kimura and now our whole effort is to deny him these things and work our way out the first thing that we do to find the",
+      "source": "SPEECH",
+      "asr_logprob": -0.08611918275439462,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 608.78,
+      "end": 638.58,
+      "text": "arguably the most important of the uh of the four ingredients of a successful kimura was getting your opponent's hand and putting it behind the back so when we're the defensive guy our whole effort is to keep the hand in front of us now this leads to a pretty interesting battle he knows what kimura is presumably it's one of his favorite moves he's probably got a bunch of tricks to make the hand go behind your back how are you going to deal with this how are you going to make sure when there's this battle he wants the hand to go behind the back you don't want to go behind the back",
+      "source": "SPEECH",
+      "asr_logprob": -0.035250755687875134,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 638.58,
+      "end": 672.06,
+      "text": "who wins this battle, okay? You need some tricks to make sure it goes in your favor and not his. Okay, first trick, put the hand inside your own side, okay? This will give a hook or a clasp, which will make it more difficult for your opponent to extricate your hand and whip it behind your back. So if we have Placido, bottom position, I'll give you a weapon, in a situation like so, where he catches my wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07131807137243819,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 672.06,
+      "end": 683.44,
+      "text": "and locks on the beginnings of the kimura if placido gets my hand in behind my back it's a serious issue regardless of the position that we're in i'm demonstrating from top side control obviously this is not the most",
+      "source": "SPEECH",
+      "asr_logprob": -0.07578974427736324,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 683.44,
+      "end": 709.36,
+      "text": "common position for people to hit with kimuras but it demonstrates well what's going on here whenever someone goes to get a hold of that kimura grip we're going to put our leg up on the same side he wants the hand behind my back i don't want that a safe way for me to deal with this is to take my hand and hold my own thigh so when placido goes to put my hand behind my back he's really fighting the strength of my legs",
+      "source": "SPEECH",
+      "asr_logprob": -0.05143914528583225,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 709.36,
+      "end": 736.51,
+      "text": "If I just have an unsupported hand here, and I just try to flex my arm, Placido has two hands on my one arm. When he quickly puts my hand just a fraction behind my back, something interesting happens. Here, because I weigh more than Placido, I may well be stronger than him. But the second he gets my hand even close to my back, my strength begins to diminish.",
+      "source": "SPEECH",
+      "asr_logprob": -0.026153915272704487,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 736.51,
+      "end": 766.06,
+      "text": "for the simple reason that the human body is set up to exert strength when our hands are in front of us, but poorly adapted to exert strength when the hand starts going behind. So even though under ordinary circumstances I might be slightly stronger than Placido, under these circumstances I'm not. As his hands are in front of him and my hand goes behind me, you now have a situation where a weaker man can overcome a stronger man. Here, because my hands are behind me,",
+      "source": "SPEECH",
+      "asr_logprob": -0.020044191580529166,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 766.06,
+      "end": 794.22,
+      "text": "or at least one hand, the hand that counts, is behind me, I can't exert whatever strength I have. But Placido's two hands are in front of him. And as a result, he can exert near maximal strength. So while I'm operating at, say, 15% of my potential strength with one arm, he's operating at close to 100% of his potential strength with two arms. And that's how smaller people can beat bigger people with Kimura. So our whole thing is to make sure once he gets that grip,",
+      "source": "SPEECH",
+      "asr_logprob": -0.0718335187540645,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 794.22,
+      "end": 825.14,
+      "text": "that we put our leg up and lock inside. Now, guys, let's make this clear point here. Never try to take your hand to your leg. So if my leg is up here, okay, I don't try to take my hand to my leg. What I do is I take my leg to my hand. Here, I put my leg up. Placido's trying to put my hand behind my back. I can't just use my strength to try and bring my hand in. He'll beat me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02996600053652569,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 825.14,
+      "end": 851.79,
+      "text": "So what I do is I bring myself to the endangered arm. When he tries to put my hand behind my back, it's impossible now. And now my leg pulls my endangered arm back in. Once my endangered arm is back in, he tries to bring it out. It's very, very difficult. And now I make it even more difficult by a simple mechanical trick. I bring my head over his head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03207720500581405,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 851.95,
+      "end": 882.29,
+      "text": "The further my head from Placido's head, the more danger there is of him of extracting my arm and putting it behind my back. So once I've been taken away the initial danger, my thing is to bring my head over his. When Placido goes to take my arm out now, it's significantly more difficult for him. The further my head from his, the more danger there is of my arm being taken out and me being compromised. So some initial things here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02562500014901161,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 882.29,
+      "end": 912.27,
+      "text": "When someone gets a hold of our wrist, our first thing is to bring our leg to our hand and put it inside. So we can't get it behind the back. Then from here, we start bringing our head over his head. Now when he tries to extract, very, very difficult. An alternative to putting your hand inside your own thigh is to put it inside your own hip and stomach. So sometimes when someone locks on a kimura,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06738281055637028,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 912.37,
+      "end": 935.57,
+      "text": "and the hand is in close, I would just put it across my own stomach. When he goes to lift it out now, again, it's a difficult thing. He goes to lift it out, I focus on bringing my head over his head. Okay? Now, another lock typing. Another trick under these circumstances. When someone goes to apply pressure on the Kimura and take the hand out,",
+      "source": "SPEECH",
+      "asr_logprob": -0.11528201155909677,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 935.82,
+      "end": 965.07,
+      "text": "We will often step in the direction he's trying to move us. He's trying to take us across the body like so. We will take our body here and just step over with our legs. So when he goes to put the hand behind my back, he's actually rotating me around the corner into situations where now all of his ability to put the hand behind my back has been lost. I've kept my hand in front of me and fall into a situation where now locked up, buddy. Locked up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05383184580575852,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 968.08,
+      "end": 997.97,
+      "text": "From here, we're in a situation where we can start going through and into our various counter-attacks. We turn his attacks into ours. So once again, here we have the endangered arm. I bring my hand in front of my stomach or inside my own thigh. Okay, here I'm demonstrating with the stomach. He wants...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09352678912026542,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 997.97,
+      "end": 1025.71,
+      "text": "a situation where he can draw the hand out and put it behind my back. I want a situation where initially I stop him with hand position and head position. But then I actually want to get out of these situations. If I have an ability to step around his head, that will literally reposition me from one side of his body to the other and completely take away the danger and actually set up counter-offense. So from here, we'll bring our head down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04659310444114134,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1025.71,
+      "end": 1052.85,
+      "text": "So he wants my head on this side of the body. If he can keep my head on this side and put my hand behind the back, yep, he can break me. So our whole thing here is once we've got our head up, we will bring our head to the same side. When he goes for the Kimura pressure now, very, very difficult. Remember, guys, there's no other way to say this. If your head can move freely, getting out of Kimuras is quite easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06908482483455113,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1052.85,
+      "end": 1084.34,
+      "text": "If your head cannot move freely, it's awfully, awfully difficult to get out. Because I'm in topside control, my head has no obstructions. And as a result, it's quite easy for me to step around my opponent and go to counter-offense. This will become an important theme later on. So here, nothing on the head to obstruct this. There's no reason why I can't bring my head and move it over to the same side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07059439187197342,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1084.34,
+      "end": 1111.54,
+      "text": "from here this is going to make it very easy to step over our training partner's body once we step over the body it's very easy for us to start going into counter-offense arm bars triangles etc etc so once again the first method of saving ourselves is to put a hand inside our own thigh or a hand inside our own stomach",
+      "source": "SPEECH",
+      "asr_logprob": -0.07920063708139502,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1111.66,
+      "end": 1138.64,
+      "text": "Another method of defending yourself is simply to lock your own hands, okay? So if we're in, say, half guard, then someone comes in and locks up on Kimura. Initially, I can put the hand inside my own thigh. Initially, I can put the hand inside my own stomach. Another option here is to lock my own hands, okay? It's plus if he goes to put pressure on us, we bring our head over his head, and it ends up putting counter Kimura pressure on him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12028301907879002,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1138.64,
+      "end": 1166.91,
+      "text": "It forces him to release the kimura. He's in considerable pain. And then you can start going into your own counter-offense from there. Okay, so someone locks up a kimura. Okay, one thing I can't do is have a hand go behind me. It's never acceptable. So we put the hand aside our own thigh, hand aside our own stomach, or in this case, we lock our own hands and posture up. Because my head is free to move, it's easy for me to move my head directly over his and put pressure on him. It starts to force his arm free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06619094370856998,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1166.91,
+      "end": 1184.13,
+      "text": "And then from here, we'll see later on, there's a whole ton of counter-offense from these kinds of situations, okay? So that's our first thing, putting our hand in a safe position. You've got a bunch of good options, hand inside the thigh, hand inside the stomach, locking your own hand.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08797554477401402,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1184.13,
+      "end": 1215.95,
+      "text": "Now, we looked at the idea of putting our hand into a safe position when we were on top. Please understand that the same themes occur in bottom position. As soon as I see someone interested in a Kimura, they have to grab my wrist off that wrist control as they come over the top and start locking. What I can't do is have them bring my shoulder off the mat. That exposes an area for them to put my hand behind my back. So as soon as we see them lock up that Kimura, it's no secret what's coming next.",
+      "source": "SPEECH",
+      "asr_logprob": -0.046307426105197676,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1215.95,
+      "end": 1241.74,
+      "text": "hand inside our own thigh. So when he tries to lever my hand behind my back, it's far more difficult than it would be if I had an unsupported hand. Remember guys, an unsupported hand is a very vulnerable hand. From here, an unsupported hand is a very vulnerable hand. So if Placido sticks my hand, take my arm away from me. Away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09817394416734397,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1241.87,
+      "end": 1271.65,
+      "text": "If Placido has my hand isolated away from my body, it's not realistic for me to think that I can take my hand back. He's pinned my hand on the floor. So what am I going to do? I'm going to walk my leg to my hand. I don't try to bring my hand against his two arms to the leg. I bring my body in and I walk the hand in and get it in place. Now, Placido and I are going to get into a battle where he tries to extract my hand out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.023848684929441987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1271.65,
+      "end": 1296.48,
+      "text": "Go. It's incredibly strong. Him fighting with his hand against the strength of my legs. Okay. Guys, you cannot do this kind of thing. You cannot try to take your hand back to your own thigh. He's got two hands and his body weight is pinning your hand to the mat. You would have to be...",
+      "source": "SPEECH",
+      "asr_logprob": -0.11045063751331274,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1296.48,
+      "end": 1322.67,
+      "text": "literally two or three times stronger than your opponent to get your hand from here, that's relatively, to get your hand back to the thigh. Placido weighs significantly less than I do. And I can tell you right now, in all honesty, there's no way in God's green earth I could, if he pinned my hand to the mat, I would not be able to get my hand back to my own thigh. I promise you of this. You can experiment with your friends later on.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08305522018265955,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1322.74,
+      "end": 1352.26,
+      "text": "What I can do is I can bring my thigh to my hand. I can't bring my hand to my thigh, but I can bring my thigh to my hand. So she pins my hand to the mat. I take my legs as close as possible and then I put my fingers on and I finger walk as my thigh goes underneath. Once I get my hand inside my hamstring, guys, don't be satisfied with putting your hand on your knee. That's not good enough. You need your fingers all the way inside your own hamstring.",
+      "source": "SPEECH",
+      "asr_logprob": -0.045061384760109444,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1352.26,
+      "end": 1382.0,
+      "text": "Now, Placido wants to put my hand behind my back. He's fighting my legs. Go, buddy. Now I can bring it in. Okay? Because I'm using leg strength to save myself. Again, from here, I cannot realistically bring my hand in. It would take the strength of a Titan to be able to do that. From here, look how I bring my legs to my own hand. Once my hand goes in,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04547384539214165,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1382.0,
+      "end": 1406.91,
+      "text": "i finger walk as the knee walks over i get inside my own hamstring now my leg brings my hand back and we're starting to subvert our training partner's grip sometimes when your opponent first comes in and grabs the wrist just the wrist when he first comes in lock no with your hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.053694385214377256,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1406.91,
+      "end": 1435.89,
+      "text": "Your right hand. When he first comes in and makes a grip, I can subvert him at the level of wrist control and deny him initial wrist control. Okay, we'll be talking about that later. But once he gets the figure four grip, that kind of thing has gone out the door now. Once he gets the figure four grip and starts pinning my hand, it's about me bringing my leg to the hand and getting the fingers inside our own hamstring.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02671955602685201,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1435.89,
+      "end": 1460.74,
+      "text": "Now, you can bring everything back in. Now when he tries to put my hand behind the back, it's going to be awfully, awfully difficult. He's fighting the strength of my legs. And from here, we can start to defend ourselves. So whether we're in top position or bottom position, always, first responsibility, don't let the hand go behind the back for free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0756347675807774,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1460.74,
+      "end": 1489.82,
+      "text": "If he gets the hand behind the back, it should be because he knows what he's doing, he's damn good. Don't just let it go behind and say, oh, okay, now I'm in trouble, let me work my way out. It's a lot harder to work your way out when it's already behind your back. It's a lot easier when it's here in front of you. And the easiest places to put it there, inside the thigh, is probably the best overall, but also inside the stomach is pretty good, and locking your own hands is pretty good, okay? Now, an obvious question for you guys is,",
+      "source": "SPEECH",
+      "asr_logprob": -0.054250233320157916,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1489.82,
+      "end": 1519.73,
+      "text": "Well, what happens if he does get the hand behind the back? What do you do now? That's when you've got to start rolling to get out of kimuras. Now, I'm sure all of you have seen situations where guys got hit with a kimura and did a forward roll to get out and then got their arm broken anyway. That's unfortunate because many people think that they're just rolling for the sake of rolling. When you roll, roll with a purpose.",
+      "source": "SPEECH",
+      "asr_logprob": -0.054450757425240796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1519.73,
+      "end": 1545.36,
+      "text": "Your purpose when you roll out of a Kimura is to get your hand from behind you to in front of you. If you just roll and end up in the same position with the hand behind you, the roll is meaningless. And you just get your arm broken in a different place. The whole idea is to roll so that your hips go in front of your hand and you get your hand back in a defensive position. So Pasio, speak this way.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08032746089899793,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1546.13,
+      "end": 1574.72,
+      "text": "from bottom side control, gets a hold of the Kimura and puts my hand successfully behind my back. Even though I'm in top side control, that means nothing because my hand has been put behind my back. That means Placido is in the driver's seat. If I feel my hand going behind my back, I must roll over the same side shoulder. Now, here's a tragedy about to unfold. If I just roll with my hand behind my back,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04703775940773388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1574.72,
+      "end": 1602.88,
+      "text": "and I just rolled over, and the hand remains behind my back, and he comes up, he breaks me in a new location. He would have broken me over there, and my roll only resulted in my arm being broken in a slightly different place, okay? And you see this all the time. Guys get caught with a Kimura in a situation where they still have mobility. They try frantically to roll out, but the hand position behind the back doesn't change. So the situation overall doesn't change.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08087797846112932,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1602.88,
+      "end": 1631.86,
+      "text": "And as a result, they get broken a couple of seconds later than they would have been broken otherwise. When you go to roll from situations like this, it is crucial that the roll have a purpose. And that purpose is to take your hand from behind your back to in front. So as Placido goes to take me over and I see my hand is being put behind my back, as I go to roll, my whole thing is to roll in such a way that my hand goes in front.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04615442997332916,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1631.86,
+      "end": 1662.38,
+      "text": "and now when he goes to break me you can't do it okay you're in a position now we can start to work your way out so fellas if you're going to roll out of a kimura let's make sure you do it with a purpose roll in such a way that your hand goes from here to here so one more time he comes up whips my hand behind my back it's like oh i'm in trouble okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.076482600024478,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1662.38,
+      "end": 1691.36,
+      "text": "When I start the roll, I want to roll in a way where my leg comes through and my hand goes in front. So as he completes the roll, we find ourselves in a different situation now. Yeah, he rolled me over. Yes, he took top position, but he's not going to break my arm. Okay, and from here I can go in and start to defend myself. I'll say this to you again, fellas. Roll with a purpose in mind, and that purpose is crystal clear.",
+      "source": "SPEECH",
+      "asr_logprob": -0.049144346373421806,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1691.36,
+      "end": 1720.93,
+      "text": "Roll to take a situation where your hand is behind you, which is absolutely critical, to a situation where the hand is in front of you, which is entirely manageable. Don't just roll for the sake of delaying people. Roll for a purpose and get the hand from behind to in front. Whenever someone goes to attack you with Kimura, one thing they will always need is some kind of preliminary risk control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.02851562482469222,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1720.93,
+      "end": 1751.33,
+      "text": "Now that will start with a single hand on your wrist and then it will expand into double wrist control. So if we have a training partner, I'm demonstrating bottom side control for Placido and me on top because that's the clearest vision that you guys can see everything that's working. It gives a very clear sense of what's happening here. Later on, as we go further into the Kimura study, we'll be looking at more realistic situations.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10509868734761288,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1751.33,
+      "end": 1780.06,
+      "text": "uh don't worry about that okay but for me to demonstrate the concepts this is one of the clearer positions for me to do so okay when placido goes in he needs an initial wrist control okay now he's got two choices here he can go here with the stopper hand first or he can go here with the frame arm first if he goes frame arm first he's got to come down and lock up my wrist okay they're both good choices okay so some people will come in here",
+      "source": "SPEECH",
+      "asr_logprob": -0.04631696474187228,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1780.06,
+      "end": 1806.1,
+      "text": "and go wrist control. Other people will come up and frame it first and get that frame arm wrist around my wrist and then the stopper hand comes in and then they lock up the figure of four. So ultimately their goal is the figure of four and they have a choice between going in with the stopper hand first or with the frame arm first. There's good and bad to both of those approaches. Any time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07926053605800451,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1806.1,
+      "end": 1833.33,
+      "text": "You're going against someone who you know favors Kimura and they're grabbing your wrist and their body's turning. So it's no secret what they're going for here. You see the back, they're going for the elbow. We all know what's coming next. Deny the wrist control as early as possible. Okay, so let's look at this realistic context where I'm being pinned across side. And Vasito is a guy who favors Kimura. I know that to go for Kimura, he has to bring the arm over.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10742187373606223,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1833.33,
+      "end": 1862.21,
+      "text": "there's no kimura if he has a cross face so he's got to go reverse cross face now his right hand comes down and grabs my wrist you know what's coming next fellas he's going to open up that elbow he's going to come he's going to figure four okay the second someone grabs my wrist hold that thing the second someone grabs my wrist they're going to want to push my hand down to the floor right so i'm just going to shrimp and i'm going to put my knee on my own wrist okay so what does he want he wants to take my wrist up here to lock",
+      "source": "SPEECH",
+      "asr_logprob": -0.06502945641758012,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1862.21,
+      "end": 1892.69,
+      "text": "I don't want that. Push my wrist down to the floor like you should. From here, I bring my knee inside the wrist. Now, hold on as tight as you can, buddy. I just use my shin as a fulcrum, and from here, I just strip the wrist off, and it's gone. So every time he goes to pin a wrist down, you just shrug and bring the hand off. Every time he goes to control a wrist, straight in, okay? Once you get control of someone, then from here, there's a ton of effective counterattacks where you can start strangling people.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07510653612288562,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1892.69,
+      "end": 1922.64,
+      "text": "So once again, he's a Kimura guy, goes through, locks it, single wrist control, shrimp inside, strip, and then from this situation, go in and lock. Once you make that lock, get your knee low. I don't want a knee high over, that's going to be an ineffective triangle. I shrimp and turn off his body so that as we lock up the triangle, the situation turns into a strangle very, very quickly. So once again, he comes in, wrist control, shrimp, lock,",
+      "source": "SPEECH",
+      "asr_logprob": -0.08380682041699236,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1922.8,
+      "end": 1955.1,
+      "text": "control the head, leg goes over the top, and we're in a very good triangle attack. You lock the figure of four and strangle, okay? Alternatively, from guard position, someone comes in, knocks their hand off the floor. As soon as you feel that kind of wrist control coming in, we'll never accept that kind of wrist control, okay? When he starts coming across, you know what's coming next, fellas. So we're always thread through. Go back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12781250596046448,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1955.1,
+      "end": 1981.12,
+      "text": "Where's his wrist control? It's designed to stop my arm coming forward strong. I can't move my hand forward. There's nothing to prevent my hand moving this way. As he comes across, you know where it's going. You just strip the wrist out. He comes across this side. There's no way. Relax. I can't bring my hand this way. That way the hand is strong. But there's nothing stopping my hand coming this way. As soon as I see the crisscross of his arms.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11991112412662681,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1981.12,
+      "end": 2011.5,
+      "text": "He comes across, you know what's coming next, just strip the wrist, okay? He comes in across, boom, it's gone. He comes in across, boom, it's gone. Just deny that initial wrist control from half guard. From here, he comes in, gets that initial wrist control. Again, it prevents me moving the hand towards him. It does absolutely nothing to prevent my hand coming up the middle. So he's down, from here, I see him come across the kimura, and there's the hand, just lift straight up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11536907051400892,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2011.5,
+      "end": 2044.08,
+      "text": "So you're just denying him wrist control. For many situations, if someone's on top of me, and they have my hand in the beginning of a Kimura, like so. Kimura. Okay, we're always looking to deny that wrist control. So there's always things you can do in terms of wedging inside your training partner's wrists. And from here, just stripping out. I also like thumb posting. When I have thumb posts inside, you can often clear wrists away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14629288821243772,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2044.08,
+      "end": 2067.39,
+      "text": "okay no matter how strong your training partner's wrist you just turn the wrist out and break the grip there's no more kimono once the wrist control is broken it's gone so when someone comes in and locks here strong control i can't move it okay but if i just strip rifts off i just",
+      "source": "SPEECH",
+      "asr_logprob": -0.1544858825302893,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2067.39,
+      "end": 2098.51,
+      "text": "come in like so and strip the grip is broken it's illegal for me to grab any one two or three fingers that's an illegal grip you're not allowed to do that but it is legal for me to put my whole hand on top of his lock and then from here strip the grip away alternatively i can block and circle okay we often make use of simple wrist breaks like so okay so whether we're limping an arm out or whether we're simply snapping grips off anytime someone comes in",
+      "source": "SPEECH",
+      "asr_logprob": -0.055351562574505804,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2100.3,
+      "end": 2133.94,
+      "text": "and locks any form of kimura. You're always looking to deny wrist too long, okay? So when locks a kimura, down this side, locks a kimura. From here, he's got an obvious wrist control. It's an easy time for us to put hands on top and strip the wrist grip off, okay? Whenever I can deny a wrist grip, whether it be at the hand or the wrist itself, we'll lock. We put our hands in place. Whenever we can deny wrist control, lock. Turning the thumb down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15652654234286958,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2133.94,
+      "end": 2170.58,
+      "text": "blocking, denying the wrist control. Whenever we can do that, it's on. One of the most important methods of getting out of Kimura and actually escaping the Kimura as opposed to delaying the Kimura is elbow slipping. We saw earlier that every Kimura requires that my opponent's elbow be placed above my elbow as a breaking fulcrum. So Placido has my arm in here. He must have his elbow. You need to go on this side of my body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1389232602449927,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2170.58,
+      "end": 2200.62,
+      "text": "So he needs to have his elbow above my elbow, like so, okay? And if he can maintain this through the figure four grip that he's got, he can definitely break my arm in situations like this as my arm goes behind my back. So what we're always looking to do, thank you, is to create situations where my elbow slips inside his. Now what's holding his elbow in place is his figure four grip. We saw earlier that if we can slip the wrist,",
+      "source": "SPEECH",
+      "asr_logprob": -0.067708334236434,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2200.62,
+      "end": 2223.44,
+      "text": "then everything's good. Unfortunately, many of our opponents have a very strong figure four grip, and if we don't get early enough on the wrist slip, then you're stuck with that figure four in place, and now it can be awfully difficult to slip your elbow free. So in most cases, we need some kind of assistance to slip an elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03590539465211842,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2223.44,
+      "end": 2254.58,
+      "text": "Okay, it's difficult just to slip it in because of the figure four grip. Your best bets to slip an elbow are your opposite hand or your same side knee. Okay, so opposite hand or same side knee. So a pass here locks me in a kimura. Yourself, like so. One thing we want to get into the habit of is churning in towards and then from here, I physically grab his elbow. He needs his elbow above mine. Here, lock it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1290624998509884,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2254.58,
+      "end": 2281.74,
+      "text": "like so that's what he's always looking for so what we want is to physically pull in and help slip if that proves inadequate another alternative is to use our knee and then from here we can slip through so whenever we have a grip and it feels robust can't slip you need some kind of assistance the best assistance is always the knee on the same side to break it or",
+      "source": "SPEECH",
+      "asr_logprob": -0.046155427729612904,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2281.74,
+      "end": 2311.52,
+      "text": "If you are physically robust and strong and the arm is bent, then from here, you can use the opposite hand. The straighter the arm, the more difficult that becomes, but the easier the knee becomes. The more bent the arm, the harder to get the knee inside, but the easier to get the hand inside. So you play a dilemma between straight arm, same side knee, bent arm,",
+      "source": "SPEECH",
+      "asr_logprob": -0.04713384618601167,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2311.52,
+      "end": 2341.12,
+      "text": "difficult to get the knee easy to get the hand okay if he locks a figure of four strong it's very hard just to slip it inside stationary with strength you need movement so I need to rotate myself to slip inside I need to get my elbow his elbow should be here here okay I need to get my elbow inside his bicep to go inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.06668133634916494,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2341.12,
+      "end": 2376.11,
+      "text": "The elbow. Here, he's in a winning position. Goes in. Slip. The arm's straight. Slip. He locks. Comes around. As he comes around further and further, elbow slipping becomes more and more problematic. Okay? From the space of the camera. The further procedure comes around, the more problematic it becomes. And now, the more I must start to move my body. So I can get my knee in.",
+      "source": "SPEECH",
+      "asr_logprob": -0.16466346415844593,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2376.53,
+      "end": 2409.02,
+      "text": "and slip my elbow free. You're going to find that movement is your best friend. To slip an elbow, it's very difficult from a stationary position. But it becomes surprisingly easy if I move. Please understand something. Elbow slipping is almost impossible when your opponent is on the same side as the Kimura. Strong. It's almost impossible to slip it.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0745833311478297,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2409.02,
+      "end": 2443.34,
+      "text": "stay in your position feel strong as an ox but as i move it becomes easier and easier to slip not only has it become easier and easier to slip it becomes easier and easier to assist like so okay that's why having your head free becomes a big big deal as we go further into our kimura escapes so if your head's not free you can't move and if you can't move you generally can't elbow slip",
+      "source": "SPEECH",
+      "asr_logprob": -0.06617646848454195,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2443.34,
+      "end": 2476.5,
+      "text": "Okay, now elbow slipping has many manifestations. Say for example, he's in turtle position, facing the camera. From here, many of our opponents like to go for kimuras from unorthodox positions, like so. And from here, if he's smart, he can put my hand behind my back and cause problems for me. So from situations like this, we place our knee right in behind our training partner's elbow. And from here, we can elbow slip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1014014150678497,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2476.5,
+      "end": 2502.61,
+      "text": "why because we're assisting with you guessed it same side knee we just put our knee behind his elbow and slip free okay now when someone locks kimura here another trick we can often employ sitting up is for us to take our hand through and grip the opposite wrist why because his whole goal i'm sure you all guessed is put the hand behind the back",
+      "source": "SPEECH",
+      "asr_logprob": -0.07724471600122855,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2502.61,
+      "end": 2528.66,
+      "text": "When I grip the opposite wrist, when he goes to put the hand behind the bag, nope, it puts a limit on how far my arm can move. When the hand comes out, there's no limit. When I come in here and log, there's a limit. He goes to move, difficult. Even more difficult when I put my head over the same side. Now from here, we can start to use our knee as a means of slipping the elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.043619790424903236,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2528.66,
+      "end": 2551.15,
+      "text": "okay so we're always looking to slip the elbow using some kind of assist the best assists are almost always the knee if you can't get the knee in that usually means the opposite side hand can be used as an assist and best of all is when you have the ability to move because your head is free that will greatly assist in this",
+      "source": "SPEECH",
+      "asr_logprob": -0.04879940383355407,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2551.15,
+      "end": 2577.52,
+      "text": "ability of yours to slip your elbow okay so elbow slipping will kill any kimura attempt but it requires some things on your part you have to use your knee to assist you won't be able to just slip your elbow on someone who's the same strength as yourself okay so we have to use our knee to assist if the knee is impossible then use your hand opposite hand to assist it's either same side knee or opposite hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.05202205917414497,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2577.71,
+      "end": 2604.72,
+      "text": "In addition, you'll have to use turning movement, which means your head must be free. Okay, if your head is trapped, that all goes to hell. So we have to be able to move and slip. So one more time. So in situations like this, someone locks on. Because my head has not yet been pinned by my opponent, I have some mobility. The more I can turn.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07233621898185776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2604.72,
+      "end": 2633.34,
+      "text": "the easier it becomes for us to start slipping that elbow. There's going to be space to bring my knee inside. As I pull my elbow to the west, my knee pushes to the east, and that scissoring action frees the arm quite readily. If my opponent bends the arm to such a degree that I cannot get my knee inside, that will make it relatively easy to get my fingers and hands on the elbow. And then from here I can break free.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04441849103907949,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2633.34,
+      "end": 2664.22,
+      "text": "If my opponent is on the other side of my body and locks up, there's no way I can get my knee in place. So now I must use mobility and change from one side of his body across to the other and then employ my slip. Okay, so once again, from here, if he's on the same side as the Kimura, here, okay, we go directly to the elbow slip. I look at his elbow position. If there's some space, I bring my knee in.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07019982250550619,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2664.22,
+      "end": 2694.53,
+      "text": "and i use a knee to push towards you while i pull my elbow away okay opposite directions if the arm is bent in such a way that i cannot fit my knee inside then i substitute my hands and do the same thing if my opponent brings his whole body around make this impossible then i must bring my whole body around to change and then you can go right back into your knee slips hand slips etc okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.05203510876055117,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2694.53,
+      "end": 2716.08,
+      "text": "This is the science behind slipping the elbow. If you can slip your elbow, you have an excellent chance of getting out of the Kimura and going into your counter-attacks that we'll be looking at soon. Now, the fourth great ingredient for successful Kimuras is head control.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08176642226970803,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2716.08,
+      "end": 2744.03,
+      "text": "If you can apply a Kimura to an opponent and completely dominate his movement through the head, you're going to finish a lot of people with Kimura. So whenever someone goes to apply Kimura to us, it's absolutely essential that we do our best to protect ourselves from them controlling our head. That means I won't let them lock a triangle, for example, if they're working from bottom position. If they lock a triangle around my head, defending a Kimura goes from difficult to extraordinarily difficult.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06527944912131016,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2744.03,
+      "end": 2774.19,
+      "text": "If they're across my side and they step over my head and pin my head to the floor, that's bad, bad, bad. I will do anything I can to prevent an opponent from locking up my head with their legs. That requires some specialized body movements on our part. Let's have a look at some of these. From situations where you have an imaginary opponent over your head, lock in a Kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06513444793432258,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2774.9,
+      "end": 2805.15,
+      "text": "A first movement is a pendulum-type movement, which loosens and generates movement in my lower body. My purpose is to slide further away from my opponent. I can do that by loosening with a pendulum, side to side. Once I feel things are loosened up, I can grip the floor with my feet and physically pull myself down the mat, like a reverse shrimping motion.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04323730329051614,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2805.15,
+      "end": 2834.43,
+      "text": "that generates space between me and him once space has been generated then we go into high legs where our legs come up high towards the opponent and we turn back and face an opponent i know that looks rather bizarre when there's no one there let's have a look at it now when someone is there so from a situation where opponent has a north south kimura and their knees are over our head there's a danger now because my head is caught between their knees",
+      "source": "SPEECH",
+      "asr_logprob": -0.046280569275436195,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2834.43,
+      "end": 2861.98,
+      "text": "that i can't really move my head much my head is pinched between your knees and shoulders in these situations i have to free my head first now i can do that by initially loosening things up and then posting on my training partner's leg bicep whatever you see is appropriate then from here i'm either going to grip the floor and reverse shrimp out or",
+      "source": "SPEECH",
+      "asr_logprob": -0.051361907625923284,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2861.98,
+      "end": 2891.26,
+      "text": "just physically push with my hand combined with a pendulum motion. And as a result, my head comes free. The second my head comes free, I have movement. Now we're in a position to elbow slip. If we present enough distance, then it's not unrealistic for us to throw legs into our opponent. This is not really a particularly strong body. This is not a particularly strong version of...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10127667810131864,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2891.26,
+      "end": 2920.4,
+      "text": "Jujigitami. So what will typically happen here is as we attempt Jujigitami, they're going to pull away from us. But as they go to pull away, they'll leave us what we really wanted all along, which is leg submissions. And from here, we'll be able to go in and take a much more realistic submission hold on the legs. We'll be looking at that soon. Don't worry. That's the basic idea. So always what we're looking to do is to free our head whenever possible. Okay. So if someone has me in tomorrow across side,",
+      "source": "SPEECH",
+      "asr_logprob": -0.14262499332427978,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2921.04,
+      "end": 2949.78,
+      "text": "This is a particularly threatening form of Kimura. As they go to sit through, there's a danger now they will step over with the leg. Stepping over means my head can't move. That's a serious, serious issue. So if my hand is here on the hip and I feel them go to step over, I will always walk in towards them and prevent that leg coming over. They will be looking to bring their leg back and then throw it right over.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06052673969072165,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2949.78,
+      "end": 2979.36,
+      "text": "and trap the head, okay? So there will be a battle between your ability to restrain the leg. If they try to bring it straight forward, you can stop it quite easily. But if they're smart and they go back first, you will have to learn to frame as they try to bring it over. Try harder than that obviously. There will have to be some creative framing on your part, go. And then from situations like this,",
+      "source": "SPEECH",
+      "asr_logprob": -0.096722145119439,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2979.36,
+      "end": 3008.1,
+      "text": "you'll be able to turn inside your training partner. Okay? But you cannot allow the leg to simply step over and control yours. Okay? If I feel I'm losing the frame on the top leg, he steps back, back, and you feel like, man, this guy's going to step over any second now. Okay? Then if I feel I cannot frame on the top leg, I will go under the bottom leg. So I'll frame through here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04123941956398388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3008.1,
+      "end": 3037.97,
+      "text": "Now when he goes to step over, we'll come out the back door. And then from situations like this, we can come up. This is not a particularly realistic submission hold, but it's a very weak form of Jyudugutami. As he goes to posture up and pull away from it, it's much more likely. We'll throw it down and see it and start going into our training partner's legs in a much more realistic fashion. Again, we'll be looking at that shortly. So always, we're looking to prevent our opponent from controlling our head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14765624304612476,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3037.97,
+      "end": 3068.74,
+      "text": "This explains why kimuras from bottom side control are intrinsically less threatening than kimuras from top side control. If I get caught here, it's not a particularly threatening form of kimura for the simple reason that my opponent doesn't control my head. If he were able to throw his legs up and lock a triangle, that would make my position far, far worse. So our whole thing in these situations...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08858816884458065,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3068.74,
+      "end": 3095.79,
+      "text": "Once we capture, because we have a free head, there's very little reason why we can't start counter-attacking a training partner under these circumstances and start going into counter-offence. Once we get counter-offence out of here, you can turn this fellow's Kimura radically against him and start racking up some impressive counter-submission.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1556250055631002,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3095.79,
+      "end": 3122.35,
+      "text": "Again, because he doesn't control my head from these bottom positions, they're not particularly threatening. But when they're on top of you, particularly in side control or north-south positions and the head is heavily controlled and they get Kimura, that's a real threat. So our whole thing is to free the head. Once the head can move, you can start generating motion that promotes elbow slipping. Then you can get out. Then you can start getting into your counter-offense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.050321691395605314,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3125.87,
+      "end": 3154.34,
+      "text": "Now, we've been looking at the basic principles that govern getting out of Kimura. As such, they're general principles, and I'm sure you look at them and go, that makes sense. I've seen some escapes to Kimura. They seem to go in line with these principles you're talking about. But knowing the principles and being able to get out of a Kimura under combat conditions against a tough guy who doesn't want you to get out are two different things. So a very useful drill which you can perform with your friends.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06469726629023041,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3154.34,
+      "end": 3183.42,
+      "text": "which will get you into the spirit of using these four basic ideas of escaping Kimura in a practical fashion that'll actually make a difference when you're sparring or in competition, runs as following. We're going to start topside control on an opponent, and we're going to give him an initial Kimura, okay? We know that from situations like this what the game is. He wants to put my hand behind my back, okay? We want the exact opposite.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08400450785135485,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3183.42,
+      "end": 3210.3,
+      "text": "So what we're going to do is we're going to let our opponent, worst case scenario, get a hold of our hand and put it behind our back. We know now that we need to roll to recover hand position. I can't tolerate the hand being behind my back. From here, as I feel my opponent go in, we're going to roll in such a way that I can replace the hand inside. Even as he's coming over, I'm locked up. I block my training partner at the wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03546655971870244,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3210.3,
+      "end": 3240.85,
+      "text": "Just like so. Or block here at the arm. Your choice. My favorite is to block here at the hip. Okay. So that even as he comes up on top, our body's coming out. He lands and finds himself in a situation where he doesn't control my head. Okay. As he comes around the corner, we're going to bring our knee inside and we're going to elbow slip. And as a result, we're in a position now to put this man back in guard and from here and go into our counter offense. So a simple",
+      "source": "SPEECH",
+      "asr_logprob": -0.10387228520020195,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3241.81,
+      "end": 3267.7,
+      "text": "beginning drill that begins in a situation which is starting to teach you some important principles we're starting to realize that as long as he doesn't control my head he's not that scary okay if he puts the hand behind the back it's bad but you can recover from it with a roll provided your head can move okay so he locks up puts our hand behind the back and from here we roll on through",
+      "source": "SPEECH",
+      "asr_logprob": -0.06196952160493827,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3267.7,
+      "end": 3299.66,
+      "text": "Even as we come up into the roll, we want our head to be free. That's what we're really concerned with. He wants to be able to step across, put his legs through, and control our head. If he can do all of those things, come back, come back, then you get a finisher. So here, he comes up, puts the hand behind the back. We go into our roll. As we go into the roll, the hand comes here in front.",
+      "source": "SPEECH",
+      "asr_logprob": -0.058210785409399106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3299.7,
+      "end": 3330.16,
+      "text": "We block our training partner at the hip. He wants to step over our head. We want the exact opposite. Our head comes free. Because our head comes free, we can get our knee inside, elbow slipped, legs come in, find ourselves back in a position to go into counter-offense. So what are we doing? First, we're using a roll as a method of recovering hand position. This recovering hand position is a huge part of your Kimura success.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05723852105438709,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3330.16,
+      "end": 3359.92,
+      "text": "Then we're denying head control by spinning our body up. Once our head can move, we can change angles and get to a knee slip so that we're using all the main concepts in a practical way. So here we are. He comes in, locks up. He gets the hand in behind the back. As he comes in here, we're posting on our training partner's hip. We're bringing our knee aside, slipping, and finding ourselves back in a situation we can go into counter-offense.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0677827346892584,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3359.92,
+      "end": 3385.09,
+      "text": "Then we start playing in other situations. Closed guard. If I have a hand on the floor and he sits up for a wrist, we know we're always looking to deny wrist control. Every time he comes up for a wrist, we're looking to deny wrist control. You know the Kimura is coming by a simple expedient. He has to grab the wrist and bring the arm across. The second you see his body going across the center line, you know the one direction he doesn't control is right up the middle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0743979324988269,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3385.09,
+      "end": 3412.24,
+      "text": "now he comes across on the other side look how Placido has to open up his guard and then from here come in and get wrist control now this time he succeeds in getting wrist control on me but he's exposed his elbow to me and we saw earlier in the video we get through and grab a hold of our training partner's wrist when he tries to extend the arm and put it behind my back it's very very difficult even more so we need to focus on bringing our head over his head",
+      "source": "SPEECH",
+      "asr_logprob": -0.06304145744531461,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3412.27,
+      "end": 3439.92,
+      "text": "Now what we have to do is high leg over our training partner's leg. As we come around the corner, we find ourselves in a situation where he tries to extend my arm, but can't because I have wrist control on him. He has wrist control on me, but I have wrist control on him. If I didn't have this wrist control, yes, he could put the hand behind my back, but this puts a limit on how far he can rotate around. He tries to put the hand behind the back, can't do it. If a man can't put a hand behind the back, can't hit me with Kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06534090739759532,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3439.92,
+      "end": 3465.07,
+      "text": "okay? Well, at least not a finishing kimura. There's other kimuras you can do. Now, from situations like this, we just want to strip that wrist control off. He holds tight. From here, I just want to bring the hand in the one direction he can't control. And then from these situations, I'll throw up quite again, and end up in a superb jacking position behind our opponent. So again, knowing full well that Mark Honig doesn't control my head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.25045071169734,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3465.07,
+      "end": 3491.18,
+      "text": "we play this simple game he comes up for a wrist the one direction he doesn't control me is towards the belly button okay so even if he secures the wrist it means nothing if he gets two hands on the wrist okay that's more of a problem but there's exposure straight in here okay now i bring my head right over his we're in the perfect position now to bring the head over a high leg like so",
+      "source": "SPEECH",
+      "asr_logprob": -0.0798253686989055,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3491.18,
+      "end": 3520.21,
+      "text": "Now my knee comes all the way up behind my training partner. Turn around. What he would like to do is have this hand out so he can put the hand behind the back. But when I hold here, his own rib cage means that when he tries to bring it around behind the back, his own rib cage prevents him. If he tried to do some kind of crazy Udigatami straight arm lock here and extend the arm out, that too would be impossible because it puts a limit on how far it can go.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09052465760379756,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3520.21,
+      "end": 3547.74,
+      "text": "In addition, it's very easy for me to turn my wrist inside his. And as a result, we can easily elbow slip. You can use a knee assist. Knee here and slip. Hold tight. If I just try to come out, it feels difficult, right? I can probably do it because I'm heavier and stronger than Pasiru. But if he were, say, a Gordon Ryan type here and strong as an out, lock in tight. No matter how tight he is, you can always put your knee right in behind.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14186946691664976,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3547.74,
+      "end": 3576.85,
+      "text": "and there's the dreaded elbow slip we're always looking to use the same side knee to elbow slip and then for this situation we pull them straight down legs go up and we're in our favorite attacking position behind people so you can use these simple drills to work the magic from bottom side control so from here first deny him the wrist the second he gets to the wrist we're always looking to go through and deny it",
+      "source": "SPEECH",
+      "asr_logprob": -0.0784007380990421,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3576.85,
+      "end": 3600.77,
+      "text": "Okay, now he comes in and seizes the wrist and begins to lock it up. I'll always deny him head control. So my arm comes through underneath his. What does he want? He wants my arm here, stuck. Okay, so that when he steps over my head, my whole body is stuck. Preferably with my arm caught in a kind of a quasi-triangle position. This is the best case scenario for him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.054305366604872375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3600.77,
+      "end": 3627.62,
+      "text": "Worst case scenario for me. So when someone comes through, I'll always feed my hand through as a scoop grip. As Placido steps over my head now, our head comes out the back door. Now he tries to go and extend my elbow high, but runs right into a quasi-Judigatami lock. What do you think he's going to want to do? He's going to want to pull his body out of there. But every time he goes to pull the body out, he exposes his legs to a follow-up attack.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06173210521029611,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3627.62,
+      "end": 3655.73,
+      "text": "we'll be hearing more with the follow-up attacks later don't worry we'll come back to that so here we are kimura he grabs the wrist boom and we're always going through and stripping it off he gets the figure of four i know what he wants next so we're always putting our hand inside our own thigh he goes to put my hand behind the back it's so difficult now he wants to control my head go back if he can step over sit through step over",
+      "source": "SPEECH",
+      "asr_logprob": -0.08059630444159313,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3655.73,
+      "end": 3685.95,
+      "text": "He can take my hand out of my thigh and break me. Because he controls my head. But even as he's doing this, my arm is already coming around the corner, framing your hip. So we're out the back door. Now we're out the back door, we can use that knee to go straight on through. And as a result, we're in perfect position to go into our counties. So you can see there's a lot of things going on here, fellas. These simple drills enable you to use the four key concepts. One more time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07799145604810144,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3685.95,
+      "end": 3713.23,
+      "text": "No matter where we are. Even in the worst case scenario, bottom side control. He grabs a wrist, boom, make it a habit. Okay, and look always, if you can, to go into immediate counterattacks. Okay, the triangle is an obvious one in this situation. If he gets the wrist and locks it up, he gets the figure of four. Always, we're looking to get the hand in a position where he can't get it behind me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09223533482575903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3713.23,
+      "end": 3743.17,
+      "text": "If I get into a situation like this, my hand is coming through on this side. Go back. What he wants is my arm trapped in a quasi-triangle between his legs. Here. That's the best case scenario for him. If he locked a triangle, he even works. So from here, I don't want my arm trapped. Okay? I bring my hand through so that as he steps over, I pin my head. You need to put your head hips down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08825804337416546,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3743.17,
+      "end": 3769.26,
+      "text": "Even as he steps over and controls me, you're in a situation where you can come out the back door, you can bring that knee inside, go into your various forms of attack and counter attack from here. These simple drills make for a solidification of all the four principles that we've looked at and put in a context where they really start to make sense and really start to make a difference in your escape performance.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0833938968216264,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3773.62,
+      "end": 3803.54,
+      "text": "Now, one of our central themes has been that most Kimoras involve the attempt to get your opponent's hand behind his back. This is true when you're in tension with the Kimora is to break his arm. But there are many functions of a Kimora that have nothing to do with breaking arms. Kimora is not only a superb method of joint lock, it's also a superb method of control. Trap Kimoras don't even attempt to put the hand behind the back, rather they attempt to control the head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05627893521967861,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3803.54,
+      "end": 3828.77,
+      "text": "As a result, they can lead into other forms of attacks, such as arm locks, triangles, back attacks, etc., etc., even leg locks. And these are very, very popular in competition. My own students are very well known for the use of trap kimuras. So, for example, an opponent comes in with a head to the inside single leg. From situations like so, we can often...",
+      "source": "SPEECH",
+      "asr_logprob": -0.12016369083098002,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3828.77,
+      "end": 3857.63,
+      "text": "get a figure four grip a kimura here on my training partner now his hands are in front of his body so there's no real danger of a kimura as a submission hold here but you'll notice that the primary control that i have over him is over the head and shoulders through this kimura grip now from here i just sweep my arm through and as a result i take him from a single leg situation to one where it's quite easy for us",
+      "source": "SPEECH",
+      "asr_logprob": -0.04751188874892567,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3857.63,
+      "end": 3883.23,
+      "text": "to form a t relative to my opponent when he goes to turn into me he finds it's quite difficult the kimura grip even though his hand is in front of him the kimura grip is not functioning as a submission threat it is functioning as a control the more he tries to turn in the more he exposes a bottom hook with my right knee a top hook with my left knee",
+      "source": "SPEECH",
+      "asr_logprob": -0.03766025516849298,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3883.23,
+      "end": 3912.78,
+      "text": "And then from here, as he tries to fight his way up to his feet, he finds himself in situations where he can be turned over and taken into various forms of back control, arm locks, subsequent kimuras, etc. So these forms of kimura do not involve putting the hand behind the back. Rather, they involve flipping an opponent over onto his back into a situation where my body forms a T relative to him, the so-called T kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07874177913916738,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3912.78,
+      "end": 3942.51,
+      "text": "From any T Kimura position, you have a vast choice of potential finishes. You can just get up on top and pin him. You can take his back, as just demonstrated. You can go into arm locks, other forms of Kimura, etc., etc. A natural question to ask is, okay, what do I do here? You just told us that the whole thing was to put the hand inside the thigh and stop the hand going behind the back. This guy doesn't even want to put my hand behind my back. What do I do now? Okay, let's have a look at this. Okay.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03727854154710695,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3942.51,
+      "end": 3972.02,
+      "text": "I'm here and on a single leg and Placido goes in and takes a trapped Kimura. Whenever someone gets to this position, some things we can do. What he wants to do is sweep his leg through and put me on my back. If I just stay where I am, Placido can get up on top and now we can go into all the Kimuras that we just saw previously. Okay, so staying where I am is not really an intelligent option.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05827487085242661,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3972.02,
+      "end": 3996.34,
+      "text": "okay if i try to get up he'll take my back he'll go into other loads so i'm caught in a dilemma i can't stay where i am and if i just naively turn into him he takes my back or goes into other submissions so what do i do okay let's have a look at this the second someone goes in here and locks up one very good option here is a peak out i i",
+      "source": "SPEECH",
+      "asr_logprob": -0.0558965780018341,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3996.37,
+      "end": 4026.37,
+      "text": "There's a sense here in which I have to admit the single leg has kind of lost its steam at this point. If I just hold on to the single leg without doing anything, I'm going to get turned over. So I've got to do something different from just the single leg. So what we're going to do is a peek out where I swish in my feet and from here, my head retracts. So my head walks to the inside. That was a good thing for single legs because I'm always trying to put them down. But that's actually the direction he wants to go. So that's not going to help us here. So instead, what we're going to do is we're going to take our body and we're just going to peek.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06171383614997444,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4026.37,
+      "end": 4054.59,
+      "text": "now head straight out now i'm going to put my head on lock i put my head over my training partner's spine now do you remember what we said earlier guys about reaching through and gripping here and locking so if placido tried to take my hand behind the back his own rib cage would stop him i can completely relax my arm now if my hand wasn't there there's a danger he could turn and put my hand behind the back",
+      "source": "SPEECH",
+      "asr_logprob": -0.07768609416618776,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4054.59,
+      "end": 4079.54,
+      "text": "when I put my hands through even if I don't grip he goes to turn and he's finding the actual bones of my arm won't be able to do so now from here I just take my knee to his elbow and we'll use a knee slip okay and as a result we're in perfect position to probably lock up a seat belt from here and then from these situations it goes straight on through and block when I train the partner's back so once again",
+      "source": "SPEECH",
+      "asr_logprob": -0.13583668649837535,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4083.31,
+      "end": 4113.65,
+      "text": "From here, we go in on our training partner, and we're in a single leg situation. He comes down, locks Kimura, and we're in place. From here, I take my body in, like I'm putting pressure on the man, and then I just slip and peek out. My hands just come straight through, and we lock. I put my ear on his back. The further my head is from him, the more capacity he has, which creates problems. So I want my ear...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08125,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4113.65,
+      "end": 4141.71,
+      "text": "coming up towards his back and my head coming towards his head. My hand punches through, sir, and grips right here. So when he tries for Kimura, nope, it's not gonna happen. I put one knee next to the other, and then from here, I use the height advantage to punch my knee through and lock. Now we come right up and lock in initial seatbelt, knees down. Now from here, we just place our knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11751994530254221,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4142.06,
+      "end": 4172.5,
+      "text": "Right behind our training partner, we find ourselves in perfect position to lock up our usual back attacks. Once again, we have an opponent in front of us. We come through into a single leg situation. If I'm an idiot and drive him over, I'm just giving him what he wants. That's what he wants. So we can't hit the usual cutbacks, et cetera, et cetera, that we hit on a single leg. Now from here, he goes in, we put that initial pressure on our training partner, and then we peek out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0993206499711327,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4172.5,
+      "end": 4204.5,
+      "text": "my head initially driving in just goes back in the opposite direction and come straight out and put our hands through setting up there's the grip now my head over his head my outside leg comes up i just put my knee on the back of his elbow and punch out in this situation we lock up an initial seat belt my head goes in we roll through bottom hook in body triangle and we're in position to strangle so this is the",
+      "source": "SPEECH",
+      "asr_logprob": -0.1250897940547987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4204.5,
+      "end": 4236.58,
+      "text": "practical and common sense way to deal with this very commonly seen situation we're looking at the idea of a kimura where my opponent is not using it as a submission hold so he's not really interested in putting my hand behind the back right from the start rather he's using kimura as a means of control rather than submission these are usually some kind of trap kimura where they use the kimura hold usually in unison with their legs to flip you over into position where you're",
+      "source": "SPEECH",
+      "asr_logprob": -0.039062501406487156,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4236.58,
+      "end": 4265.7,
+      "text": "perpendicular to each other and his body forms a t relative to your body this can enable him to control you for long periods of time this puts me in a simple dilemma if i just stay where i am he gets up on top of me and pins me with a kimura that's obviously bad if i try to turn into him to escape i expose my back to him i expose my arm to him and in some cases variations of triangles where things go from bad to worse so this really is",
+      "source": "SPEECH",
+      "asr_logprob": -0.02834024242296511,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4265.7,
+      "end": 4294.98,
+      "text": "difficult situation to deal with. Let's have a look now at a situation where our opponent not only gets the trapped Kimura, but successfully turns us over into a T Kimura. So previously, we were in front of our training partner, we got in on a single leg situation, and he went down and locked up like so. In the previous move, we were able to hit a peak out. We went into our training partner, and then from here, I withdrew my head, put my ear on his back, and came up to the final wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11092403068624694,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4294.98,
+      "end": 4325.26,
+      "text": "We hit a nice peak up, okay? This time, my opponent sweeps through and successfully takes me over, okay? From here, it's only a matter of time till he takes my legs over my head, separates my arms, and now locks the Kimura in tight. Let's face the camera. Now, if I just stay here, he gets up on top. Not only does he get up on top, he gets up with a Kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07800164442313345,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4325.26,
+      "end": 4356.59,
+      "text": "where he can start submitting me by putting my hand behind my back if i try to turn up into him i end up exposing space for two knees once the guy gets two knees around you on either side he's got your back he hooks over takes my body in this direction here and now he's got my back okay alternatively he could have gone for my arm he could have gone for triangles so from a situation where we start off in on the leg and he goes to sweep through",
+      "source": "SPEECH",
+      "asr_logprob": -0.047519331125868966,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4356.59,
+      "end": 4384.42,
+      "text": "In situations like this, as soon as he breaks the grip, what should I be looking to do? When I go to turn into him, his intention is to keep my hand down by the hip. That's where he's at as most successful. That means that when I go to turn into him, he has a long lever, strong, a long lever to make it difficult for me to turn in. The more I try to turn up, the more I expose my body to his left knee. And as the left knee goes in,",
+      "source": "SPEECH",
+      "asr_logprob": -0.03278082689723453,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4384.42,
+      "end": 4419.49,
+      "text": "now he's got a knee on either side of my body and it's very likely he's either going to go to my back or bring the leg over my head head and go into arm bars or over my shoulder and go into triangles triangles like so okay none of these are good options so when i feel my opponent whip me over separate my hands what should i be looking to do he wants my hand here okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.08956137155912008,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4419.49,
+      "end": 4450.29,
+      "text": "I want the exact opposite. One thing he can't stop me doing is using this hand. I can't be naive and have the hand floating in the breeze where he can trap with a crucifix or triangle. So I've got to keep my hand close to my body. This means the only real option he will have is a head scissor where he comes through and locks the head by itself. Okay, it's not the end of the world. It's a pain in the ass, but it's not the end of the world.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04279590813459548,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4450.29,
+      "end": 4479.68,
+      "text": "okay now when we're in this situation he wants the hand low on the hip okay i don't have to worry about a kimura finishing hold yet there's no way i can put my hand behind the back in this position i have to worry about the control so what i'm going to do is go down his body because right now my head is on top of his belly like a pillow and it's preventing me moving freely i want to go down the body and connect my hands why because ultimately i want to bring my hands up here",
+      "source": "SPEECH",
+      "asr_logprob": -0.029314958731885308,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4479.68,
+      "end": 4499.09,
+      "text": "It suits Placido to have the hand down by the hip. Normally we like this. That's good to prevent the hand going behind the back. But Placido doesn't want to put my hand behind the back. He wants to keep it pinned to the hip so that I can't turn into him. That's what his interest is here. He's not trying to finish me with a Kimura. He's trying to control me with a Kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.042399088270030916,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4499.09,
+      "end": 4529.22,
+      "text": "So what we're going to do is we're going to go down the body, get our head towards the floor and connect our hands. Make a strong hand grip. No matter how strong Placido's hand grip, one thing I can always do is bring my left hand up close. Okay. Now, my head is free. As Placido tries to bring his legs over my head, our whole intention is to walk this way. Walk with me. And we're getting to do a circling walk where he can't really control me and I can't control him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.062434351243892634,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4529.22,
+      "end": 4558.06,
+      "text": "you see what's happening guys what have we got wrist exposure bang the wrists are off okay do you remember earlier in this video we talked about wrist explosion did you notice that when we did the escapes to kimura as a submission wrist exposure wasn't used that much okay it's used a little but not much but against t kimuras gets used a lot okay so we start off in front of a training partner we get in single leg situation he sweeps through",
+      "source": "SPEECH",
+      "asr_logprob": -0.08670176436071811,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4558.1,
+      "end": 4587.76,
+      "text": "separates my hands okay first things first he wants the hand going down the body we connect we bring our body down we bring the hands up close as we walk the corner you'll notice his wrist is exposed to me right there in front of me as a result we can easily take it off okay once my elbow comes down we're in a symmetrical position it's pretty much 50 50 at this point I make a choice if I feel I'm faster than Placido I'm gonna bring",
+      "source": "SPEECH",
+      "asr_logprob": -0.08827319833421216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4587.76,
+      "end": 4617.55,
+      "text": "my body up on top I'm 53 years old with a hip replacement so it's unlikely I'm gonna be faster than Parsi though so I'm just gonna have my hands in front as he gets up on top of me we're just gonna pose bring our legs in front and we're in business back in neutral so once again we start off in front of a training partner we're in single leg situation from here he sweeps through we come all the way down his body we start rotating with my hands up close to my chest now the hands are right there in front of me we slip",
+      "source": "SPEECH",
+      "asr_logprob": -0.10208771020925346,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4617.55,
+      "end": 4649.58,
+      "text": "From here, he comes up on top, we post, the legs come back in, and we're ready now to go into the various attacks that we favor in these situations. So there's a practical way to deal with this annoying problem. Let's look at another. This guy, Pasqueda, his back will be to the camera. When I know, obviously, when I know my opponent favors these entries into Tiki Mora, I'll play a trick with his ankle. I come in on a single leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15813078938259018,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4649.81,
+      "end": 4680.85,
+      "text": "When he goes into this position, watch his ankle. He's got to sweep the ankle through. When he sweeps the ankle through, he can take me over to Chi Kimura. So what do I do? I want to let the ankle sweep through. I come in here. Single leg. I go here. Go for Kimura. I can't sit through. Can't sit through. Now, I come forward and I bump. Watch it. Passy those hands.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12531566318839488,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4680.94,
+      "end": 4710.4,
+      "text": "His hand goes to the mat. Now from here, what do you think's next? Straight out. If I go in a straight line, my head catches. So I take my rear leg and I step. And as a result, we're right there on our training partner's back. So let's have a look at this again. This is actually my favorite way of dealing with people who are good in this position. As much as I...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09655231277903785,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4710.4,
+      "end": 4738.51,
+      "text": "teach the previous move, that's when things have gone all wrong. That's when the guy got the move on you. But obviously in life, it's easier to use the old American expression of an ounce of prevention is worth a pound of cure. If you can prevent the guy getting you to that position in the first place, everything's easier. So we start off, single leg situation. He needs to sweep the foot through. So I come in, I control all the way down here. So I go from single leg to here. He sweeps through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08250269460780867,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4738.51,
+      "end": 4768.59,
+      "text": "Nope. Impossible. Now, watch my shoulder and the hip. I bump, and I force his hand to the mat. As I push in, I reposition the angle, and I pull, aimed up on his back, ready to attack. Okay? So we're combining the peak out with an ankle block that prevents the position from even happening. He goes to peak out, sorry, he goes into his knee slide. Go.",
+      "source": "SPEECH",
+      "asr_logprob": -0.18855336408936577,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4771.47,
+      "end": 4802.77,
+      "text": "and we go straight in now as you gain in confidence you'll start bringing your hand down earlier and earlier so here we are single leg situation straight down to the heel again normally in a single leg we lock in like so when i feel this guy go into his position i'm already down there to the ankle he goes to sit through difficult now i bump that forces hand to the mat i change the angle somewhat",
+      "source": "SPEECH",
+      "asr_logprob": -0.05335365985406608,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4802.96,
+      "end": 4836.69,
+      "text": "so they can peek up and take the back. Here's an alternative method of doing this. If you feel your movement down to the ankle is too late, use your elbow instead. We lock up, and I take my elbow down here to the heel. He goes to sit through. Challenging. Very difficult. The only danger with this one is the guy can hit you with a rolling omoplata. Okay? So just be aware of that.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0883477361912423,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4836.85,
+      "end": 4865.14,
+      "text": "one potential problem. It's not much of a problem to be honest with you. He comes through, if I block with the elbow, if I do a good job of bringing my shoulder forward, it's freaking difficult for the guy to hit a rolling on the platter, okay? So I'm driving forward. Now, as always, we change direction to find ourselves on our training partner's back, okay? But the safest one for jiu-jitsu purposes, single leg, and from here, come down to the heel.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1654829508878968,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4865.26,
+      "end": 4895.3,
+      "text": "And from here, I dive in, I get my training partner's hand to the floor, then I just change direction and go straight through onto our training partner's back. One more time. We've got a training partner in front of us. We come in, single leg situation, catch. Now from here, hand goes to the floor and straight into the back. If I feel, for whatever reason, that from here things are problematic,",
+      "source": "SPEECH",
+      "asr_logprob": -0.12431318124572,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4895.3,
+      "end": 4917.42,
+      "text": "there's always the option of shaking the elbow over the top so the elbow is in behind and again that forces his hands to the floor makes him release the tamura and we go away okay so these are practical ways for us to get out of that potential uh roll from single leg situation down to chikimura",
+      "source": "SPEECH",
+      "asr_logprob": -0.20922850957140326,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4921.52,
+      "end": 4948.08,
+      "text": "Now a lot of what we've been going over applies in Kimura's in a wide variety of circumstances. Now please understand that Kimura is one of the most versatile of all the submission holds. It can be done from top position, bottom position, standing, ground, pretty much anywhere. Gi, no Gi, it's equally effective. A movement which is not seen so much in standard everyday jiu-jitsu grappling, but which is",
+      "source": "SPEECH",
+      "asr_logprob": -0.13392857634104216,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4948.08,
+      "end": 4968.98,
+      "text": "common in mixed martial arts, where there's much more movement from feet to floor, up to standing, is a Kimura, usually starting in turtle position, and then the action migrates to the feet. Okay, so we might have a situation where Placido locks on, say, a Kimura here or here, and then from the situation starts standing up on us.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17307692613357153,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4968.98,
+      "end": 4996.53,
+      "text": "So we end up in situations where we're standing and he turns around and faces us. He can either whip the arm behind my back or he can put a leg between my legs. And then from here, go into sumi geshi and throw you sumi geshi. Okay, so this is a common thing. It started on the floor and went up to the feet. It can happen on either arm. It can happen on near side or it can happen on far side. Okay, whenever we see this kind of thing going on, I'll demonstrate it first out of near side kimura.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10162601335261895,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 4996.53,
+      "end": 5025.78,
+      "text": "okay he takes near side kimura your first thing here should always be go through and take that handlebar grip that puts an immediate limit on how far he can move my hand behind the back once i take this grip he tries to put the hand behind the back you'll find he can move this stop moving your head and just move your arms from here you'll find he can move the arm about three or four inches and no further and it won't be enough to hurt you guys you have to believe in this okay um go go to crank my arm",
+      "source": "SPEECH",
+      "asr_logprob": -0.046699044403729136,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5026.77,
+      "end": 5055.71,
+      "text": "No. It's not going to happen. Literally, he would have to go through the bones of my right arm to do that, so it's not going to happen. Okay? So, initially, we're here working down on the floor, and I see him climb up to a kimura. Boom. I throw it in. He goes to finish it. Difficult. Now, our first reaction here should be to put our knee in behind and clear it, and then go and attack his back. But let's say we're a little late, or he's just very good at getting up two percent. Okay? The second we get in here, we want to put weight.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09391505549281416,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5055.71,
+      "end": 5082.14,
+      "text": "over the shoulder the more my head goes back the more potential there is for harm so i want my head over the near shoulder okay now from here i just take my knee and i just bump his knee so that we bump him straight down to the floor if he doesn't let go he's going to face plant okay so most people get a choice to be a heavy face plant from standing i'm putting your hand on the floor we'll take that as an option so he starts down we start off",
+      "source": "SPEECH",
+      "asr_logprob": -0.10078124977648258,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5082.14,
+      "end": 5110.58,
+      "text": "Just in like so. He goes near Saikimura. I come in and save the initial problem by locking like so. Placido goes up vertical. As soon as you see that, we put our head right over the same side. Now I put my knee in as a blocker and we put his hands on the floor. His hands are on the floor. There's no Kimura. Okay. Now as he goes to recover to a four-point position, you're in a perfect position to break him down to the mat and start controlling him down on the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09121093899011612,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5110.58,
+      "end": 5143.26,
+      "text": "okay what if he goes far side kimura he locks up on the far side my first reaction to this you probably guessed it is to lock in here as we go up to the feet i will transfer to the other side now from here i just put my knee in front bump his hand down to the mat break him down to the floor and we're looking good all it requires is to transfer to the other side so near side or far side he goes far side kimura",
+      "source": "SPEECH",
+      "asr_logprob": -0.09029605200416163,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5143.26,
+      "end": 5174.48,
+      "text": "My reaction? Feed the hands through. If I don't feed the hands through, that's no problem start. The minute we see him feeding through, boom. That puts a limit on how far he can go. He goes. Now, he gets up quickly. I get up with him. I transfer to the other side. I put my knee in place. I bump his hands down to the mat. Put his shoulder on the floor and we're looking good. Okay. Now, please understand.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10285194391764484,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5174.48,
+      "end": 5206.32,
+      "text": "A lot of times, you won't even have to do that. He goes in, takes far side kimura. You go in, get your hand in place. When you see this kind of thing going on, very often, just a simple drag back. Go to stand up, buddy. A simple drag back. We'll put him down. It's hard that I get up, okay? When you go to get up normally, you have base, and you come up like so. When you have a kimura, you have no base. Put your right hand on my upper body.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09189292733542255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5207.15,
+      "end": 5245.9,
+      "text": "on the other side obviously move back where you were put your right hand on my lap muscle now just give me a push this time give me a pull okay now give me a push nope now give me a pull nope we've got base one two three yep now i've only got two push okay so we use this principle on some of the logs kimura they've only got two bases to support with the floor",
+      "source": "SPEECH",
+      "asr_logprob": -0.1590737980532359,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5246.1,
+      "end": 5284.58,
+      "text": "Go to stand up on me. Okay. So it's quite easy to stop people standing up using this simple method. Your first reflex from here. He gets Kimura, is this. Because my biggest fear is he stands, gets a height advantage and breaks my arm. Go to stand, break my arm. Okay. So stop the danger of the hand going behind the back first. If you're not worried about the hand going behind the back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14478600187146146,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5284.58,
+      "end": 5317.62,
+      "text": "All the fear goes out of the position. And then you can start playing your game. Okay. Once again, far side Kimura. He locks it up. Bang. Straight through. Okay. Because it's far side, I won't put my head over this time. Not from this side. Okay. If he's so powerful here. Okay. He's got such good base that he does succeed in getting up. I'll get up on his left and then transfer to the right. Got to put the Kimura behind my back. I just put my head.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07471955408397903,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5317.62,
+      "end": 5356.0,
+      "text": "right over his shoulder the further my head over his lower back the more potential problems so the head goes over okay now from here i can dog him to the mat where i just take my legs out and straight down now i've got a perfect position to go in and score all our usual attacks from this position okay he goes near side kimono takes this way so you can see the action immediately hand goes in captures here because we're near side i probably just go with an elbow slip",
+      "source": "SPEECH",
+      "asr_logprob": -0.10059600761256267,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5356.0,
+      "end": 5394.96,
+      "text": "If I'm late, I could also bring him over my knee. If I'm so late that he's able to stand, this hand inside makes it relatively safe. Now we can knee bump, force the hands down, or we can just use a knee drop. If you're going to use a knee drop, make a strong body. Don't just do this. It's worthless. Put your knee right there next to his knee.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11484375024835268,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5395.34,
+      "end": 5432.91,
+      "text": "Put all the weight onto his toes. Now there's the critical tipping point. I can feel even the smallest pressure will put him down. And then just push off your right foot. And down he goes. Don't just drop like a stone, like a strong body. Strong. If I just drop, no good. Now I put weight. The weight's going over the toes. There's the point of Kazushi. Any push now, let's go straight down.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09157538659793814,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5432.91,
+      "end": 5465.17,
+      "text": "and into a situation where you can control so these are some simple ways to use the principles we've looked at previously to ensure that we no matter where we go standing ground anywhere the same principles apply what i want to do is to give you guys a game plan that will work in competitive situations against people who know what they're doing with kimura",
+      "source": "SPEECH",
+      "asr_logprob": -0.05309709794819355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5465.17,
+      "end": 5487.14,
+      "text": "The easiest thing in the world is just to go out on video and just show some moves. Here's a certain kind of kimura, here's a defense to it. That works well. White belt level, when you're first starting off, you don't have much direction, that's fine. At world championship level, it obviously stops working because your opponent knows damn well what the basic counters to the moves are, and they've got four or five.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06894115382369528,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5487.14,
+      "end": 5515.17,
+      "text": "steps ahead of you on that. So you need to go further than this. You need to start thinking conceptually about getting out of submission holds rather than just memorizing a small set of moves which only cover a small set of contingencies. So what I want to do is give you guys a conceptual approach to defending Kimura. This is a layered approach where you start to see Kimura for what it is. It's a series of events over time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.042636303072597116,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5515.17,
+      "end": 5544.94,
+      "text": "each of which becomes progressively more threatening to you okay that's very important so i'm going to say it again every kimura is a kind of set of sequences where each step of the sequence becomes more and more threatening to you until you end up in situations where your hands behind your back your head's completely controlled he's got a figure four and it's done okay your arm's breaking um the first step in that layered approach is the wrists so if i'm in plastico's guard",
+      "source": "SPEECH",
+      "asr_logprob": -0.07027264380333376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5545.62,
+      "end": 5576.61,
+      "text": "The first thing he needs to do is to seize control of my wrist. We know that when someone gets a hold of the wrist, they can only exert so much control. There's only so many directions he can cover with wrist control. As soon as I identify what the weak direction is, he grabs it, I go in the direction of weakness. So here, I can't go into him, it's blocked. But I can easily go away. So when he sits up, it's done.",
+      "source": "SPEECH",
+      "asr_logprob": -0.043347996487779525,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5576.61,
+      "end": 5607.95,
+      "text": "If we're down on the floor and he's side control, he seizes my wrist, I can use my legs to peel it off. Every time I feel the threatening grip, I just elbow skate directly into the mood. As soon as I feel the wrist come in and it's gone. If I'm behind someone, wrist control is a little different. He seizes a Kimura. And from here, you come in and you seize the wrist.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10887632915314208,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5608.21,
+      "end": 5641.81,
+      "text": "Take it away. So the first light layer of defense is always at the wrists. Whenever I feel him grab a Kimura, if I'm behind him, I will grab the other wrist. If I'm in front of him, then I use directionality, but I'm always defending at the wrists. If I'm underneath them, I'll probably have to use some kind of elbow escape. If I'm in a T Kimura situation.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09847184377057212,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5643.44,
+      "end": 5673.44,
+      "text": "then I'll probably have to use some kind of rotation and expose his wrist and snap them off. Okay? Your first layer of defense will always be the wrist, regardless of whether you're in a chikimura, whether you're behind him, whether you're standing, whether you're on the ground, whether you're underneath him or in his guard. The wrist is the first layer of defense. Okay, if my opponent gets a hold of my wrist and is starting to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09872159361839294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5673.44,
+      "end": 5695.22,
+      "text": "lock up a figure four. Now he has two hands on my wrist and it won't be so easy now just to pull it off. In these situations, we have to start moving into the second layer of defense, which is my opponent's elbow. Our understanding is pretty damn clear. If our opponent manages to control the elbow and get his elbow higher than our elbow, it becomes an effective fulcrum over which he can break my elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03933848351564096,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5695.22,
+      "end": 5723.36,
+      "text": "okay so we always want to create situations where we slip our elbow and a crucial part of your ability to avoid kimuras becomes the skill of elbow slipping so if someone's in turtle position and they seize the kimura i want to be able to slip their elbow so i take my knee and i use a leg assist or a knee assist where i use the knee on the same side to help me to slip my elbow free",
+      "source": "SPEECH",
+      "asr_logprob": -0.07297794257893282,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5723.36,
+      "end": 5751.7,
+      "text": "the second my elbow is free there's no more danger ricky mora and now we can start going into counter offense and start to attack this fella okay conversely in a situation where someone has a kimura north south position from in here i want to be able to use movement to come around the corner and create situations where my knee can assist in an elbow slip if the arm is positioned in such a way that the knee cannot do it",
+      "source": "SPEECH",
+      "asr_logprob": -0.09576895866501198,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5751.7,
+      "end": 5782.38,
+      "text": "then we will use a hand assist and pull through. In some cases, just movement by itself will prove to be sufficient, particularly if you hit an explosive bridge and a push into your opponent and your elbow comes through. So elbow slipping becomes the second crucial line of defense, regardless of whether we're behind people or in front of them. Now, we're looking at a conceptual approach to defending Kimura that will work in...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08921515547681129,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5782.38,
+      "end": 5809.97,
+      "text": "very wide array of circumstances we've seen that the first layer of defense is the wrist the second layer of defense is the elbow we're trying to slip our elbow from outside of his if these things are proving to be difficult and our opponent has gotten through into a pretty late stage in the Kimura then the third layer of defense is freeing your head so that your whole body can move okay now please understand that if you're on top of your opponent in certain situations",
+      "source": "SPEECH",
+      "asr_logprob": -0.0655751294119561,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5809.97,
+      "end": 5839.7,
+      "text": "you already have mobility because your head is free. So for example, if I'm across my opponent's side, my head is free. There's literally nothing controlling my head. In these situations, I automatically have body mobility, which is usually manifested as a forward roll. So as my opponent puts my hand behind my back, I'm in a situation where I can go through and position my hand safely and keep the hand in front of me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.04176682823306912,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5839.7,
+      "end": 5858.34,
+      "text": "My body mobility was expressed with a forward roll. Now as Placido comes up on top of me, we're in a situation where we can use continued mobility to turn. He wants to cover both sides of my body, but my body mobility means we get ourselves in a situation where we can go through and slip the elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.03461052460924668,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5858.34,
+      "end": 5886.94,
+      "text": "okay so in situations where my head is not controlled and the most obvious examples are situations where you're in top position and your opponent doesn't have any form of triangle around your head so for example top half guard let's say i'm in my opponent's half guard here placido has some control of my lower body but no control of my head so even as he puts my hand behind my back there is no reason why i cannot start the action of rolling through and getting my hand inside",
+      "source": "SPEECH",
+      "asr_logprob": -0.06126434922370375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5886.94,
+      "end": 5917.92,
+      "text": "Once my head is inside, we're in situations where we can start to use body mobility to come on up and escape these various positions. Now, things get trickier when you're underneath people. And they get trickier by degree. If Placido just has me in a standard north-south situation, where he just has his two knees pinched around my head, like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08260995517542333,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5917.92,
+      "end": 5945.23,
+      "text": "Here, he has some degree of head control, but not that much. So there's no reason why I can't take my hand as reposition. There's no reason why I can't place my hand here as a pushing mechanism and that combines with the movement of my lower body to bring my head out. From situations like this, the knee slip is on and we're back in guard and ready to play.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10266543977400835,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5945.23,
+      "end": 5973.98,
+      "text": "okay now that will become more complicated the further my opponent comes in complication is maximized when my opponent takes a step over my bicep and now he traps not only my shoulders but my arm as well so a placido was in here and he lost kimura and he steps his knee over my bicep like so in the worst case scenarios they hook the bicep almost like a quasi triangle now you're truly in trouble",
+      "source": "SPEECH",
+      "asr_logprob": -0.04999122257982747,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 5973.98,
+      "end": 6003.76,
+      "text": "okay once someone locks this in kaku kimura becomes 10 times more dangerous we'll look first at this situation here okay first things first i have to free my arm secondly always the major consideration i can't let my arm go behind my back so i'm very cognizant of holding either my own stomach or hand inside my thigh your choice they're both good okay from situations like this he wants to take my hand and lift it and start to put it behind my back",
+      "source": "SPEECH",
+      "asr_logprob": -0.07031250313708656,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6003.76,
+      "end": 6030.37,
+      "text": "So we want to make sure we keep everything in close. Now, from here, I can't do what I did previously. I can't just post on my training partner's side like so. So we're going to start with a little bump that lightens my training partner's knee. He's got all his weight. Pin my arm. He's got all his weight here on my arm. I can't free my arm. Okay. So from here, we're going to start with a little bump that lightens his arm and gets our arm out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05618206508781599,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6030.37,
+      "end": 6058.24,
+      "text": "Once my arm is in free, you know where to go. We post right in here and I use my legs as a forward pendulum. Now then he comes in, we elbow slip, legs come around and we're in position now to go into our various counter attacks. Once again, we're stuck in here like so. First, don't let your arm go behind your back. Keep it in here. Now, I give a little bump.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12610394329480504,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6058.24,
+      "end": 6084.46,
+      "text": "that lightens his leg and puts weight on his toes instead of his knee. Put all your weight on your knee. Now I can't move my arm forward. It's stuck by his knee. But the foot is light. When I bump, weight goes onto the toes. Now my arm goes through and front. I post in the hip. Now free the head. Once the head comes free, the knee goes inside. Elbow slip.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07048420116796598,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6084.46,
+      "end": 6115.49,
+      "text": "Legs go in and we're in business now. Many forms of counterattack that we can employ. So this will be our third layer of defense. Free the head so that we can use body mobility to start turning inside our opponent's kimura and slip that elbow free. We've been looking at this idea that whenever we come out of a submission hold, your opponent will be in a rather extended and vulnerable position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07644440112418907,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6115.49,
+      "end": 6144.13,
+      "text": "and that we should be trying as much as possible to counter-attack so that we don't just get satisfied with coming out of the submission hold but always looking to get some kind of meaningful counter-attack to sway things in our favor. Here's a really valuable rule of thumb which I teach to all of my students. If we're in top position against Kimura and we manage to turn it into some form of counter-attack, begin with a counter-arm lock.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06282216494845361,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6144.13,
+      "end": 6176.58,
+      "text": "The good news is the counter arm locks are relatively simple to step into if we have good head position. The bad news is the version of the arm lock or jyudigatami which comes out of this is relatively weak. So my advice to you is convert the initial relatively weak counter submission into a much stronger form of submission. Okay what does that mean? I'm in Kimura from say half guard. If Placido gets my hand",
+      "source": "SPEECH",
+      "asr_logprob": -0.16924252215286958,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6176.58,
+      "end": 6202.96,
+      "text": "behind my back it can be a real issue okay so our first thing from here as always to put the hand in a position of relative safety okay now at some point we want to start the action of freeing our trapped legs from situations like this it's not so difficult for us once we free the knee of the trapped leg to start taking our foot on top and then from here freeing the leg all together",
+      "source": "SPEECH",
+      "asr_logprob": -0.05685241062598056,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6202.96,
+      "end": 6233.1,
+      "text": "The second we free the leg altogether, we've done a good job of keeping the hand in front. When Placido goes to move me and throw me over his body, it's quite difficult. Now, the danger here is that Placido can throw my body through and spin underneath me and come around into various forms of attack. So what we want to do is we want to take our head and reposition it to the other side. If my head stays here, that's when he can whip through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05225530579545588,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6233.1,
+      "end": 6263.06,
+      "text": "And then from here, even sit me down and get on top. So it's important, once I keep my hand in front, put my hand on this side and step my leg over. So when he goes to whip through, you weren't going to get anything meaningful out of it. You, on the other hand, are going to get great opportunities to step directly into a version of Judy Guthrie. Now, guys, the good news is you've just stepped into a nice counter-offensive position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0838738240582763,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6263.06,
+      "end": 6293.31,
+      "text": "The bad news is, this version of Jujuyutami is not particularly strong. This is what we call a quarter Jujuyutami. I have a cross-faced leg that's repositioned. I do have a cross-faced leg, that's good, but I have no torso leg. Normally in Jujuyutami, you have a leg across to go across the torso. So you have two controlling legs. You can even straighten that control with locked feet. You can take a foot through and get two cross-faces.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1144021732651669,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6293.31,
+      "end": 6322.18,
+      "text": "All of those are very strong methods. When you only have the Kodajutigatami, it's notoriously weak. It's a very easy move for Placido to employ the turning escape against it. So I'm not going to recommend to you when you're in this situation that you try to finish with this hold. It'll work up to a certain level and then it won't work beyond that. So what I'm going to recommend is you go through and lock up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15333946765053505,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6322.18,
+      "end": 6351.1,
+      "text": "figure of four on your opponent's arm and you go from a decent lock to a tremendous lock. We go into three-quarter duty and lock in like so. Now when Placido goes to rotate out, you have two cross-faced legs. He goes into a turning escape and it's exceptionally difficult. If he locks up and decides to turn into you, he puts himself directly into a particularly strong form of Senkaku.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11797752608074231,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6351.1,
+      "end": 6382.9,
+      "text": "the ankle Sinkaku where my knee comes down towards the floor as he gets up on top he finds himself in a situation where I can thread my hands through and then go into a particularly strong strangulation okay so once again we start off half guard situation from here my opponent locks up Kimura first responsibility don't let the hand go behind the back put it inside your own side for example",
+      "source": "SPEECH",
+      "asr_logprob": -0.11649525127833403,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6382.9,
+      "end": 6413.5,
+      "text": "If you're having a hard time putting it inside your own thigh, put your leg up, scoop it in. Now, from these situations, as my hand starts coming up north, we're in a position now where we can start to free our trapped leg. It starts at the knee. Then from situations like this, we go through and extract. The danger now is my opponent can whip me through and end up here. So it's important that I bring my head to this side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10406249664723873,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6413.5,
+      "end": 6449.44,
+      "text": "If my head is over his body, whip through, he can take me over. When I bring my head to this side, he goes to whip me through, I won't move. So I take my head from far side to near side. Now, I step over his body. If he went to whip through now, he'd be even less successful. And it's pretty easy for us to sit right into a quarter judyutami. This is a decent finishing position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07267992093105509,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6449.44,
+      "end": 6480.96,
+      "text": "but not a great one. It'll work up to a certain level, but not beyond. So from situations like this, it's not so hard for us to thread our foot through and turn into something better. Either a three-quarter juji, if you want to break his arm, or the ankle synkaku, if you want a really high percentage way of strangling people. As he tries to come up on top, you're going to find your knee goes down towards the floor. You can thread your hand through, and then from this position,",
+      "source": "SPEECH",
+      "asr_logprob": -0.07567934717821038,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6480.96,
+      "end": 6510.58,
+      "text": "you get enormously tight strangulations for the finish. So my recommendation to you fellas is this. If you're in top position and you have succeeded in getting to a situation where you can rotate around your opponent's head, go in for the arm lock, but don't be satisfied with the basic quarter jujigitame. It's a decent finishing hold, but it's not a great finishing hold. Make the conversion.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1060524433851242,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6510.58,
+      "end": 6538.35,
+      "text": "and get your foot inside to a great finishing hold either three-quarter juji or even better the ankle senkaku the triangle using your ankle as the focal point of the strangle these will give you a much higher finishing percentage against your opponent's kimura than just being happy with the jiu-jitsu 101 method of stepping around and trying your luck with a quarter jujigitame now an obvious question here is okay that's if i'm on top",
+      "source": "SPEECH",
+      "asr_logprob": -0.10657894940752732,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6538.35,
+      "end": 6562.75,
+      "text": "What about if I'm on bottom? What's my counteroffense now? Again, I'm going to give you a very clear guide. When you can spin out, you're going to have opportunities to go into Jujugutami from bottom. These look good in theory. It looks like, oh man, he spun out and he went right into Jujugutami. It looks awesome. But in practice, because you're so far underneath your opponent,",
+      "source": "SPEECH",
+      "asr_logprob": -0.05943943298969072,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6562.75,
+      "end": 6589.17,
+      "text": "with minimal control over their body, you don't even have a guard position, you're just kind of throwing your legs at them, the chances of you getting them and finishing them with this hold are minimal. So my philosophy is this. Go into your opponent, threaten the Jujukitami, and get a reaction. The reaction will always be the same. You know what it is ahead of time. Your opponent will posture up and easily pull away from the rather weak Jujukitami.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07926274329713247,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6589.17,
+      "end": 6617.52,
+      "text": "But the only way they can pull away from the weak Jujukitami is to leave their legs behind. And that will give you an excellent entry into the legs. And that, sir, will be a very high percentage finishing hold. So my advice to you is simple. When you are counter-attacking Kimura from bottom position, use the layered defense philosophy that we've looked at already. Spin into a fake, not fake, but an insincere.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07554767795444764,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6617.52,
+      "end": 6647.73,
+      "text": "where you don't really have a true intention of finishing with it. If you do get it, hey, awesome, congratulations. It probably says more about your opponent than it says about you. Then from there, as he pulls away, he will leave you what was really your intention all along, the legs. And that is where you can start finishing very good people. So we'll look at a situation where Pasito has me in a scary kimura, where not only does he have the kimura, he's stepped over my bicep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06574944901255379,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6647.73,
+      "end": 6677.68,
+      "text": "and he's really looking like he's doing a good job on me here okay first things first we're never going to let our hand go behind our back for free second thing i have to unweight plus he goes right leg so that i can free my trap the right arm so we're going to give a little bridge that unweights the knee and lets me get my hand in front now we're going to post on our training partner's hip we're going to use the leg motion that we talked about earlier today and whip and kick our legs around the corner we're going to fake a jujitami",
+      "source": "SPEECH",
+      "asr_logprob": -0.09305695558507596,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6677.68,
+      "end": 6703.58,
+      "text": "okay plus you know is at a level where a three-quarter juji like this from bottom it's not really much of a threat okay now he can't ignore it if he ignores it i'll break his arm okay but realistically some on your own level especially if you're a little higher in level uh i think i can count on one hand the number of times i've seen someone finished by this above purple belt okay um from here he goes to",
+      "source": "SPEECH",
+      "asr_logprob": -0.07328464835882187,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6703.58,
+      "end": 6730.83,
+      "text": "pull his arm free, and I feel like, oh man, this duty's not that tight, okay? So I'm already thinking about the transition to what I really wanted all along, the transition to my training partner's legs. From here, I'm gonna use a variation of 50-50 to go through and lock up. If Placido's smart, several things can happen, okay? If he goes to back step, if I'm faster than him, I will, nope. If I'm faster than him, I will take my top shoulder,",
+      "source": "SPEECH",
+      "asr_logprob": -0.06433423744595569,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6730.83,
+      "end": 6755.23,
+      "text": "and bring it in front of my bottom shoulder for a belly down finish. A belly down finish where my knees point down will prevent my opponent from back stepping. If he back steps now he'll shred his own knee. Okay be careful when you practice this one in the gym fellas you can you can hurt someone here. Now if I'm a little slow with my shoulder position and he's a fast athlete I will follow and put my knee on the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09576612646861743,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6755.23,
+      "end": 6781.31,
+      "text": "now there's very little for him to counter with you have a fantastic braking position on him he has a very poor one on you the big danger now is he has access to my hands that can be a pain in the ass he has access to my head and ultimately he's looking for access to my elbow i want to stop all of that by taking my legs over the top from here first option double shoelaces",
+      "source": "SPEECH",
+      "asr_logprob": -0.03176153100849617,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6781.31,
+      "end": 6808.77,
+      "text": "This means that my head is now so far away from Pasiro that if he tries for the head, very difficult. If he tries for the bottom elbow, almost impossible. The only thing he's really got access to is the front hand. And when he tries accessing that, I just use my knee to go over the top and finish it. Alternatively, I can take my foot and go across the body and lock up here into the favor of people like Gary Tonin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09068943544761422,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6808.77,
+      "end": 6837.2,
+      "text": "Gordon Ryan, and recently Craig Jones. This is an inside-outside ashi. One foot goes outside, one foot goes inside. From here, very, very tight, and it has the virtues of both inside position, this is an inside senkaku foot, and outside position. This is a 50-50 foot, and that makes for very strong finishes. If you're worried about your opponent counter-attacking you, he goes for my heel, just bring it through, and you're right back inside senkaku.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13231534361839295,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6837.2,
+      "end": 6863.84,
+      "text": "also very strong finishes so once again we start off in a pretty scary situation let's be honest he's got a very high quality form of kimura he's trapped my arm he's got excellent control of my head and i'm in pretty deep trouble okay if he puts the hand behind my back it's it's going to be half me to recover okay from here i want to make sure that i put weight onto the foot",
+      "source": "SPEECH",
+      "asr_logprob": -0.06795058286813803,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6863.84,
+      "end": 6888.94,
+      "text": "so that I can move my arm. Right now, the weight's on the knee. I can't move it. So I need to bring the weight back. Arm goes under. Hip post. I push. I use my legs to bring my head out. I bring the legs up, and I attack a kind of fake duty guitar. Like I said, it's fake, fake. If he's not very good, I might be able to finish this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09909539536425942,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6888.94,
+      "end": 6916.96,
+      "text": "but at world championship level this is unlikely to succeed because i don't have a torso leg my leg is short here okay it's just not much control it's a weak form of control where he can easily post the legs by ankle problems but that's going to leave me what i really wanted all along the legs okay from here my foot comes through and threads in you have kind of a quasi 50 50 situation here i want to transfer the foot across my chest and lock up",
+      "source": "SPEECH",
+      "asr_logprob": -0.052878289159975556,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6916.96,
+      "end": 6948.08,
+      "text": "If I feel my opponent stays in this position, no reason why I can't just finish it right here with either conventional grips or reverse figure four for stronger grips. If my opponent has skills, he's going to back step. I cannot stay here with my belly facing up. This exposes my hands, my head, and my elbow. So when he back steps, my knee tracks him and we come up onto our shoulder. So we're on our inside shoulder like so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05891262599248059,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6948.14,
+      "end": 6978.26,
+      "text": "Now I've locked double shoelaces both my shoelaces on my training partner set When he tries to come forward and get to my elbow my hands my head very very difficult Okay, it's a great breaking position If you still feel he can access your hand is causing problems You might look the arm out go back to your grip and then place the foot in just like so now you have a barrier your knee Between your hands. So when he goes to hand fight now, it's done",
+      "source": "SPEECH",
+      "asr_logprob": -0.19343750238418578,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 6978.26,
+      "end": 7007.5,
+      "text": "If you're worried about him counter-attacking your right foot, slip it through, and from situations like this, we're right back in inside Kinkaku. And from here, you can go through and get very strong finishes. So there's our philosophy of counter-attacking. Our philosophy can be stated very, very briefly. If we're in top position, and we find an opportunity to use our mobility, because our head is free, to go around and counter-attack with a quarter.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12454928257144414,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 7007.5,
+      "end": 7033.15,
+      "text": "Jujigitami. Don't be satisfied with the basic Jiu Jitsu 101 method of attacking out a Kori Juju. That will work up to a certain level, but not beyond that. It's a relatively easy submission to escape from. Go the extra distance. Lock up a full Jujigitami three-quarter style, or even better, an ankle Senkaku. These things are very difficult to get out of. Significantly more so than a...",
+      "source": "SPEECH",
+      "asr_logprob": -0.17812500715255739,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 7033.15,
+      "end": 7062.14,
+      "text": "jujitsu 101 quarter juji and your finishing percentages will go up accordingly if you're working from bottom position on the other hand use the quarter juji after you've enacted the various defensive strategies we've looked at in this video already to go into this basic form of jujigitame get a pull away reaction on the part of your opponent if your opponent is so naive that he can't get out of a quarter jujigitame well then he probably wouldn't have been capable of putting you in a kimura in the first place so",
+      "source": "SPEECH",
+      "asr_logprob": -0.08147321741229721,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 7062.14,
+      "end": 7083.7,
+      "text": "uh realistically if he's good enough to put you in a kimura then he's certainly good enough to pull out of the quarter juji in these cases use the quarter juji as an initial threat to get a pullback reaction that leaves you the real target which is his legs and then go into the legs using the method specified and you get a very very high submission counter rate against kimura",
+      "source": "SPEECH",
+      "asr_logprob": -0.08237304985523224,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

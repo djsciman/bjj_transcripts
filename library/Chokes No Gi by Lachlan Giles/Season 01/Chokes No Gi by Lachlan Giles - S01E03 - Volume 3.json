@@ -1,0 +1,896 @@
+{
+  "video_file": "Chokes No Gi by Lachlan Giles - S01E03 - Volume 3.mp4",
+  "chapters": [
+    {
+      "title": "Options from inverted NS",
+      "start": 0.0,
+      "end": 93.0
+    },
+    {
+      "title": "Diving entry",
+      "start": 93.0,
+      "end": 286.0
+    },
+    {
+      "title": "Overview of entries",
+      "start": 286.0,
+      "end": 371.0
+    },
+    {
+      "title": "Anaconda choke",
+      "start": 371.0,
+      "end": 824.0
+    },
+    {
+      "title": "Troubleshooting the finish",
+      "start": 824.0,
+      "end": 1012.0
+    },
+    {
+      "title": "Adapting based on your body dimensions",
+      "start": 1012.0,
+      "end": 1120.0
+    },
+    {
+      "title": "Dealing with when they intercept your hands",
+      "start": 1120.0,
+      "end": 1395.0
+    },
+    {
+      "title": "Countering the roll on top (arm in guillotine)",
+      "start": 1395.0,
+      "end": 1612.0
+    },
+    {
+      "title": "Countering the roll on top with a bridge",
+      "start": 1612.0,
+      "end": 1711.0
+    },
+    {
+      "title": "Difficulty trapping the arm > Mounted guillotine",
+      "start": 1711.0,
+      "end": 1880.0
+    },
+    {
+      "title": "Linking the techniques",
+      "start": 1880.0,
+      "end": 1972.0
+    },
+    {
+      "title": "NS Attacks Overview and entries",
+      "start": 1972.0,
+      "end": 2040.0
+    },
+    {
+      "title": "Darce choke when you can get under the elbow",
+      "start": 2040.0,
+      "end": 2541.0
+    },
+    {
+      "title": "Ensuring the Darce is not a crank",
+      "start": 2541.0,
+      "end": 2618.0
+    },
+    {
+      "title": "North south choke when they free the arm early",
+      "start": 2618.0,
+      "end": 2803.0
+    },
+    {
+      "title": "North south choke when they free from the Darce",
+      "start": 2803.0,
+      "end": 2902.0
+    },
+    {
+      "title": "NS choke",
+      "start": 2902.0,
+      "end": 3128.0
+    },
+    {
+      "title": "Guillotine when they roll",
+      "start": 3128.0,
+      "end": 3169.0
+    },
+    {
+      "title": "Dealing with frames NS choke",
+      "start": 3169.0,
+      "end": 3236.0
+    },
+    {
+      "title": "Common errors NS choke",
+      "start": 3236.0,
+      "end": 3318.0
+    },
+    {
+      "title": "Linking the techniques",
+      "start": 3318.0,
+      "end": 3372.247
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 4.27,
+      "end": 34.8,
+      "text": "Alright guys, so just a bit of an overview of the inverted north-south position. Tim's here. I want to have my head free like this. On the same side that his arm's trapped, I want my head next to that. What I don't want to do is end up here. This is very hard to maintain and easy for Tim to bridge or escape his head. Whenever we roll through, we're always aiming to have our head on the same side as the arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08455882046152563,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 34.8,
+      "end": 64.21,
+      "text": "My main things that I'm wanting to get, obviously the anaconda. So if you get a chance to catch the arm and lock up the anaconda, this is our main finish we want from here. But we're also going to have options to go back to the mountain guillotine from here. And potentially we can start coming up and looking to go through for the dash choke if we find that they're defending quite well. Tim's generally wanting to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.11984536082474227,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 64.37,
+      "end": 91.06,
+      "text": "to try to roll out of this position to try to get on top like this or even just to force it back to like a front headlock position. So he starts to roll and we end up just back to here and he wants to maybe try to defend from there. So it's generally in my favor if I can stop Tim rolling. So one of the important concepts from here is really to, once you're here, try to keep them from being able to roll on top.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09154040464247117,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 95.31,
+      "end": 121.17,
+      "text": "One of the setups I used to get towards the front headlock guillotine position is that I often will dive for it, especially if someone's playing more of an open guard like a De La Riva or so. You can't even go for it while they're holding on to your leg, as long as they're not blocking you. So if they've got a foot in front of you, that's going to stop me from jumping over. But if I can start to threaten a little bit...",
+      "source": "SPEECH",
+      "asr_logprob": -0.12672776714540446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 121.17,
+      "end": 150.7,
+      "text": "I usually like to just start pushing this leg across. So I make it look like I'm trying to smash the legs. And then as he starts to resist that, I'm coming forward and catching. And I want to reach over the top of the arm and pull this tight against my chest as I'm rolling. At the same time I'm gripping the chin. So the aim is when I land, when Tim tries to get on top, it's going to be difficult for him to bridge out of that. These grips are holding me in place.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09402412326450933,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 154.13,
+      "end": 200.18,
+      "text": "We'll be here, I've got to push the leg across, and that's just going to give you, if the head's off the mat, this is a good time to go for it. You don't go for it if the head's flat. Okay, so he's down here, that's different. But when he's sitting up, which I usually will, we're coming over with this, and this hand just reaching over as well, trying to get his bicep, his bicep here, attached to my chest. Caught that, and we're tight through here. I'm in the inverted north-south position, ready to start setting up my finish. We need a few angles of that.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10135554961416106,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 200.18,
+      "end": 310.85,
+      "text": "um you can do around maybe face my face as well do you need any different reactions for me or that's fine uh we're gonna end up because we'll end up close yep so just a quick review of some other entries we can use to get to the inverted north south position obviously check these particular position sections on the the dvd to get more detail on this but we can go from front headlock where we we end up rolling underneath like this checking the outside arm or we can end up",
+      "source": "SPEECH",
+      "asr_logprob": -0.13745359264978088,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 310.85,
+      "end": 342.58,
+      "text": "coming to here, stepping through and bridging through to here. We can go from on top of half guard, so with Tim's on his back, and we're here. Whether he goes for the underhook or whether I dive for it, when I catch the guillotine, I can be looking to free my legs and end up in the inverted north-south from here. I can go from guard. Whenever...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1295646120992939,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 342.58,
+      "end": 380.93,
+      "text": "Whenever Tim tries to roll away from the guillotine like this, if I miss catching it back, we can end up rolling through towards the inverted north-south here. Or maybe he's defending well from me finishing the guillotine. Maybe his hands are holding my hands, and I want to bring him over the top from here to end up here as well. All right, we're going to go over finishing the anaconda and some details.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09276315789473684,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 380.93,
+      "end": 409.2,
+      "text": "specific details on that. First, almost any time I want to change my hands, I will almost always use my leg to block his arm here. Okay, so Tim's going to be fighting my hands and he's going to be trying to remove my grip. So right now I've started actually just with the chin strap and the arm. And my aim right now is actually like I'm pulling this arm to stop Tim from being able to roll. Okay, so this stops him turning away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0978496257621463,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 409.46,
+      "end": 439.33,
+      "text": "And the chin strap is what stops Tim from turning on top. So you can see both my elbows are actually pulled quite tight here like this. If I'm really loose with these grips, he's going to roll on top and I lose the whole position altogether. So I need to actually just be keeping him in place for now. And my aim is to connect my hands. But if Tim's fighting my hands here like this, maybe use this hand as well for this scenario. Yeah, he's fighting my hands, trying to get rid of my arms. If you let go and try to connect, you're actually just going to lose the whole...",
+      "source": "SPEECH",
+      "asr_logprob": -0.03547932274807665,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 439.33,
+      "end": 469.12,
+      "text": "He's got a pretty good chance at removing my arms, so I need to use my leg to start taking his arms out of the grip fight game. Alright, so Tim's trying to connect here and trying to deal with my arms. My outside leg's going to come up and it's going to catch above the, sorry, below the line of the elbow here. And you see he's holding my grip here, but when I get this, I can bring my legs across and that's going to actually take his hand out of the",
+      "source": "SPEECH",
+      "asr_logprob": -0.11860795664516362,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 469.12,
+      "end": 498.1,
+      "text": "Again, he can't use this hand to grip fight now. He can still use this one, but now it's two hands against one, I can actually start to fight that and adjust my grip. So almost any time that I need to make a grip exchange, I want to control this arm with my legs if I can. So again, we're here. Often to get this leg in, I have to swing quite wide. I often have to swing all the way this way, bring my knee towards my...",
+      "source": "SPEECH",
+      "asr_logprob": -0.08151533363281556,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 498.1,
+      "end": 527.42,
+      "text": "uh my chest and then cut across with it like that okay i was pointing at my leg then but i would always keep my hands attached during this process so here we catch and then i can start changing my my grip all right the safest grip exchange is going to be this so first of all we're starting obviously from a bad position not a bad position but i don't even have my hands locked together yet we're going across i'm gonna try to catch",
+      "source": "SPEECH",
+      "asr_logprob": -0.0767663034569958,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 527.42,
+      "end": 556.67,
+      "text": "and then i'm going to try and use my elbow to keep his arm there okay he knows now that i want to be trapping that arm with my leg so he if i just change to here and he opens that arm again he might make it really hard for me to catch the this arm he might put it like here so it's hard to catch the arm with the leg again now it's really difficult to do that okay so when we had the arm control and i catch it i want to change my grips so this one's palm up and my",
+      "source": "SPEECH",
+      "asr_logprob": -0.05262974470055529,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 556.67,
+      "end": 587.44,
+      "text": "my outside arm, the one that's not the choking arm, or my forearm locked tight to my body with my elbow here. So open your arm out now, Tim. This gives me a bit of time, yeah? So now if I want, I can readjust and really make sure my left leg's caught nice and tight. Now you'll see I've adjusted my hands a bit from being at the chin. When I connect them, I just pull it through a little bit, okay? This is gonna help me with the finish. Right now, my forearm's right across Tim's neck.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06300812886982429,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 587.44,
+      "end": 617.1,
+      "text": "You can actually go too far with that too. What I want is my hand poking free, and then because my forearm is across the neck, my outside arm, I keep my hands really close, is going to reach through, grip onto my bicep, and then come back and grip onto the outside of the ribs. If it's floating here, he can start to fight that and peel my hand off. So as soon as I can, I want to reach it to here. Very hard for Tim to remove that hand. I've got a handle on the side of his ribs.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06304881050566996,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 617.1,
+      "end": 648.14,
+      "text": "And this is going to choke. So again, we're here, swinging the leg nice and wide if you have to, catching the elbow, pulling across, and then connecting your hands here like this. Elbow is going to go tight, preferably with this grip. It can be with an S-grip as well. Elbow nice and tight like that. Leg again in, and you can make any adjustment you need so that you can reach through grip and start to finish.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09872159361839294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 648.14,
+      "end": 854.24,
+      "text": "from there. All right, we're going to go through troubleshooting the finish on this, making sure we're able to finish the choke. So sometimes you might feel like you're even getting your hands connected, but then you're not actually finishing the choke how you want. So let's go through some reasons why that could be. So I've managed to, let's say I've got the arm across and I've locked up to here and then I'm going to finish. First of all, we want to make sure our hands are actually",
+      "source": "SPEECH",
+      "asr_logprob": -0.07861328331221427,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 854.24,
+      "end": 883.86,
+      "text": "going to connect, okay? So if my hand's too shallow, if I've got it where the chin strap was, and I try and reach to that, you're probably going to miss your hand, okay? And he's going to peel that off very easily. So when we've trapped the arm, we want to connect our hands and move through a little bit so that our forearm is now in front of the neck here like this, okay? And then I can lock this off nice and good. Now you'll see, I want, see how Tim's head's sort of like sitting on my...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07693750238418579,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 883.86,
+      "end": 909.92,
+      "text": "my chest here a little bit. This means when I row back with my elbow, it's going to pull straight into his neck and be a choke. I've seen this often where I think people let the head go down towards the ground like this and they look up here. Okay, this is going to crank Tim's neck. So if you come, if we look at this angle, maybe we move this way a bit Tim, but now when I pull in,",
+      "source": "SPEECH",
+      "asr_logprob": -0.11531575621726613,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 909.92,
+      "end": 940.86,
+      "text": "It's really going to twist his head sideways. My forearm's not on the front of his neck anymore. So when I've let his head drop down like that. When this is the case, and you're more on the side of the neck, I want to turn Tim away. It's kind of hard for me to turn him away, right? Watch this. We go back, we get our leg over the top, and that's going to roll his neck into the choke. So if you find that you're a bit on the side, use your leg and try to roll them into it. Now my forearm's back in front of his...",
+      "source": "SPEECH",
+      "asr_logprob": -0.05078124855436496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 940.86,
+      "end": 970.67,
+      "text": "neck i can get his head back in the front of my chest and we're back to doing a choke conversely sometimes people end up going too far so i only want to reach so far as that my um my hand is available if i go too far and it's like here i'll actually be my the power i'm trying to choke with which is my forearm is no longer connected it's more like my elbow in facing his middle of my elbow facing his neck",
+      "source": "SPEECH",
+      "asr_logprob": -0.051363030844863426,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 970.67,
+      "end": 997.23,
+      "text": "So when I lock that up in a row, I'm not taking away much of the space. So I can sit here and it's not going to really choke Tim. If that's the case, I would actually go back to locking my hands. Sometimes this happens because sometimes I'll even pull your arm through a little bit. I go back to locking my hands here and I would start to hip out and drop my elbow a little bit. It has to loosen a little bit to actually better.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0897671540870386,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 997.23,
+      "end": 1030.85,
+      "text": "move. So if I'm squeezing too tight, I have to adjust that. I have to loosen my hands a little. Adjust my elbow back down a little bit so it's close to my hips. And then I reach through again here and we should be back in, ready to actually finish the choke from there. Alright, so we're going to go through how to deal with or finish the choke if they've got, whether they've got wider or more narrow shoulders. Tim was telling me that I've already been showing you how to do this on really broad-shouldered people, but so.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11101310243529658,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1030.85,
+      "end": 1060.06,
+      "text": "Now, if they've got really narrow shoulders, so if Tim, let's just say, Tim's like really closed that space off here, his shoulders close to his head here, sometimes with your grip, you're gonna reach almost more towards the top of your shoulder, here like this, okay? So I go to my bicep here, I actually leave, if you can see there, there's a bit of space in that triangle, and it'll be a little easier for him to defend there, right? So if he's got narrow shoulders, I'm gonna be reaching a little more.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09973538402588136,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1060.06,
+      "end": 1088.78,
+      "text": "Or if you've got really long arms, you might be reaching a little more up towards the top of your shoulder here. Okay, so now you see the space is gone, and we can lock that off nice and tight. To simulate him having big shoulders, we'll have him flare his elbow out, right? So let's say his elbow's flare, and sometimes even if they don't have broad shoulders, but they've flared their elbow a little bit when you happen to go for this, it can be the same scenario. You go to lock off, and you're not even going to get your...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0817212276160717,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1088.78,
+      "end": 1116.98,
+      "text": "your bicep here okay sometimes you have to grip your forearm this is not as good okay so it's not as strong of a grip but sometimes you just have to do it if they've got that wide of a forearm you grip the top of your forearm but you have to be like all the way over the top and we can pull back from there okay so tim's still gonna feel this choking uh even though we're not quite on the bicep definitely preferable preferable to get this but this is our secondary option if we",
+      "source": "SPEECH",
+      "asr_logprob": -0.06199827954309796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1116.98,
+      "end": 1149.26,
+      "text": "weren't able to connect our hands. Alright, so sometimes you're going to go to lock your grip and you'll miss. So you go to lock the anaconda grip and you'll miss. It's going to make it much easier if you have trapped the arm, but even when you've got that, sometimes this will be the case where you've gone here and you go to connect it, but then he manages to flare his out, and you've missed the grip. Now, here, if this is the case,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1487958649976538,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1149.71,
+      "end": 1178.34,
+      "text": "I mean, a lot of danger here of him escaping, okay? Because if Tim, from this position, I've got no real good control of him. I need to go back to our control positions here. So if I cannot lock this off, I'm either going back to connecting my hands, but even probably a more high percentage thing here, because as I go to connect my hands, he's already going to be moving and trying to keep my hands from connecting. I'm more likely actually to just go back to pulling this elbow and going back to the chin.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05435363324279459,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1178.34,
+      "end": 1208.26,
+      "text": "straight from here. I want to stop him rolling on top. This is like a reset position that I can then start trying to track the arm again and reset back to getting a good grip. Ideal would be you go to catch it, you miss, but you keep your elbow there and you can slide your forearm back and connect your hands. But again, if he's defending that well, we have to go back to here. Another common thing, as Tim was just doing",
+      "source": "SPEECH",
+      "asr_logprob": -0.08808992088449244,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1208.26,
+      "end": 1236.42,
+      "text": "starting to do there he's defending the the choking hand here like this so this one's around the uh my hand that i wanted to choke with this is a very common theme throughout this this dvd series but now i want to start bringing my left hand through and thinking about the the dash choke okay so if i want to do the dash choke i'm going to try and keep his shoulder and his head really close together so there's so i've got good space to reach my hand through",
+      "source": "SPEECH",
+      "asr_logprob": -0.0864062536507845,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1236.42,
+      "end": 1266.35,
+      "text": "He's fought that hand, so I'm going to start coming through with my left hand. And I want to get pretty quickly, I want to get this deep enough that he can't peel that off. All right, now it's difficult to peel this left hand free. If it's stuck here in front of his neck, he's going to get that off. Okay, so I'm pulling tight with my right hand and getting my left hand all the way through. All right, now I want to keep that space narrow. So I want to get up on top. I want to put pressure on that shoulder. So see this gap here?",
+      "source": "SPEECH",
+      "asr_logprob": -0.06062030209634537,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1266.35,
+      "end": 1296.83,
+      "text": "will be narrow so i'm going to put my chest over the over the the back of the the tricep to pull down keep that space narrow so i can lock up my my darse on the far side so when we're here he's peeled this hand off i'm coming through like this as deep as i can there pulling tight now and then my chest as i bridge up it's going to come over the top of the elbow and sprawl back okay come around this side have a watch of my",
+      "source": "SPEECH",
+      "asr_logprob": -0.07751820156875167,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1296.83,
+      "end": 1327.98,
+      "text": "my right arm i'm going to keep it behind the head because i can't let him extend his head to to get out so as i'm getting up my right hand's at the back of the head trying to arch your head back tim i blocked that okay because then i can start to come through to here if i get up like this he pulls his head back okay and then i'm chasing and i'm going to lose the position so while you while he's pulled on this arm it has to stay tight behind the head and it's rowing back",
+      "source": "SPEECH",
+      "asr_logprob": -0.04757254397762673,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1328.02,
+      "end": 1420.82,
+      "text": "So we can connect here into the dash choke. And then I'm pressuring a little bit more this way so he can't roll flat on his back. So one thing Tim's going to want to try to do from here is to roll on top. We covered this a bit earlier, but I'm really wanting to have pressure pulling the arm right across my chest. This is a nice big lever now to stop him turning away from me to get up. And I also want to stop him turning the other way as well. So that's how I try to stop him from...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06355042242202438,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1420.82,
+      "end": 1449.94,
+      "text": "Rolling on top. When you've got the anaconda grip, it's the same thing. I don't want him to roll on top. So when I've got this actually locked in, if I feel him going there, I'm going to be pulling back a little bit with my hands in this direction. And if he tries to roll the other way to get on top, I'm pulling back with my elbow here like this. Obviously, I'm trying to finish the choke as well, but I don't want to end up back in the north-south position here. It's actually hard to finish the anaconda from the front headlock position. It's hard to finish the anaconda from there.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05578858880388657,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1449.94,
+      "end": 1479.78,
+      "text": "Let's now assume Tim does manage to get up into the front headlock position. So I find this hard to finish and it is balanced well. So here, because he's up a bit, he can tend to flare his elbow out a bit more. Come up on your right hand, Tim. And put it out wide. Yeah. And this is, I find this really hard. Are you joking there? No. No, he's fine. He's not getting choked. Hard to roll him because I'm not controlling that elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08482142970232028,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1479.78,
+      "end": 1508.88,
+      "text": "Yeah, so if we looked at the roll we did before with the anaconda, like I wanted to take that arm out. Yeah, now he's got no base and I can roll. But when I've got my anaconda locked here and I try to roll, Tim, very difficult to do. So actually, usually as soon as they get back up to their knees, I switch straight to the arm and guillotine. I've got a pretty good position for that. So his hand's gone wide, he's got good base. Connect my hands here and then I'm looking to switch around, swing the leg over the top.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08197294564834282,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1508.88,
+      "end": 1619.41,
+      "text": "and finish from here. So we look at that as a sequence. I've got the anaconda. Tim rolls up. I wasn't able to stop him. I connect my hand, move to the side, and we sit in for the guillotine. If he rolls through again, we're back to our position where we can try and finish the anaconda. But really try not to let them roll on top of this. Sometimes you'll feel, like here I'm a little bit",
+      "source": "SPEECH",
+      "asr_logprob": -0.0980734236321403,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1620.4,
+      "end": 1652.0,
+      "text": "two side on, like I don't have good control of Tim's ability to bridge and sometimes he'll actually bridge up on his head and step over to this side. This is really, now I'm on like my bad side, guillotine, if that makes sense. So if we go back, when that's a possibility, I want to pull his head in nice and tight and make sure my elbows are tight to my, as tight as I can to my ribs. So I'm making this space narrow, but I'm actually wanting a lot of tension just on the side of his,",
+      "source": "SPEECH",
+      "asr_logprob": -0.09560707254243679,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1652.0,
+      "end": 1682.18,
+      "text": "neck here. So as Tim bridges up, here like this, once he gets on top, I'll be right underneath this elbow, which is his balance. This elbow has got his balance and because my elbow is locked to my ribs, I should be able to spin under, bridge back and get him back here. So Tim bridges up on top and I'm going to turn and I'm going to bridge him back myself. So this is often the case when",
+      "source": "SPEECH",
+      "asr_logprob": -0.1044714131412354,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1682.18,
+      "end": 1724.02,
+      "text": "When I'm a little bit too side on, like I want to say, I'm not really facing upwards like I wanted to before. I wanted to be here. I got caught here. Tim's able to bridge up on top. I'm going to curl in, bridge him back, and adjust my position a bit. And now I'm in a much better position to set up the choke. All right, so we're always trying to trap this arm, if we can, with our legs. But Tim might get really wise to that. And then he's going to put it...",
+      "source": "SPEECH",
+      "asr_logprob": -0.09303977174207198,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1724.02,
+      "end": 1752.91,
+      "text": "right on the outside of my ribs here like this so when i try and trap the arm now even if i'm really flexible with my leg there's just no way i'm going to disconnect this hand from from this side of my body around okay so that's a really good strategy for tim to use now though if you think about this he's not defending his neck with that arm okay so he has to make the the choice to defend that neck or not so all i do here i'm just going to roll through to our mounted guillotine",
+      "source": "SPEECH",
+      "asr_logprob": -0.042755682495507326,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1752.91,
+      "end": 1780.85,
+      "text": "I get my guillotine. So I get this hand. My hand's in position like I'm going to guillotine. So we come high and I'm already getting this squeeze. Guys, remember this is really important for the guillotine to get your grips tight first before you go for the guillotine. So you see here, I'm trying to get his head nice and high underneath my armpit. So just watch this. I pull his head in a little bit and then I've locked my elbow tight with my hands rolling in this direction. So imagine you're...",
+      "source": "SPEECH",
+      "asr_logprob": -0.04577737578675767,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1780.85,
+      "end": 1808.9,
+      "text": "this side of your thumb zone, that part of your forearm is already starting to dig into the neck. So, Tim might feel like he's choking a little here. It's not going to finish here. There's no way you're going to finish the guillotine here. Especially if he's fighting the grips a little bit. So, Tim, how much is that choking you? It's uncomfortable. Uncomfortable, but not choking, right? So, because his hand's wide, there's nothing blocking my hips here. And he's not able to use that arm to defend. So, what I'm going to do...",
+      "source": "SPEECH",
+      "asr_logprob": -0.10824188817548387,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1808.9,
+      "end": 1841.58,
+      "text": "I'm going to swing my hips up and I'll look my head away like this. I'm going to bring my hips up and I try and get nice and high with my hips. From here, I should be able to drop my hips in and finish the choke. If, let's say he's holding my grip, I go for that. He starts to choke and he might even start bringing that other hand in to defend. So now it's going to be hard to finish the guillotine, but look what he's giving me, the elbow. So I use my elbow to tighten. Now he can't get that arm in place when I roll back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06535127867747398,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1841.58,
+      "end": 1907.5,
+      "text": "I trapped that arm and went back through to our anaconda. So just putting this all together, we don't want to let our opponent roll. We don't want to let him get on top or bottom. And we're trying to progressively link our arms to eventually catch the anaconda. So anytime I can, I want to be using my leg here to trap the arm. And we're going to work through a series of progressive grip enhancements to...",
+      "source": "SPEECH",
+      "asr_logprob": -0.0818684898937742,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1907.5,
+      "end": 1937.36,
+      "text": "which are each tightening that anaconda grip but there's a few things that could potentially change the direction we go with our attack one is he's got this hand all the way on the outside and i just cannot trap it so there we're looking to go for the guillotine finish which may make them bring their hand back in and attack back to the anaconda if he's fighting this hand really well that choking hand he's actually got a good grip on it we're then aiming to come through nice and deep",
+      "source": "SPEECH",
+      "asr_logprob": -0.0518130897632185,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1937.36,
+      "end": 1971.15,
+      "text": "keeping that hand behind the head and come back through for the for the dash stroke yeah but and if he does manage to like with it with our guillotine or our um sorry with that uh anaconda if he does manage to get to his knees we're then going to be looking to switch back to the guillotine get through go for the finish did they roll we're going back to the anaconda again and they should be just caught in this loop where they can't get out but preferably keep them here don't let them",
+      "source": "SPEECH",
+      "asr_logprob": -0.08522727299820293,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1971.15,
+      "end": 2001.87,
+      "text": "uh bridge on top at all so we're gonna go through setting up the north south choke uh which can be the a good setup for the dars choke as well we'll see some different options for that um from from side control and heading towards front control um this can be a really good lead in towards our our guillotine anaconda dars choke sort of game as well okay so um my my aim here is really if",
+      "source": "SPEECH",
+      "asr_logprob": -0.09614701475948095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2001.87,
+      "end": 2032.94,
+      "text": "I'm either going for the north-south choke of his arms in like this and going for the finish there, or if I can get his arm out, I'm going to be walking around and trying to go for the last choke from there. What Tim's going to be trying to do from here is turn in. This is going to kill all of those attacks. If Tim can turn in to face me, he's going to get rid of all those attacks. So for this particular series, we're really wanting to keep Tim",
+      "source": "SPEECH",
+      "asr_logprob": -0.08863636214624751,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2032.94,
+      "end": 2066.32,
+      "text": "flat and facing his head away from us. That's going to start to set up a lot of our attacks from here. All right, so we're in side control and I'm going to be working to get underneath this arm. This is usually what we're trying to do almost regardless of the attack we're doing in side control. So we're going to assume we can actually get under the arm to set up our first attack, which is going to be the Das, which can lead into like a modified arm in north-south or back into our regular guillotine game as well.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08689805437795452,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2066.38,
+      "end": 2093.71,
+      "text": "So let's say Tim's blocking my hip with that arm like this. Let's go from this side for a bit for a second. Tim's blocking my hip. I want to get this elbow above the line of my hips. So it's hard here. He's pushing. It's really difficult to lift this hip. You'll see I've turned my hips sideways. So actually usually to get underneath that arm, I'm going to walk.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09799592083562976,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2093.71,
+      "end": 2122.06,
+      "text": "my hips back into Tim's legs and I'm walking backwards with my feet facing like this. Have a look at what happens when Tim's trying to block my hip as I do that. He's starting to straighten his arm. He's got very little tension there now. So if you're blocking my hip now, Tim, it's much easier for me here to reach under the elbow and lift. If I'm going here and he's blocking, very difficult to get rid of that. So I start turning his hips away and it lifts his elbow up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.0574972601444052,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2122.06,
+      "end": 2156.48,
+      "text": "and also means he has to straighten his arm to follow him. We're going to pick the arm up and as soon as you get the elbow, as soon as the hand's off that hip, we're going to shoot our hips through until my right hip goes past the line of the elbow. Not the left hip here because when I turn he's going to block again. I have to get my right hip past the elbow and then I'm going to pull Tim in nice and close. So this is going to, when I keep his shoulders close, try and get that elbow back. That's going to be stuck and I'm now going to track from here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11477481765562997,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2156.48,
+      "end": 2187.01,
+      "text": "If I let his shoulders shimmy away, he gets that elbow back. So I'm going to step close with this hip, leg forward, reach under the head and get like a cross-face underhook and pull the shoulders in. So when his shoulders are tight, cannot get that elbow back in front of my hip. So now I've tracked that arm, I can square back up here like this, keeping Tim locked in here. All right, from here, I'm going to reach over the top with my right arm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09304617103692647,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2187.01,
+      "end": 2217.68,
+      "text": "And my aim is going to be the same thing as I was just doing. So I was pulling in with my hands here. My right arm is going to go really deep. As far as you can. Like this. And it's pushing Tim back that way. So I'm really focusing at the moment actually on him not getting that left arm back in front of my hip. Because this is really important to be able to set up this task. From here, I can start to switch my base forward.",
+      "source": "SPEECH",
+      "asr_logprob": -0.06768329391399255,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2218.0,
+      "end": 2248.11,
+      "text": "And I'm going to try and step over his head, but you cannot lose the elbow as you do this. I'm going to step up like that. Try and free your elbow. See how the elbow is still stuck above my hip. So I'm leaning to my left here, and I'm stepping over. Now, I can drop my hips to the far side, and I'm going to drag my weight onto his tricep. So now I've got my weight sprawling back like this. Try and turn flat to the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.05238560191355646,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2248.11,
+      "end": 2278.14,
+      "text": "backwards this is keeping him stuck and because of the pressure see the gap between his shoulder and his neck he's very small right now so i got short arms but the das is very available okay my hands poking out i keep my weight centered through my chest on the arm connect right through to the elbow grip the back of the head and then remember it's a rowing action so i'm going to fall my weight drop my weight a little to the left",
+      "source": "SPEECH",
+      "asr_logprob": -0.06915350127351153,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2278.14,
+      "end": 2310.11,
+      "text": "and row up with my elbow so that that's going to finish the track. They'll often tell you that it puts a lot of pressure on their shoulder with this one as well because you're really dragging their arm right across. But guys, don't lose that elbow. Again, Tim's blocking the hip. We're going to walk back so that there's less tension and I can pull the elbow up. From here, we shoot underneath like this. Catch the head and pushing that elbow.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09498762169686875,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2310.11,
+      "end": 2342.5,
+      "text": "as far through as I can. Let's have a look from the other side. This hand is reaching as far through as I can right now. I still want to be stepped up on my right leg to stop his elbow from freeing. I'm keeping the elbow trapped, stepping quite far to here, and then I'm dragging my hips over, keeping pressure on that elbow, trying to turn him. See here, my weight's on this side. Tim can't roll flat to his back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07632506273540796,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2342.5,
+      "end": 2380.03,
+      "text": "And it's going to get worse when I start to sprawl my weight back over that shoulder. He's really turning in. That's probably to lose the shoulder pressure a bit, but it's actually dragging him there anyway. My hand's free. Gas choke. Finish. When you're here, you've got your arms through. Yes, I got the arm trapped above my hip. I don't want Tim to be able to follow me as I... I'm trying to pressure and walk around, but he could just follow me with his hips as I go, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.11374470307412794,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2380.03,
+      "end": 2560.38,
+      "text": "So I have to change my left hand to block his hips. So my left hand has now blocked him from following me. I should be able to make an angle now relative to Tim when I step over. So don't leave your hand on the far side. When you land here and connect the DAS, sometimes your hand will actually be too deep. So you see my forearm is actually really almost on the side or the back of Tim's neck. So you'll see me...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07445549287579277,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2560.38,
+      "end": 2590.13,
+      "text": "I often do a little adjustment from here, because if I squeeze here, probably going to hurt his neck and he might tap, but I don't think that's going to be choking him. So I want to actually, my grip loosens a little bit just so that I can move my elbow. And I'm trying to pull my elbow so that my forearm lands flush against his neck. So watch this. I turn and I've brought it through, okay? So see there? My hand's gone from here to here. I've dropped my elbow back. Now the forearm's in front of the neck. So again, right there.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10311307399782516,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2590.22,
+      "end": 2628.72,
+      "text": "I've turned my hips and I've adjusted that. Now Tim will feel that choke immediately. Let's just have a look at that from the other side. Here it's too deep. It seems like my arm's almost in contact with his neck here. When I fall, I'm pulling my elbow through a bit. So now my elbow's come through a bit higher and it's now my forearm on his neck when I choke and finish. So I managed to get underneath this arm. I've got this hand nice and deep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10235091825144006,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2628.72,
+      "end": 2659.57,
+      "text": "So as far through, again, as far through as I can with my elbow, inevitably you're going to sometimes lose this arm. Hopefully not right now, but as you start to come around. Now, first of all, make sure you're doing it properly, so that's difficult. So I actually want to be like stepping and rolling my hip over the top. I'm not walking like I'm going to north-south. Here it's really easy for him to swing his arm above his head and start to free the arm like that, okay? So that's going to be much more difficult if my motion...",
+      "source": "SPEECH",
+      "asr_logprob": -0.07739257818320766,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2659.57,
+      "end": 2689.73,
+      "text": "is more like, from here, if I step and roll my hips over, like that, as opposed to trying to walk around like that, much more space for him to get his arm free. But regardless, sometimes they're gonna free that arm. So we're here, like this, we block the hip, I'm gonna go over, and then Tim gets that arm above his head. Okay, here, immediately, I have to be thinking north-south trip, because he's actually given me an avenue just at his...",
+      "source": "SPEECH",
+      "asr_logprob": -0.14090909686955538,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2689.73,
+      "end": 2721.5,
+      "text": "to catch his head the arms above the head so we kind of ignore the fact that that's there so the first thing i have to do is make tim turn away if he can turn into me he's out of this position for good okay so roll into me a bit no way i get north south or any of the chokes now so my ribs are the thing that's going to turn him away they're going to catch his head and turn so we're here i've gone to step over tim's freeing that he almost has to turn away a little which gives me a good avenue to do that bring your arm a little higher yeah okay",
+      "source": "SPEECH",
+      "asr_logprob": -0.05901442164411912,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2721.5,
+      "end": 2753.62,
+      "text": "Immediately, my ribs drop to this side of Tim, and then I push the side of my ribs into Tim. So now try and turn to face me. Often this arm will still be stuck in there when you do this. It doesn't matter. Don't even worry about that arm. We're going to just be able to finish the choke from here anyway. So we connect our hands like so. The arm can be in. We connect our hands as our ribs are pushing sideways. Shoulders.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09670813106796117,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2753.62,
+      "end": 2823.12,
+      "text": "Nice and far forward. And I've got my elbow as deep as possible. Now, I don't want him pushing my head up, so I just put my head down to the mat. And I start sprawling my shoulders down and back, doing that regular north-south finish. And we get the submission. Sometimes you get the DAS choke, and everything's good in terms of your arms, but they've managed to get that arm above the head again, so I didn't trap that. Bring that arm high. Yeah, so we started to free that. And I'll lose the choke here, because I don't have the pressure.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10704290883532211,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2823.12,
+      "end": 2851.41,
+      "text": "to turn him into my forearm. So he's going to be going to his back. So this is another scenario that I look to drop my ribs on this side, catch his chin, and I'm starting to look for the north-south. Okay. Tim's sort of half committed to it in this particular scenario. So I might actually try and connect his arm back up and go back to the darth. Fully commit, Tim. Yeah, so now he's got his arm out. I've landed in the north-south. All right, I would've finished.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1381714925293095,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2907.22,
+      "end": 2935.82,
+      "text": "All right, so when we're trying to lift this elbow, often Tim will be like super defensive and like it's really hard to get that arm at all, okay? So if he's so tight to his body with that arm that I can't pull it up and start trying to get towards this side of the hip, first of all, make sure you're trying to do that as good as you can. But if it's really tight, you won't get it. But we're actually just gonna switch and just try and go straight for the north-south without having the arm trapped, okay?",
+      "source": "SPEECH",
+      "asr_logprob": -0.08337499809265136,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2935.89,
+      "end": 2964.22,
+      "text": "All we want to do then, because his arm's so tight, we want to pin that with our chest. So I just move my chest a little forward and I put pressure driving into that arm to stop him being able to move that arm. And from here, I just want to, again, I don't want this hand blocking my entry over the neck for the north-south. So I'm going to try and just pin this elbow of Tim to his ribs as well. If I can get my weight over the top of both arms, this is...",
+      "source": "SPEECH",
+      "asr_logprob": -0.06923491649072745,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2964.22,
+      "end": 2993.44,
+      "text": "this is really good okay so i'm really sprawled heavy on the the arms here difficult for tim to to really close this gap off because i'm because i'm holding this part of his arm blocked all right and of course this is where it's really important that i'm going to try and catch his head before he can turn in so i'm going to reach around and try and get my elbow deep like this try and lift the head up",
+      "source": "SPEECH",
+      "asr_logprob": -0.048177084740665226,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2993.44,
+      "end": 3023.58,
+      "text": "little bit with this just to make it a little harder for them to get through and I'm gonna try and get my my hip right next to his head okay so try and turn in now Tim my ribs now will drop down and turn his head away then we can go for a regular north-south chest okay so again Tim's hiding those arms really well we're gonna jam them okay jam yeah let's hold that nice and tight and I need to have a good avenue to be able to get this arm",
+      "source": "SPEECH",
+      "asr_logprob": -0.13721177358071782,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3023.58,
+      "end": 3054.02,
+      "text": "really deep, like this. If he's following me around, you can start changing this to block the hip. If they're not following you, you can be comfortable staying here. I often will have to drop this. Now, so have a look at me closing that gap between, I want to turn his head and take away this space. This arm's deep as I can. I'm going to put my hip there first. Hip and foot. And then I can drop my ribs a bit lower to actually turn.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11244159115252093,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3054.02,
+      "end": 3094.94,
+      "text": "So the first fit's just to, now it's hard for Tim to immediately turn to his side. Ribs drop in front, and then my ribs are now pushing him to the side, and a good chance at attacking the choke. If you're going for the north-south choke, or any of these attacks, and they do manage to turn in, so Tim's turned in towards me, don't keep going for the neck, okay? This isn't gonna work anymore, I have to reset. So go back to like a cross face, flatten him out, sometimes...",
+      "source": "SPEECH",
+      "asr_logprob": -0.14778645783662797,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3094.94,
+      "end": 3138.82,
+      "text": "Sometimes you'll even, from here with a good cross face and you've turned them away, you'll often even try and lift the hip up and get them really turned away. So now it's a bit harder for Tim to turn and from here you can start to sit up. Your arm in, drop your ribs and catch from here too. Sometimes you're going to finish the north-south and they manage to like...",
+      "source": "SPEECH",
+      "asr_logprob": -0.13174715180965987,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3138.82,
+      "end": 3166.16,
+      "text": "Bridge. Sometimes it's away. As I enter, you manage to bridge and turn this way. Bridge this arm over. You're really trying to get over you. Not with my head, because my head's going to stop you. When this happens, we're just going to try and follow up with our guillotine. Catch the head. We've got our arming guillotine. We're going to sit down, swing our leg over the top.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1673177070915699,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3173.84,
+      "end": 3202.83,
+      "text": "Tim doesn't believe me, but sometimes people will push your head up like this. And it's actually, because the motion I'm trying to use to finish the north-south is to sort of sag into it, it actually makes it really hard to finish the choke. It could be like this, or it could be the forearm underneath, or anything that's like that. Guys, you don't have to have your hands connected to finish the north-south, so let's move it this way. I'm going to try and move.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09706858301584699,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3202.83,
+      "end": 3228.96,
+      "text": "So if this is my right hand, the one that's choking, I'm going to try and move my head to the left. So I let go of my left hand. He can be pushing. I just want to block and put my head down, out to the side, and we can start finishing from there. So whether, you know, his forearm or his hands or whatever, like, it might be a little annoying. And sometimes you even actually have to pummel in to remove it like that. But now I can get my head down, okay? And it's, you can connect, as I said, you connect your hands with the arm in.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07544480188049539,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3228.96,
+      "end": 3264.82,
+      "text": "Although I'm out that's not the important bit because my my right hand that's going to be doing the choking so we can just say again and finish Most common error I think I see when people are first trying to get the north-south is that they go straight for the chin So they try to put like their their weight on the chin here like this so here I'm gonna I'm not actually gonna choke once you're Similar to just about every type of guillotine like if your setups bad trying to adjust after that is really difficult. I want my shoulder here",
+      "source": "SPEECH",
+      "asr_logprob": -0.13201122355257344,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3264.82,
+      "end": 3294.59,
+      "text": "and then it's going to slide back onto Tim's neck. My shoulder's above, like it's not choking at all when I'm reaching my right hand. He shouldn't even, ideally they actually don't even feel threatened. Obviously he knows it's coming, so he does, but he shouldn't even be thinking about a choke because I'm not even threatening the actual choking part of it yet. My shoulder's forward and it's going to slide across and down. That's what's going to finish the choke. That was just a one-arm one, right? If you go for the",
+      "source": "SPEECH",
+      "asr_logprob": -0.11521849714643587,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3294.59,
+      "end": 3328.99,
+      "text": "For the neck straight away, you often end up in the chin. So let's say Tim tucks his head a little bit and I try and catch the neck. Never going to finish this, okay? This is going to, like, maybe from stopping him breathing, from covering his mouth. But it's not actually going to be a proper choke. So we want to put our shoulder low, reach in as deep as we can with our elbow, turn the head, and then we're dropping down into that gap from there. Linking all these, our approach from here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1040572471478406,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3328.99,
+      "end": 3359.38,
+      "text": "What's going to decide whether we go for the DAS or the north-south choke is whether we can get the elbow up or not. So if the elbow is tight, we're looking to go for the north-south and finish. If we can manage to pick this elbow up, we can go for our DAS. If he escapes, then we look to get our ribs in front, turn the head and go for the north-south from there.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10443239773110467,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 3359.38,
+      "end": 3371.34,
+      "text": "Obviously, this can link in with our anaconda series if they manage to turn in a funky way where you end up with your grip not in the right spot. You've got the head and the arm, we can follow our series from there.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13589242960398012,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

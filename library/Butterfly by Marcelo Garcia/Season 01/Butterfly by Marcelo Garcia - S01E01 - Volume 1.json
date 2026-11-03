@@ -1,0 +1,926 @@
+{
+  "video_file": "Butterfly by Marcelo Garcia - S01E01 - Volume 1.mp4",
+  "chapters": [
+    {
+      "title": "INTRODUCTION",
+      "start": 0.0,
+      "end": 191.0
+    },
+    {
+      "title": "HAND & FOOT POSITION",
+      "start": 191.0,
+      "end": 467.0
+    },
+    {
+      "title": "MAINTAINING BUTTERFLY POSTURE",
+      "start": 467.0,
+      "end": 816.0
+    },
+    {
+      "title": "ELBOW POSITIONING",
+      "start": 816.0,
+      "end": 1055.0
+    },
+    {
+      "title": "BUTTERFLY SWEEP PROCESS",
+      "start": 1055.0,
+      "end": 1627.0
+    },
+    {
+      "title": "SHOOT & RESHOOT",
+      "start": 1627.0,
+      "end": 1897.0
+    },
+    {
+      "title": "FAR SIDE SWEEP TO COUNTER UNDERHOOK PASS",
+      "start": 1897.0,
+      "end": 2248.0
+    },
+    {
+      "title": "2-ON-1 SWEEP",
+      "start": 2248.0,
+      "end": 2580.0
+    },
+    {
+      "title": "KICK SPIN BACKTAKE",
+      "start": 2580.0,
+      "end": 2846.913
+    }
+  ],
+  "language": "en",
+  "segments": [
+    {
+      "start": 8.85,
+      "end": 33.22,
+      "text": "All right, so today we're gonna walk some butterfly guard. And the butterfly guard is good because you can do this with gear and no gear. But in no gear, it's something that really depends on the butterfly guard, I feel like, because you don't have a grip. You need to get a hold, you need to control the other person. And when I tell control the other person, I'm talking about also about the distance. It's really hard to cover the distance once you're on your back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1520151913723099,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 33.22,
+      "end": 61.79,
+      "text": "And if you stand up, you're not more on your guard. So a good way to be in the middle, if you stand up, you can be faster, but if you're on your back, you're gonna be just too stuck over that. So being in the middle, I feel like you can just be in a butterfly guard. And the butterfly guard will give a chance to force your opponent, your training partner to engage with you, to just get close to you. Because you're gonna be able to move forward in a butterfly guard. Once you get this position, you can get yourself close to the other person.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10767926356589147,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 61.79,
+      "end": 90.83,
+      "text": "But at the same time, the other person, he cannot just move away from you. He cannot just be run away from you. So it's a way that you can really force the person has to engage him because you're getting close to him. If he just move away, it's gonna look like he's just try avoiding, he just try run away from you. And then obviously nobody wants to look like that. So the butterfly guy, I also like, I trust that so much because I find the best way to use like all my energy, all my strength.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1363877166630858,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 90.83,
+      "end": 120.35,
+      "text": "all the potential that I can use against my opponent. What I'm trying to say, once I get double on the hook, doesn't matter how heavy the other person, I always feel you can take the person out of the ground. Different than another types of guard, they cannot move the person out of the ground, even if you get really close to them. But with the butterfly guard getting both hooks inside, we're gonna be able to see how powerful we can make those attacks. And attack to sweep.",
+      "source": "SPEECH",
+      "asr_logprob": -0.149330354872204,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 120.35,
+      "end": 149.33,
+      "text": "attack to submit, and also like feel very like defensive. If you feel like any time the person's ready, the butterfly guard also has to help you to protect, to defend yourself, and don't let the other person really take advantage to pass your guard, or even like jump in a guillotine on you. So you're gonna feel like you have something that you can attack, you can push the pace, you can move forward, but any time you can just kind of like",
+      "source": "SPEECH",
+      "asr_logprob": -0.20906250715255736,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 149.33,
+      "end": 178.0,
+      "text": "you put your both feet on someone's hip, he's gonna have a really hard time to get close to you. So you control the distance you attack and you control the distance to protect yourself too. I hope everybody really understand all the details and put a lot of the time because that's something that people still have a hard time to walk. Many times people stall in the back like that, but when things get very hard, they just fall on their back because they feel like they need to go through.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14077523307731518,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 178.0,
+      "end": 211.28,
+      "text": "type of like defense mode, but I feel like we can really put things together and really like work forward and make the person has to defend himself and not you has to defend yourself. So today we're gonna work like butterfly guard and we have Scott Kaplan work with us today. He's one of my instructors here at my gym in New York City. When you have a butterfly guard, I feel like you need to feel strong to be in a butterfly guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14004934430122376,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 211.28,
+      "end": 240.14,
+      "text": "But to feel strong to be in the backfire guard, you have to really cover all the steps. And everything matters because I see people try backfire guard, but sometimes they miss one step and they get a little bit frustrated and they realize like, oh, it's just too hard. But the reason why people sometimes get frustrated is because they don't go over their little steps. And just like anything in Jiu Jitsu, you have to be careful about all those little steps. You have to be...",
+      "source": "SPEECH",
+      "asr_logprob": -0.14159225963410876,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 240.14,
+      "end": 269.25,
+      "text": "careful about those details. You can't miss one thing. And just so we can start, I would like to have myself like in the butterfly guard, and I'm walking to get close to him. I'm not like a, just stay, Scott. I'm not like a start on my feet. I'm already went on the ground. I feel like after you walk along the ground, it's easy to go from your feet to the bottom. But right now, just so you can have a better understanding.",
+      "source": "SPEECH",
+      "asr_logprob": -0.18352004084384665,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 269.25,
+      "end": 298.4,
+      "text": "I'm gonna start on my butt, and I'm gonna get close to him. But I can't get close to him, giving my life strength, because this is my guard. The guard is to protect me, I feel like. The guard is to defend herself. But if you let the other person neutralize your guard, if you let the other person pin your legs down, if you let the other person just kinda like clamp your knees together, your guard is not gonna work for you. Your guard is not gonna be on your favor. So I have to make sure I have my guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.130462396193326,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 298.4,
+      "end": 326.22,
+      "text": "what's something that is gonna protect me, protect me too. I cannot just give my guard and then let the other person. Imagine if you're doing like a boxing. I'm not a stand-up guy, but imagine doing a boxing. And you wanna have your guard up. But if you let the other person hold your arms in front of you, how are you gonna protect yourself? I feel like the same thing. I wanna have my guard to protect myself, but I cannot let the other person neutralize and get a hold of my guard. And the only way that I feel I can...",
+      "source": "SPEECH",
+      "asr_logprob": -0.11693548321002914,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 326.22,
+      "end": 355.42,
+      "text": "use my guard to defend myself and at the same time protect my guard, keep my guard behind my hands. I need to keep my hands on front of my guard. My hand is almost like a keep measuring distance. But my guard is always here to sweep and to protect myself. So if I get close to him, I need to have my hands on front of my guard. If I'm hoping to get close, I cannot just do this.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08873981140230013,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 355.42,
+      "end": 382.67,
+      "text": "I do this first. I reach with my hand. I'm not reaching with my hand because that can end up getting like too exposed to any attack that comes from him. So I keep my hands out front and I'm reaching with my hands. And reaching with my hands means like I'm defending my legs, but at the same time like I'm controlling his hands. I'm controlling distance. I feel like a...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1707848845872768,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 382.77,
+      "end": 409.1,
+      "text": "how I gonna start, when I say how I gonna start, like maybe I feel like I wanna stop but I wanna push him away at the same time. Maybe I feel once I get too close to him, maybe he comes too close to me, I can push him. I feel like if I get close to him with my hands in front of him and I found a good grip, I can use those good grip. But first, I have to make sure like, doesn't matter how close I get to him, my hands go first and my legs stay behind.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12286324913685139,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 409.1,
+      "end": 438.67,
+      "text": "The reason why my legs sit behind in case like that, in case he comes too close, my foot is gonna be ready to defend myself. My foot is gonna be ready to use on my favor to reverse him. So one thing that I really hope everybody remember, every time we start play butterfly guard, keep your hands on front of your leg. If you have a long arm, it's even better if I was gonna be able to reach for the other person, but keep your feet back and your hands on front.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12580315337002834,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 438.67,
+      "end": 467.7,
+      "text": "Whenever you realize, like, I think I'm gonna do this. I believe I can do this. I think this is gonna be the right thing. Your legs go forward together on that direction. But first thing, I hope everybody just remember, keep your hands on front of your feet and not your feet in front of your hands. I was like, your hands first. Just keep your hands first. Just take that now. And my legs is ready to work as soon as I need.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13142017149689175,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 471.86,
+      "end": 499.81,
+      "text": "So next time, something that I see people really struggling with their posture. I don't think I have a good posture. I think I have a bad posture to walk, but as a body of fire guard, I need to find the best posture possible. And when I say the best posture, a posture that I can take the person's weight. I can take the person's pressure and imagine if he's like a 250 pounds, 300 pounds. Once he push, once he leans against me, I'll be able to hold that weight. And I feel like a...",
+      "source": "SPEECH",
+      "asr_logprob": -0.12658898658671622,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 499.81,
+      "end": 523.62,
+      "text": "I don't care if I'm far away from him. I can keep bad posture as long as he's not holding my legs. But once I get close to him that I know he can use his weight against me, I need to find the best posture. And as I said before, I need to keep my hands in front of my feet. My feet stay, I keep my feet back away. But once I get over here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08194444701075554,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 523.62,
+      "end": 552.42,
+      "text": "If the person is a very active fighter, if he's really trying to move forward, once he pushes me back, I need to keep a good posture. Can you push him back? Over here, oh, he's gonna fall back. And I don't know if you guys notice why I fall back, because I get myself flat. Once he's flat, I put a flat chest over here, and then he can easily push me back. So I have to make sure I find a good angle. And I feel like I'm gonna point my shoulders at him. Instead of keeping my chest open, I just point my shoulders at him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1438210184375445,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 552.42,
+      "end": 578.82,
+      "text": "I cannot fold it myself. I cannot fold the vehicle. He can any time jump over me. And he doesn't even have to be technical and have a good submission, but I don't want someone jump over me and soak it to my back and I have to protect myself. Maybe you still can escape out of that, but to have someone showing so much aggressive and moving forward, it's just...",
+      "source": "SPEECH",
+      "asr_logprob": -0.24962350618408388,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 578.82,
+      "end": 606.61,
+      "text": "pushes you back and I don't want to feel that way too. So once I get close to him, my hand is in front of me, but anytime his hand is escaping, he starts pushing me. Anytime I need to be able to, my posture kind of hold me down. My posture, I don't let the other person kind of like push me back. I need to stay here with him. So once he push me, if I stay flat, if I stay with my chest open,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1420661422234137,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 606.61,
+      "end": 636.38,
+      "text": "I fall back. So I kick my shoulder kind of right in front of him. And, can you try pushing as well? So over here, even if he start pushing, I don't think, I don't think like my posture is gonna break. And another thing that happens like that, once he push me flat, if my feet goes up, I'm going back. So that moment then the person kind of like, I try and push me back, my feet stay heavy. I cannot extend my legs because I'm not gonna have like a quick reaction.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17807112107503004,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 636.38,
+      "end": 665.76,
+      "text": "but I want to keep my feet really heavy on the ground. And the reason to have my feet heavy on the ground, because I don't want to like fall back and let the other person pin me back. So I hope everybody can see the angle. I have my hands in front of me, he start pushing me and just keep like this. I'm pausing this position, but you can't pause over there because if you pause over there, if I pause over here and then he stand up, he found like a higher angle.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13844313519495027,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 665.76,
+      "end": 695.68,
+      "text": "maybe I'm not gonna be able to keep a good posture with him, but if he continue to push, soon he's gonna find his ways. So even I feel this moment like I'm able to stop and control his energy, all his strength, I need to get over that because I don't want the other person to be able to feel how he can break my posture, feel how he can break my...",
+      "source": "SPEECH",
+      "asr_logprob": -0.18143382352941176,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 695.68,
+      "end": 724.48,
+      "text": "that doesn't let me fall back. So as soon as I get over here, and the other person are working this, and I don't fall back, but I need to keep working to get broken. Any moment the person goes through my hands and touches my body, my shoulder, my head, I need to be able to take that, don't fall back, but I don't wanna stay there and feel like, oh, I'm too vulnerable now because I can stay here.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12539063081145285,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 724.48,
+      "end": 751.07,
+      "text": "but then the other person's gonna figure out how to do something. So, let's get used to every time you keep your hands in front of you, but if the person get over and push, you find a good posture. But this posture also like I can come like a, when the person push your head. Don't push my head. If he push my head, if I like he push me back, I'm gonna just start falling back. So just keep my head like pointing forward. I'm not dropping my head, but I'm just kind of like, I don't keep my head forward because he can really start.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1805820549262389,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 751.07,
+      "end": 780.77,
+      "text": "start using this hand to push, and then go over my chest, and then I have to start walking to defend myself. So anytime the person pass through my hands to push my chest, it's almost like a punching, he's punching like with open hands, and then he try getting like a distracting or kind of like off from whatever I'm planning to do, it's gonna be bad. So I have to be able to kind of stay there, but as soon as I realize like I'm stopping his to push him back, I need to move forward.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15638586386390355,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 780.77,
+      "end": 809.57,
+      "text": "But it doesn't matter how strong the other person, if you find the right angle, the person's not gonna be able to unfold you, to make you open, to fall back. So this is one thing that as you're getting close to the other person, we want to be able to always have that posture perfect, that posture ready to kind of like avoid and to break you down. Because usually that's how things start going bad. When you miss one angle, you miss one.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11780630834031813,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 809.57,
+      "end": 840.4,
+      "text": "one position and the person takes over moving forward and then you kind of behind try catching up. So this time like we're working to keep a strong posture, but we sometimes we're not just gonna be open by push, push. We're not gonna be open, just kinda like unfolding, you know what I mean? Not gonna be open. This is bad, but at the same time, maybe I'm not unfolding, but the person can easily get a pony on me.",
+      "source": "SPEECH",
+      "asr_logprob": -0.18989158649833834,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 840.4,
+      "end": 870.35,
+      "text": "Busking easy, I got a dobo on the hook, you know what I mean? And then like, that would be useful to him to unfold and get a hold of me. And when I say get a hold, maybe he doesn't pass, but I don't move forward. Maybe he pinning down, he's not passing my guard, but I'm not reversing and I'm not getting out of that. So at the same time that I keep my feet back and my hands forward and myself in a strong posture, I need to remember to keep my elbows",
+      "source": "SPEECH",
+      "asr_logprob": -0.18286547090037394,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 870.35,
+      "end": 897.22,
+      "text": "touch him. When I say touch him, like every time he walk with his hands, my elbow has to be tucked, tucked most of the time and don't let him pull me and get on the hook. It's something that like everything we like to do, everything I'm preparing to do against him, I always have to remember to keep my elbow tucked. I can make a grip, I can reach for something.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11593031797600889,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 897.22,
+      "end": 923.54,
+      "text": "but I cannot leave myself open. I can open one time to do something, but I have to remember to close it up. I can reach and close it up. I cannot just be open most of the time. You're gonna have to reach, you're gonna have to open to do something, but this is gonna be like on your own time, on your opportunity that you saw and you're doing something.",
+      "source": "SPEECH",
+      "asr_logprob": -0.07136948178796207,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 923.54,
+      "end": 950.51,
+      "text": "but not when he's doing something and I'm open. He's doing something, he distracts me. He's tapping my leg and I open up. So most of the time, I'm getting close to him and I'm keeping my elbow tucked. I don't wanna never like I start reaching for something and then keep that open. So I'm keeping my elbow tucked most of the time. And remember, to have your elbow stuck, you feel like you don't have that much reach.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12936581130705627,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 950.51,
+      "end": 979.28,
+      "text": "But most of my reach is about here. Most of my reach is just to protect myself. I don't need to reach and open up too far. If his hand goes out, I don't need to go there and try to reach his hand. I'm staying here. If I don't have his hands, if he keep his hands away, if he put his hand up, I don't have to go there and try to reach his hand. If he put his hands up, I don't have his hands. I'm taking something else. I take it on the hook, I pull the head, I snap the guillotine, so I'll do something else.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08829811172519657,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 979.28,
+      "end": 1009.49,
+      "text": "So most of my reach, most of my control has to be something close. And based on that, and based on that, if I want to have all this control, if the person goes on my knees, I need to be able to just kind of like, if the person reaches over here, I need to be able to break this grip without having to open up too much. So I'll just keep everything tight over here. Every time he goes on my knee, I'm just walking over there. He goes on my foot.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12294033738699826,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1009.49,
+      "end": 1036.24,
+      "text": "knock everything out, everything around this position over here. At the same time that if you go in my head, the same thing. But I have to do all this without leaving myself to expose. So if I close the distance, I need to have my elbows protecting myself all the time. And I like to pass guard. I do guard, but also I like to pass guard. So I know how it's important to me pass.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09973958349890179,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1036.24,
+      "end": 1069.46,
+      "text": "get inside of the person's elbow. Get around the person's waist. So if you keep all this tight and close, you're gonna be safe. But obviously, I don't wanna just be over here because it's gonna be easy, tight. So I have to keep my elbows closed, but be able to maneuver without exposing too much. So this time, I'm closing the distance. I'm keeping myself safe. I have the right posture, but I need to move forward. I need to have something to do against him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10795454382896423,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1069.46,
+      "end": 1099.25,
+      "text": "I cannot just have myself just protecting myself. I have to attack and I have to make sure the person has to defend something. When I say has to defend something, every time I throw something on him, he's trying to figure this out. He's not figuring something out to do against me. He's figuring out how to defend himself, to protect himself. So I need to move forward so I can keep myself safe. So if I close the distance over here and I have the right posture, he pushes me back, I have everything kind of controlled.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12839673679807911,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1099.25,
+      "end": 1127.47,
+      "text": "I need to close the distance and have like a good underhobe. When I say good underhobe, I don't want to really clamp my elbow down. So I need to make sure like my hand goes deeper. And when I say deeper, like a higher and farther. Has to go higher and farther. I don't have a shoulder, I'm just keep my elbow up. I don't have a grip because this is not a gig, but I keep my elbow up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.19863861622196613,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1128.21,
+      "end": 1155.92,
+      "text": "But what is gonna make the move is strong is like, is my ability to don't let the other person be strong against me. So any moment, I have a good underhook, but if I let the other person beat my underhook, it's not gonna be good for me. So the only way that I can avoid to he beat my underhook, if he push me that way. So I have to avoid him to push me that way. And the strongest way that I realize is to push his elbow in. I don't wanna push his elbow back.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14518229501942795,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1155.92,
+      "end": 1184.88,
+      "text": "I cannot pull his elbow in because this is gonna give him a very good control, so I'm pushing his elbow in. Most of my energy is gonna be concentrated to keep his arm in. And the reason is to keep his arm in so he cannot be strong against me and he cannot defend the sweep, like this. Or even the sweep with the elbow, something like this. So I just don't want that. So I have a good on the hook, but obviously I'm pushing his elbow at the same time. I cannot hold this position.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11303926885655496,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1184.88,
+      "end": 1211.65,
+      "text": "This is a moment that like, once I clamp this down, I need to go with the sweep. It's just a timing, it's just like an opportunity. When you get over here, you have to go. This would be like a, about the underhook. Underhook and push, push the elbow in. Guys, I've been teaching this for so long. You have no idea how many times I see people holding their arm, pulling their arm, so you have to push.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12484975302448639,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1211.65,
+      "end": 1241.23,
+      "text": "I'm containing his arm, but I'm not just holding his arm, I'm keeping his arm in. And then obviously, now comes the rest. This is like my upper body control, I'm keeping this. But now, I'm closing the distance with my hook. I'm trying to get my butt the closest possible to my heels. And then once I connect the position, I have to go. If I have the right tools on the right time,",
+      "source": "SPEECH",
+      "asr_logprob": -0.0790707246253365,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1241.23,
+      "end": 1270.21,
+      "text": "everything like is gonna work well. So after I got out of this, I push the elbow in, I need to go and pull him out of the ground. We don't have a gear, all we have is just a control. So when I say we're in control, I found a good like a control down the hook and push and I can start to like move him out. So after I got out of this, I'm gonna start to pull him with me. When I say pull him with me, I'm scooping and pulling his weight out of the ground.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10642069590692761,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1270.21,
+      "end": 1294.16,
+      "text": "With his weight out of the ground, with the control of his weight, now I have to guide his weight. And guide his weight means, guys, I need to put his back on the floor. I need to guide his weight, not on top of me. I cannot pull his weight and drop. Look, I already feel like his shoulder on my face. I don't want to feel anything like that. I want to pull him on top of me and guide his back on the floor.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09137561179551423,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1294.51,
+      "end": 1323.18,
+      "text": "I'm not wrestling, but I see some really good wrestling making like a takedown like this, that they're turning, they're turning like their opponent back towards the floor in the middle of the air. And I feel there's some similarity on this sweep, because I'm closing the distance, I'm walking myself over there, I get my hip really close to my heels, I'm getting my hooks really close to him, and now all I have to do is start to lift.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14565284594450847,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1323.18,
+      "end": 1353.52,
+      "text": "but at the same time, I'm turning halfway. My back is not going on the floor. My back is not going like flat on the floor. My shoulder goes on the floor. My side goes on the floor. If my back goes on the floor, I feel all his weight on top of me, so I don't wanna feel his weight on top of me. I wanna feel the floor with my shoulder and work to get his back towards the floor. But at the same time,",
+      "source": "SPEECH",
+      "asr_logprob": -0.0721302584256276,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1353.52,
+      "end": 1390.38,
+      "text": "that I'm turning, I'm lifting. And I'm hoping to lift the highest that I need. Turn. So I'm doing all this, I'm lift, and turning. Look how much I care about, I don't want to go with my back on the floor. Listen, and get on top of it. Even if I land in a half guard, what matters for me is if I can hold the top position. After sleep, I just want to have like a",
+      "source": "SPEECH",
+      "asr_logprob": -0.17771464285224375,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1390.38,
+      "end": 1421.98,
+      "text": "a good control to hold the top position. Guys, sometimes you have everything connect. You have all the mechanics going well. But the person's heavy, the person's moving, his weight is kind of shift. And your knee is holding him up. Your leg is holding him up. But then halfway, your knee buckle. You let your knee buckle and all this collapse. All this kind of drops and falls.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17702206092722275,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1421.98,
+      "end": 1452.85,
+      "text": "before you finish the position. So you did all right, now the resistance is about keep your knee point out, your knee point out. If he falls, I can turn my knees. But until he falls, I need to keep my knee point up and out at the same time, never in. So just take a look at this, I'm lifting, I'm lifting, my knee cannot start going because I'm gonna land in a bad place. So my knee has to be on the outside.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11074029111746446,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1453.17,
+      "end": 1483.23,
+      "text": "I know it's a lot of information at once, that's why I'll really break this down, but in the middle of the motion, we have to start to organize and put all together. But my knee is the last thing that I have to make sure is stay on the outside. And depending on how tall is the other person, how resistant, how strong is his base, the other knee is gonna help too. So this one lift,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1136209235891052,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1483.23,
+      "end": 1513.28,
+      "text": "and the body one helps to support, helps to kind of like get out of the ground. And this is only go higher if I have the body one pose. So I lift one and I keep the other one pose. And when I say pose, it has to be pose but not far from me, cause this is gonna keep my leg extended and not helping to go up. So I'm keeping this leg like that, down. So once I keep this leg down, I'm keeping this leg closed.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13243689760565758,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1513.28,
+      "end": 1545.04,
+      "text": "and then start going up. Guys, don't get frustrated if you don't feel like a strong in a first try. I think my guard was made the last thing that I worked on Jiu-Jitsu. But I feel like more time you put on, like a stronger and coordinated you're gonna get. So, I'm gonna throw it together over here. I'm closing the distance. I'm keeping my heel. Start going up. He starts defending. And the bottom one starts going up. So,",
+      "source": "SPEECH",
+      "asr_logprob": -0.26901533721752885,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1545.3,
+      "end": 1574.3,
+      "text": "Take your time. Take your time and work on your balance. When I say your balance, pretty much you balance someone's on top of you. When I say balance, I don't want to pick him up and lose balance and let him fall on top of me. I want to pick him up and keep myself balanced to don't let him drop, to don't let him get away of you, to don't let him go on the wrong side.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09649268260344546,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1574.3,
+      "end": 1603.41,
+      "text": "So just like any ability that people have to balance things, we have to practice. And I feel like it's tricky, obviously, but that's why it makes Jiu Jitsu so fun. We have to balance someone that is moving. We have to balance someone that is alive in front of you. So we're not just balance like a plate on top of the other. So balance something that is gonna be moving. So believe and take your time to work like a...",
+      "source": "SPEECH",
+      "asr_logprob": -0.12284757417379594,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1603.98,
+      "end": 1637.22,
+      "text": "Your technique to be able to balance the other person, even if you feel a little bit hard. And then obviously, you don't have to balance someone too heavy. First, you start to practice your way up like that. And I hope like with time, you start to feel more confident and that gives you more confidence to work more time on that. Because from this, we're gonna have a lot of directions to take the person. So this time, imagine like you know how it works the butterfly guy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13400298186710902,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1637.22,
+      "end": 1666.93,
+      "text": "You have experience, you have drill, you have been there before. But the more time you stay there, the stronger you should get, the more precise you should get. But at the same time, the more time all the people is there, the better their reflex is going to get. The quicker they're going to be able to understand what you're trying to do. You try to close the distance. So all the other person needs is to break one of your...",
+      "source": "SPEECH",
+      "asr_logprob": -0.140222288898586,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1666.93,
+      "end": 1697.01,
+      "text": "of your control, one of those mechanics. So if the person's just gonna sink his weight back when you close the distance, you feel like you're not close enough, you can't finish the position. But he's think about this first, and he put his weight back. But you have to be able to think about like a quick two. If every time I'm closing the distance with him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.145990215152143,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1697.01,
+      "end": 1722.21,
+      "text": "and I'm about to go sweep, and then he keep his way back. I go, and he keep his way back, and I'm backing away, and I feel like, oh, I don't wanna be exposed. Something fell, and I'm right in the middle right now, and I keep myself away. I can move back, but that resetting also gives him confidence that he is like, okay, I shut him down once.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13875678797131,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1722.21,
+      "end": 1749.6,
+      "text": "I know it's coming. I know it's coming. Once he close the distance, he's gonna try. I'm gonna keep my weight back. I'm gonna keep my body like far from him. So it feels like if I just keep going on the same move, on the same time, the person already figured that out. So I have to do something when he feels like he's confident and then change the position, connect quicker, change the timing. Even the move is the same.",
+      "source": "SPEECH",
+      "asr_logprob": -0.09015012196466035,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1749.6,
+      "end": 1779.22,
+      "text": "but I don't take too much time to put it all together. I'm just compress everything and just do it again. Once he feels like, okay, I'm defending the move and I'm reshooting. It's just like a wrestling where he do one take down and then the person kind of sprawl and then he take another shot, but we don't have to set up and just reshooting for the same position. I feel like that's what we walk over here. I'm close the distance. I assume that I'm going. I'm not scooping back. I'm scooping forward and I'm really...",
+      "source": "SPEECH",
+      "asr_logprob": -0.1457122093023256,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1779.47,
+      "end": 1810.9,
+      "text": "Reconnecting. Maybe not everybody can see how strong you can do this, but the reality is the person stopped it once. Sometimes he feels like, okay, I stopped once, but maybe he didn't realize he needs to stop twice. Maybe he didn't realize it's gonna keep coming, and that's my goal. I don't wanna take too long to reset everything because the person already sees and his nose is gonna come again.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13203124983443154,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1810.9,
+      "end": 1839.6,
+      "text": "So once he feels like he's stuck, I'm just resetting. When I say resetting, like the quickest possible. Resetting without have to go back and come back. I'm just gonna reshoot in the position from there, from the middle. And I'm closing the distance. I'm about to go. I know his weight is not with me, so I don't have to go back and then sit up and then do it again.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13972039881505463,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1839.6,
+      "end": 1869.25,
+      "text": "As soon as I go and I realize his weight is not with me, I'm not even falling back. From here, I'm just scooping. He's scooping and getting under again. And the getting under again is just so he doesn't have the time to stop me twice. Just so he don't have the time to see that coming. And if you spend a lot of time doing butterfly guard, that's what you want to be able to do later.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08231314187197342,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1869.25,
+      "end": 1908.4,
+      "text": "The more butterfly guard you do, the more sweet attempt you have, the more you're gonna have to be able to reconnect, take another shot, reshoot in the position before the other person has a chance to defend. I'm just trying to do a little bit more live so everybody has just a perfect sense of speed. We close the distance, we're able to reshoot in the position if something goes wrong, but...",
+      "source": "SPEECH",
+      "asr_logprob": -0.17018821175125512,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1908.4,
+      "end": 1938.02,
+      "text": "Sometimes things doesn't really go wrong in the mirror. Sometimes things can take another direction, a different direction. It's a different direction from what you've been playing. And that could start right from the beginning. So I did everything right and close the distance. I'm engaged properly, but instead of me taking his back that way, he take me back toward the other way. And my posture,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1757812565419732,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1938.02,
+      "end": 1966.51,
+      "text": "My posture is right, I feel strong. But the guy feels stronger than me. The guy feels like I know what to do, I know where to go. And he just quickly changed my angle. So it's not because something went kind of slightly wrong that I have to complete, kind of like give up or just bail out. I just need to realize this as soon as possible. I need to recognize.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11056985083748312,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1966.51,
+      "end": 1999.02,
+      "text": "the scenario when he starts to go kind of like off of track. So, I'm closing this, he start going over there, I'm trying to stop to don't go, I don't wanna go that easy, but he starts to really feel, come back. That time guys, when I realize I'm really going, I went before him. He wants to take me to the ground. When I realize I cannot take him to the ground, I'm going to the ground before him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.23314951593969382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 1999.02,
+      "end": 2027.47,
+      "text": "And this gives you a little bit of the ability to change the position. I kind of like, I speed it up. I accelerated his move. I got myself a little bit ahead of his move. So when I'm looking forward to go this way, he pushed me all the way, I'm dropping, and before he close into me, I start framing. This arm maybe is already stuck, maybe still stuck, but this one will give me some time.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15271381924026892,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2027.47,
+      "end": 2056.9,
+      "text": "some time to become, not time, but like just a room, any space to walk. But as soon as I have a chance, I'm repulming this hand. I'm sucking this hand out. And then with both hands, I'm hoping I can sit up back. I can get a little bit of sit up. Even if I don't have the sit up, but if I get the underhook and pummel, I'll work my way to get myself up again. I don't know if you guys noticed, I have the same butterfly guard sweep set up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.12164256050566996,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2056.9,
+      "end": 2089.28,
+      "text": "but towards the opposite side. And it doesn't matter. If that's the side that I have to go, I will still gonna be pushing his elbow in and start to pick him out of the ground again. But guys, just take time. When I say take time, like something that you like to do, something that you open to practice. You start to realize what the other person wants to do most of the time. And what he wants to do is like put my back on the mat before I put his back on the mat.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10135135068012788,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2089.28,
+      "end": 2118.8,
+      "text": "Once he starts to get my back towards the mat, I just get myself like there first. When I realize I cannot do to him what I want to do, and he's doing to me what he feels like it'd be better for him, I'm just taking a little step forward and I get there first. Even, I know that's his move, but I'm gonna use that room just to get myself away from that. Just to kind of space myself out of that tough position, because laying over here is,",
+      "source": "SPEECH",
+      "asr_logprob": -0.1449328312806994,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2118.8,
+      "end": 2147.84,
+      "text": "and have him pin me down over here. It's gonna be really hard if I have to work for him. But if I do this quick, and I recognize quick, I'm not going to, and then get this on frame. If I really get both hands like on front of him, and Scott can try to close a little bit more distance. And to feel that he's really put a lot of weight, I'm really gonna start pushing this out. I'm really gonna start pushing like away. And as soon as I have a chance, I repalm.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14883474058518975,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2147.84,
+      "end": 2177.94,
+      "text": "I turn around and stop. Imagine all that frame, guys. But that frame is gonna be even stronger if I start using my hook to push. I'm gonna start using my hook to get him off of me. I'm gonna use that hook to kind of just push it away from me. When I say push, I'm basically so I can dig under again. I've been under but I've been pinned. I'm gonna get under and get a hold of him and get an under hook and control of him.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17231308160541214,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2178.32,
+      "end": 2210.03,
+      "text": "Imagine, the person is good too. You're good in your move, but the other person can be good on his move too. So when I get under, I need to keep moving forward. If I wait, he can pin towards the other side. The same way how he can pass on the hook one side, he can pass the under hook on the other side. So as soon as I sit up, as soon as I get up on me, I need to reconnect.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11237373541701924,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2210.03,
+      "end": 2242.4,
+      "text": "attack back. Close the distance, go over here, frame, start pushing, get on the hook, get in the position. Making the ending is not always the perfect approach from the beginning, but I need to figure something out quick and reconnect a sweep right away. I feel like it's the best answer to someone that put you in trouble.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17396566943383554,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2242.4,
+      "end": 2275.89,
+      "text": "right away, and then you start to kind of be able to put him in trouble and in danger quick too. So this time, I'm closing the distance. I'm looking to keep everything safe, but I want to be able to get a hold of him as soon as possible. But the person has different reactions, guys. And not necessarily all the reactions is going to be good and strong and tough against you. Sometimes the person just makes a mistake and then he just makes things easy.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11579517533283422,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2275.89,
+      "end": 2304.99,
+      "text": "and we have to be able to recognize and read those information when the other person gives it to you. So I'm looking to close the distance. I'm close the distance, I want to get a hold of his hands, I want to get his elbow control, I want to get on the hook, I want to get a dog on the hook. But if I see the person has one leg up, I need to take advantage of this. He has one leg up. So from this leg up, I know he has an open from this leg.",
+      "source": "SPEECH",
+      "asr_logprob": -0.1144462707534171,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2304.99,
+      "end": 2332.69,
+      "text": "he's a little bit more off balance towards the other side. What makes perfect for me, because I like to get a two-on-one on the opposite arm. I like to get the two-on-one on the other person's right arm. And if you lift the left knee, just give like a perfect angle to just engage the sweep. And a sweep that doesn't take much energy to take the pose out of the ground. A sweep that...",
+      "source": "SPEECH",
+      "asr_logprob": -0.12443033279851079,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2332.69,
+      "end": 2362.46,
+      "text": "I don't know if everybody realized, but when someone, when someone has one leg up, he's already like a two-inch towards one side, so I just need to give a little help for him. So I'm close to this, I know his leg is up. So as soon as possible, I go through a two-on-one. The two-on-one, I'm looking for elbow and wrist. So that wrist can come from grabbing the top or grabbing the body. So as soon as I get one of those, I'm able to connect.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14889705757133098,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2362.46,
+      "end": 2389.36,
+      "text": "I cannot hold this for long. This is just enough so I can connect and scoop forward. So as soon as I get this, I got two, one, I know the leg is up. Start lifting up, start lifting up. Different than the other moves, when I lift it up, sometimes I have to go really high and get him really up. In this position, he's already kind of like off.",
+      "source": "SPEECH",
+      "asr_logprob": -0.14253270833991294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2389.39,
+      "end": 2419.33,
+      "text": "he probably is gonna have so much weight on this knee that he cannot pick the leg up. Turn around. So it's different than if I pick him up over here and then he pick the leg up. But because he has this leg up, I'm sorry. Because he has this leg up, once I go to a 2-1-1, all I need to do is just to scoot forward, get my butt really close to my heels, and start lifting this up.",
+      "source": "SPEECH",
+      "asr_logprob": -0.13226010432147017,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2419.33,
+      "end": 2446.5,
+      "text": "And once I lift this up, all I have to do is just maintain this arm. One thing guys, some people can be, can you spin? Some people can get swept and they can get back on top real quick. So I don't have on the hook. I'm not on top of him. I don't have a really tight control of him. So if I sweep him that easy, I have to get on top even quicker, even easier because I'm throwing him so fast.",
+      "source": "SPEECH",
+      "asr_logprob": -0.08861825783170905,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2446.5,
+      "end": 2481.3,
+      "text": "that he can use the momentum to get himself back on his knees, to get back on top. So he has that knee up, he doesn't have under two omans, he's not giving anything. So once I get a hold, I don't know if I like to add this up all the time. But if I sweeping, I'm closing the distance. If I'm sweeping, I feel he's running away from me. He's trying to recover guard.",
+      "source": "SPEECH",
+      "asr_logprob": -0.20972938144329897,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2481.3,
+      "end": 2511.3,
+      "text": "So when I'm sweeping, my feet is to keep walking to get myself close to him. So you must have to happen when you sweep the person, you need to keep close the distance. When you take someone down, you need to keep close the distance. When you throw someone on the floor, if you don't get close to him quick, he walk away from you. So the same thing after I finish a sweep, after I do like a, this two on one, my feet gets on the ground and I keep,",
+      "source": "SPEECH",
+      "asr_logprob": -0.12206135266417757,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2511.3,
+      "end": 2536.83,
+      "text": "work my way to get on top of him. I'm hoping to get on the hook. I'm hoping like, to the best scenario, once I get on top, I reach on the hook. But as long as I'm on top of him, I feel like I'm gonna be able to score the sweep. I feel like I'm gonna be able to keep him down, even if he gets back up on his feet again, maybe like already.",
+      "source": "SPEECH",
+      "asr_logprob": -0.11003989187326838,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2536.83,
+      "end": 2564.88,
+      "text": "He got the sweep and he's gonna have to defend something else later. But most important, just get on top of him. And one last thing, the opening doesn't have to always come towards one side. If the person put the other leg up, I have to do something else. I don't have a two-on-one on the other side, but I feel like I have one leg ax on this side. I feel like I have an ankle peak and...",
+      "source": "SPEECH",
+      "asr_logprob": -0.14229910410180382,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2565.04,
+      "end": 2596.78,
+      "text": "and single leg on the side. So you just have to be able to read all this information. If the poster gives the right leg, the leg that I need, I'm just taking advantage and I hope I make it easy for me. And I hope that helps you guys too. So this time, you start to close the distance, but the signal has changed. The poster gives a different sign. And what I'm trying to say, you start to approach.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15462239583333334,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2596.78,
+      "end": 2624.11,
+      "text": "I'm ready to whatever the other person's throwing me, but I want to be able to, instead of him throwing me, I want to throw something on him first. He has that knee down. Once I get the two-on-one, that knee goes down. If you have a two-on-one, there is no knee up. Before, if the knee is up, he's already falling, so it's almost just going that way. But once the knee goes down,",
+      "source": "SPEECH",
+      "asr_logprob": -0.15035233296015682,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2624.11,
+      "end": 2654.67,
+      "text": "You have a good 2-on-1. The 2-on-1 is solid. You gotta hold. It's dry, for example. It's no gear, but he's not sweaty yet. It's like any beginning of a match. Everybody's still dry. So if I have the 2-on-1, instead of going to the swift, instead of going to the swift, when I feel the 2-on-1 is strong, I'm gonna just pick him up. When I say pick him up, just engage to get him the highest I can.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10386029123759069,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2654.67,
+      "end": 2685.89,
+      "text": "And when I say the highest I can, so I can have a room to circle him around. So what I'm gonna be doing is, I have a two-on-one, I'm close the distance, I pick him up and just make him turn. Success. That spinning is based on like a, I have the two-on-one that can help him to rotate, to circle. And I have a hook that help me to get him really high. And halfway, I take one hook out.",
+      "source": "SPEECH",
+      "asr_logprob": -0.16406250590423369,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2685.89,
+      "end": 2714.83,
+      "text": "so I can let him fall inside of my hooks. When I say my hooks, like if I have a butterfly got hooked, once he turns, it's gonna be like a back hook. It's gonna be the hook that's gonna get me like his back. So from this position, I got a two-on-one, he needs to go down. I'm scooping and I keep him up. I bring him really high. I'm pushing this arm away.",
+      "source": "SPEECH",
+      "asr_logprob": -0.15019132257724294,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2714.99,
+      "end": 2743.07,
+      "text": "And at the same time that this hand goes over the shoulder and the other hand, keep the six out. If I don't get it to put the other hook, I don't know, maybe the person has a quick defense, but... All I know is that when you have someone's back, you're not only sweeping, you can score if it's a Jiu-Jitsu tournament, if it's a point rules, but you can finish it anytime, so...",
+      "source": "SPEECH",
+      "asr_logprob": -0.2036033164785833,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2743.07,
+      "end": 2776.66,
+      "text": "I'm closely decent, I have the two-on-one, his knee's down, I pick him up, just suck it, just suck it, and start looking to get a choke of him. I don't know if everybody's getting all this together. When I say all this together, it's like, we like to add one move after the other, and I feel there's a reason to go one move after the other. Maybe not everybody cares about why this move comes first, why that move comes later, but the idea is to everything connect.",
+      "source": "SPEECH",
+      "asr_logprob": -0.17227909880979309,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2776.66,
+      "end": 2801.92,
+      "text": "And when I say connect, guys, I'm talking about one move connects to another move. But it's not just sweep connects to a sweep. It's not sweep connects to a defender sweep. It's a sweep that connects to a pass. It's a sweep that connects to a back taking. It's a sweep that connects to a mount. It's a sweep that connects to a submission. So I hope...",
+      "source": "SPEECH",
+      "asr_logprob": -0.11736918457372245,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2801.92,
+      "end": 2825.6,
+      "text": "With all this adding up, you're going to be able to put a strong game together against your opponent. And everything counts. When I say everything counts, like when I do one thing, I depend on everything works like on the right way. And the reason why I work on the right way, because if you drill, you learn the technique. If you practice this live,",
+      "source": "SPEECH",
+      "asr_logprob": -0.12249599234798016,
+      "ocr_confidence": null,
+      "language": "en"
+    },
+    {
+      "start": 2825.6,
+      "end": 2845.87,
+      "text": "you learn the options. When I say the options, you learn the reactions. You learn how the person responds to your moves. And I hope more time doing this gives you the best time to react and act and be very proactive in those positions.",
+      "source": "SPEECH",
+      "asr_logprob": -0.10608149801983553,
+      "ocr_confidence": null,
+      "language": "en"
+    }
+  ]
+}

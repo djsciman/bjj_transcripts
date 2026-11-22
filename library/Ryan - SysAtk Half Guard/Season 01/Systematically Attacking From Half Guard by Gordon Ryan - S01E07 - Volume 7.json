@@ -1,0 +1,39 @@
+{
+  "video_file": "Systematically Attacking From Half Guard by Gordon Ryan - S01E07 - Volume 7.mp4",
+  "chapters": [
+    {
+      "title": "Half Guard Rolling - Drew",
+      "start": 0.0,
+      "end": 602.0,
+      "instructor": "Gordon Ryan",
+      "instructional": "Systematically Attacking From Half Guard by Gordon Ryan",
+      "volume": "Systematically Attacking From Half Guard by Gordon Ryan - S01E07 - Volume 7.mp4",
+      "previous_chapter": "",
+      "next_chapter": "Half Guard Rolling - Alex",
+      "transcript_raw": ""
+    },
+    {
+      "title": "Half Guard Rolling - Alex",
+      "start": 602.0,
+      "end": 903.0,
+      "instructor": "Gordon Ryan",
+      "instructional": "Systematically Attacking From Half Guard by Gordon Ryan",
+      "volume": "Systematically Attacking From Half Guard by Gordon Ryan - S01E07 - Volume 7.mp4",
+      "previous_chapter": "Half Guard Rolling - Drew",
+      "next_chapter": "Half Guard Rolling - Sean",
+      "transcript_raw": ""
+    },
+    {
+      "title": "Half Guard Rolling - Sean",
+      "start": 903.0,
+      "end": 1507.671,
+      "instructor": "Gordon Ryan",
+      "instructional": "Systematically Attacking From Half Guard by Gordon Ryan",
+      "volume": "Systematically Attacking From Half Guard by Gordon Ryan - S01E07 - Volume 7.mp4",
+      "previous_chapter": "Half Guard Rolling - Alex",
+      "next_chapter": "",
+      "transcript_raw": ""
+    }
+  ],
+  "language": "en"
+}

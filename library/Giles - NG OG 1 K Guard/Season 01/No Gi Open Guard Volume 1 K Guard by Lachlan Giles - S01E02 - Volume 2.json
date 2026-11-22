@@ -1,0 +1,709 @@
+{
+  "video_file": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+  "chapters": [
+    {
+      "title": "Basic Game Plan - Intro To Basic Game Plan",
+      "start": 0.0,
+      "end": 156.992,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "",
+      "next_chapter": "Guard Retention",
+      "transcript_raw": "<15.09> all right we're now working on building a the initial game so i'm basically going to show you like if you're this is your first exposure to the open guard content that we're covering so if you don't have experience already in de la java and k guard and so on then i'm going to show you what i think you should learn first and spend a bit of time on this we'll also then after that go through just the main attacks that i'm going to look for from each position so you get an idea of <42.72> the main things you should be looking for in each position. Quick overview of the simple game plan that we're going to give you just so you get an idea of what it contains okay so against someone who's kneeling we're going to go for K guard so Kaya's on his knees I'll be looking to get to the K guard position and look to finish with backside 50-50. If Kaya is standing then I'll be looking to go to De La Hiva. From De La Hiva <73.68> The simple one to start with is to just to work towards the back. So as I move around, Kaya's just going to step back as I move around. And I'm going to look to pummel my feet behind and start to take the back. Then from De La Riva, if Kaya is stepping around to stop me getting to the back. So as I try to move him down that way, as I move to the back, he keeps stepping around. Then I'm going to trap the leg, grip onto the far leg, grip to the bottom five X, push him away and start to stand up.",
+      "transcript_cleaned": "All right, we're now working on building the initial game plan. I'm going to show you, if this is your first exposure to the open guard content we're covering, if you don't already have experience in De La Riva, K Guard, and so on, what I think you should learn first, and spend a bit of time on that. After that, we'll go through the main attacks I'm going to look for from each position, so you get an idea of the main things you should be looking for in each position. Here's a quick overview of the simple game plan we're going to give you, so you get an idea of what it contains.\n\nOkay. Against someone who's kneeling, we're going to go for K Guard. If Kaya is on his knees, I'll be looking to get to the K Guard position and look to finish with a backside 50/50. If Kaya is standing, I'll be looking to go to De La Riva.\n\nFrom De La Riva, the simple one to start with is to just work towards the back. As I move around, Kaya is going to step back as I move around. I'm going to look to pummel my feet behind and start to take the back.\n\nThen, from De La Riva, if Kaya is stepping around to stop me getting to the back, as I try to move him down that way and as I move to the back, he keeps stepping around. Then I'm going to trap the leg, grip onto the far leg, grip to the bottom, push him away, and start to stand up.",
+      "concepts": [
+        "Build the initial open-guard game plan by learning the core positions first (De La Riva, K Guard) before the main attacks from each position.",
+        "Against a kneeling opponent, go for K Guard; against a standing opponent, go for De La Riva.",
+        "From De La Riva, the simple progression is to work toward the back as the opponent steps back, using a pummel of the feet behind to take the back.",
+        "If the opponent steps around to stop the back take, trap the leg, grip the far leg, push him away, and stand up."
+      ],
+      "techniques": [
+        {
+          "named_move": "K Guard to backside 50/50",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "top",
+          "start_position": "k-guard",
+          "end_occupancy": "neutral",
+          "end_position": "fifty-fifty*",
+          "technique_steps": "1. Against a kneeling opponent, work to reach K Guard.\n2. Finish the sequence with a backside 50/50.",
+          "main_ideas": "Get to K Guard against a kneeling opponent. Finish with a backside 50/50.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Get to K Guard against a kneeling opponent",
+            "Finish with a backside 50/50"
+          ]
+        },
+        {
+          "named_move": "De La Riva back take",
+          "ruleset": "no-gi",
+          "move_type": "back-take",
+          "start_occupancy": "top",
+          "start_position": "de-la-riva",
+          "end_occupancy": "top",
+          "end_position": "back-control",
+          "technique_steps": "1. Establish De La Riva against a standing opponent.\n2. Move around as the opponent steps back.\n3. Pummel the feet behind to take the back.",
+          "main_ideas": "Work from De La Riva toward the back. Pummel the feet behind to take the back.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Work from De La Riva toward the back",
+            "Pummel the feet behind to take the back"
+          ]
+        },
+        {
+          "named_move": "De La Riva leg trap stand-up",
+          "ruleset": "no-gi",
+          "move_type": "escape",
+          "start_occupancy": "top",
+          "start_position": "de-la-riva",
+          "end_occupancy": "neutral",
+          "end_position": "standing",
+          "technique_steps": "1. From De La Riva, the opponent steps around to block the back take.\n2. Trap the leg.\n3. Grip the far leg and grip to the bottom.\n4. Push the opponent away.\n5. Stand up.",
+          "main_ideas": "Trap the leg and grip the far leg. Push away and stand up.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Trap the leg and grip the far leg",
+            "Push away and stand up"
+          ]
+        }
+      ],
+      "suggested_tags": [
+        "Against a kneeling opponent",
+        "go for K Guard",
+        "against a standing opponent",
+        "go for De La Riva",
+        "From De La Riva",
+        "trap the leg",
+        "grip the far leg",
+        "push him away",
+        "and stand up"
+      ]
+    },
+    {
+      "title": "Guard Retention",
+      "start": 156.992,
+      "end": 385.18,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Basic Game Plan - Intro To Basic Game Plan",
+      "next_chapter": "Open Guard Vs Kneeling Opponent 1",
+      "transcript_raw": "<162.06> So a very brief overview of guard retention. As I said, we've got an instruction on this, but I just want to give you an idea of how this fits into the game. So generally, I'm going to be looking for feet on biceps. If I can get feet on biceps, this means it's harder for Mikhail to control my legs. He's going to have to clear my feet from the biceps to then start to get control and be able to pass. So with retention, we're looking to get feet on biceps, and I'm often scouring with my hands trying to find a leg. Once I attach to that leg, <191.58> That's going to give me a chance to attach into my open guard and start my open guard offense. So my feet are here working. As soon as Mikhail makes an angle, then I'm going to put my elbow to the mat on the opposite side because you never want to get turned away. You don't want to get tilted away from your opponent like this. So by putting my elbow on the mat and usually supporting my leg, now when Mikhail tries to turn me this way, that's difficult. The other thing that's really important is that we're framing, making distance. <222.10> When you frame with your hand, outstretched hand, usually on the bicep or it can be down near the elbow or up towards the shoulder. You have to adjust that depending on what your opponent's leading with. Keeping your arm close to your leg so they can't arm lock you. Once you have this, with an outstretched arm, you've usually got plenty of room to start to pummel your feet back to the biceps and look to start to set up your attachment to your opponent's legs. Okay, so. <247.60> We're working for feet on biceps. When our opponent clears that, we're framing, elbow to the mat, supporting our leg, usually doing a movement such as a high pummel, bringing our leg up, over, and through, back into control, and looking to regain control here. If Mikhail starts to go through the legs, that's actually where we start to go for our reverse de la Jiva position. So we're already able to then immediately... <273.26> get our game going if they go for a cross knee through position. Making sure we always frame both shoulders first, keeping distance with the shoulders so our legs can get in position and then either use that to recover or attack. We do not want to accept the headquarters position. Mikhail steps over my leg here and I'm not in position to where I can get reverse telahiba. This is a defensive position. I want you to think about retention here, not trying to attack from here. So we're going to be, again, not wanting to get tilted away. <303.65> putting our elbow to the ground, framing, making as much distance as possible, and pummeling our feet back in front, where we can start to set our open guard up. The last type of pass is if Mikhail goes under the legs. From here, I need to drop my hips down, head to the mat, change my posture so my legs are now wide. And if I can, I'm going to be framing, making room to pummel my foot. <329.50> underneath an armpit. This kills the under the legs passes. Anytime my car goes under the legs, if I'm able to find room to pummel under a shoulder, I can then pummel back, start working back to an open guard, maybe a K guard. So in summary, our opponent might, for retention, we want to keep our feet in front of the biceps. Whenever they're cleared, be ready to frame your, if they go around, frame the ground and your leg and work to pummel back in front. <358.50> if they go through with a cross knee through we're going to be framing pummeling our feet back we've got our reverse de la jiva attacks if he goes into headquarters then we want to make sure we stop our hips get turning pummel our leg back and if he goes under head to the mat hips to the mat walk backwards if you need to and you want to pummel your foot underneath the armpit making sure you've killed that pass before you start attaching to your attack so we're now going to go through",
+      "transcript_cleaned": "So, a very brief overview of guard retention. As I said, we have an instruction on this, but I want to give you an idea of how this fits into the game. Generally, I'm going to be looking for feet on biceps. If I can get feet on biceps, it's harder for Mikhail to control my legs. He's going to have to clear my feet from the biceps to then start to get control and be able to pass. So with retention, we're looking to get feet on biceps, and I'm often scouring with my hands trying to find a leg. Once I attach to that leg, that gives me a chance to attach into my open guard and start my open guard offense. So my feet are here, working. As soon as Mikhail makes an angle, I'm going to put my elbow to the mat on the opposite side, because you never want to get turned away. You don't want to get tilted away from your opponent like this. By putting my elbow on the mat and usually supporting my leg, when Mikhail tries to turn me this way, that's difficult. The other thing that's really important is that we're framing and making distance. When you frame with your hand, outstretched, usually on the bicep, or it can be down near the elbow or up toward the shoulder. You have to adjust that depending on what your opponent is leading with. Keep your arm close to your leg so they can't arm-lock you. Once you have this, with an outstretched arm, you've usually got plenty of room to start to pummel your feet back to the biceps and set up your attachment to your opponent's legs.\n\nSo, we're working for feet on biceps. When our opponent clears that, we're framing, elbow to the mat, supporting our leg, usually doing a movement such as a high pummel, bringing our leg up, over, and through, back into control, and looking to regain control here. If Mikhail starts to go through the legs, that's where we start to go for our reverse de la Jiva position. So we're already able to immediately get our game going if they go for a cross-knee-through position. Making sure we always frame both shoulders first, keeping distance with the shoulders so our legs can get into position, and then either use that to recover or attack. We do not want to accept the headquarters position. Mikhail steps over my leg here, and I'm not in position where I can get reverse de la Jiva. This is a defensive position. I want you to think about retention here, not trying to attack from here. Again, we don't want to get tilted away: put our elbow to the ground, frame, make as much distance as possible, and pummel our feet back in front, where we can start to set our open guard up.\n\nThe last type of pass is if Mikhail goes under the legs. From here, I need to drop my hips down, head to the mat, change my posture so my legs are now wide. And if I can, I'm going to be framing, making room to pummel my foot underneath an armpit. This kills the under-the-legs passes. Anytime my opponent goes under the legs, if I'm able to find room to pummel under a shoulder, I can then pummel back and start working back to an open guard, maybe a K guard.\n\nSo, in summary: for retention, we want to keep our feet in front of the biceps. Whenever they're cleared, be ready to frame. If they go around, frame the ground and your leg and work to pummel back in front. If they go through with a cross-knee-through, we're framing and pummeling our feet back, and we have our reverse de la Jiva attacks. If he goes into headquarters, we want to make sure we stop our hips, get turning, pummel our leg back. If he goes under, head to the mat, hips to the mat, walk backwards if you need to, and pummel your foot underneath the armpit, making sure you've killed that pass before you start attaching to your attack. So we're now going to go through.",
+      "concepts": [
+        "Retention goal: keep feet on the opponent's biceps so they cannot control your legs and pass; scour with hands to find a leg to attach to, which opens the door to open guard offense.",
+        "Never get tilted away from the opponent: when they make an angle, put the elbow to the mat on the opposite side and support the leg.",
+        "Frame with an outstretched arm on the bicep (or near elbow/shoulder depending on what the opponent leads with) and keep the arm close to your leg to prevent arm locks; use the space to pummel feet back to the biceps.",
+        "Against a cross-knee-through pass, frame both shoulders first to keep distance so the legs can get into position, then recover or attack into reverse de la Riva.",
+        "Do not accept the headquarters position; it is defensive. Focus on retention by framing, making distance, elbow to the ground, and pummeling feet back in front.",
+        "Against an under-the-legs pass, drop hips, head to the mat, widen the legs, and pummel a foot under an armpit to kill the pass before attaching to attacks; walking backwards is acceptable if needed."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "which opens the door to open guard offense",
+        "Against a cross-knee-through pass",
+        "Do not accept the headquarters position",
+        "it is defensive",
+        "Focus on retention by framing",
+        "making distance",
+        "elbow to the ground",
+        "and pummeling feet back in front",
+        "Against an under-the-legs pass",
+        "drop hips",
+        "head to the mat",
+        "widen the legs",
+        "walking backwards is acceptable if needed"
+      ]
+    },
+    {
+      "title": "Open Guard Vs Kneeling Opponent 1",
+      "start": 385.18,
+      "end": 638.302,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Guard Retention",
+      "next_chapter": "Open Guard Vs Kneeling Opponent 2",
+      "transcript_raw": "<358.50> if they go through with a cross knee through we're going to be framing pummeling our feet back we've got our reverse de la jiva attacks if he goes into headquarters then we want to make sure we stop our hips get turning pummel our leg back and if he goes under head to the mat hips to the mat walk backwards if you need to and you want to pummel your foot underneath the armpit making sure you've killed that pass before you start attaching to your attack so we're now going to go through <402.08> against an opponent who's on their knees you're going to go through a position called k guard right and i'm actually going to teach it from the closed guard to start how we get there from closed guard but you can do the same thing from open guard all right so if i start in closed gap i'm going to frame mikhail's shoulders here and put my shins in front like this okay so you can see my knees stop him closing the gap if he tries to go forward on me my knees have blocked <433.06> My hands and my feet lifting up are going to stop him moving away. So we've got this from closed. We're basically going to force an open guard by pushing the shoulders and getting our legs in front like this. From here, I need to move my hips away so that I can get my foot on the outside and knee on the inside. Right now, my foot's on the outside, but my knee's also on the outside. If I move my hips away like this, so by turning on the side, <461.81> Extending with this top leg, I've moved my hips away. See now my knee has gone to the inside, foot on the outside. This is the K guard position, right? So again, from the close guard, frame the shoulders, knees and shins in front, hips move away. I can reach underneath the leg and connect my hands together. All right, so foot on the outside, knee on the inside, hands clasped. <492.48> I want to pull Mikhail's knee up onto my stomach. To do that, I'm going to off-balance him away with my legs and pull his knee up here. This exposes the back of Mikhail's knee so I can start to attack a leg lock. So by off-balancing and pulling the knee up, the back of his knee is exposed. I can shoot my right leg through this gap. Do you want to just turn around this way a bit? <522.88> That way. So I'm going to take my leg, feed it through, and force Mikhail's knee to the ground, locking my feet together. This is the backside 50-50. From here, lifting the foot in the air, I can attack the heel hook. So from the close guard, I'm going to frame the shoulders, get my shins in front, moving my hips out to the side so that my knee drops down and foot's on the outside. I reach under the leg. <557.87> connect my hands pull the knee to my stomach as i off balance with my legs make sure my knee pokes through behind as you take them across make sure you're not doing this okay knee stays under from here i'm going to swing my leg over force the knee down to the ground lift the foot up and take a heel hook from here from an open guard the way we get that same move going is i'm going to grip the back of mccarl's elbow here",
+      "transcript_cleaned": "If they go through with a cross knee through, we're going to be framing, pummeling our feet back. We've got our reverse de la Riva attacks. If he goes into headquarters, then we want to make sure we stop our hips, get turning, pummel our leg back. If he goes under, head to the mat, hips to the mat, walk backwards if you need to, and you want to pummel your foot underneath the armpit, making sure you've killed that pass before you start attaching to your attack.\n\nSo we're now going to go through a position against an opponent who's on their knees. You're going to go through a position called K guard. I'm actually going to teach it from closed guard to start, how we get there from closed guard, but you can do the same thing from open guard.\n\nIf I start in closed guard, I'm going to frame Mikhail's shoulders here and put my shins in front like this. You can see my knees stop him closing the gap. If he tries to go forward on me, my knees have blocked. My hands and my feet, lifting up, are going to stop him moving away. So we've got this from closed. We're basically going to force an open guard by pushing the shoulders and getting our legs in front like this.\n\nFrom here, I need to move my hips away so that I can get my foot on the outside and knee on the inside. Right now my foot's on the outside, but my knee's also on the outside. If I move my hips away like this, by turning on the side and extending with this top leg, I've moved my hips away. See, now my knee has gone to the inside, foot on the outside. This is the K guard position.\n\nSo again, from closed guard: frame the shoulders, knees and shins in front, hips move away. I can reach underneath the leg and connect my hands together. Foot on the outside, knee on the inside, hands clasped.\n\nI want to pull Mikhail's knee up onto my stomach. To do that, I'm going to off-balance him away with my legs and pull his knee up here. This exposes the back of Mikhail's knee so I can start to attack a leg lock. By off-balancing and pulling the knee up, the back of his knee is exposed. I can shoot my right leg through this gap. Do you want to just turn around this way a bit? That way.\n\nSo I'm going to take my leg, feed it through, and force Mikhail's knee to the ground, locking my feet together. This is the backside 50/50. From here, lifting the foot in the air, I can attack the heel hook.\n\nSo from closed guard, I'm going to frame the shoulders, get my shins in front, moving my hips out to the side so that my knee drops down and foot's on the outside. I reach under the leg, connect my hands, pull the knee to my stomach as I off-balance with my legs. Make sure my knee pokes through behind as you take them across. Make sure you're not doing this, okay? Knee stays under. From here, I'm going to swing my leg over, force the knee down to the ground, lift the foot up, and take a heel hook.\n\nFrom an open guard, the way we get that same move going is I'm going to grip the back of Mikhail's elbow here.",
+      "concepts": [
+        "Against a kneeling opponent, the defensive priority is to frame and pummel the feet back, stopping the hips from being passed and killing the pass before attaching to an attack.",
+        "Open guard can be forced from closed guard by framing the shoulders and placing the shins in front, which blocks the gap from closing and stops the opponent moving away.",
+        "K guard is built by moving the hips out to the side so the knee sits inside and the foot outside, then reaching under the leg and clasping the hands.",
+        "Off-balancing with the legs and pulling the opponent's knee up onto the stomach exposes the back of the knee for leg lock attacks."
+      ],
+      "techniques": [
+        {
+          "named_move": "K guard heel hook",
+          "ruleset": "no-gi",
+          "move_type": "submission",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard",
+          "end_occupancy": "",
+          "end_position": "heel-hook",
+          "technique_steps": "1. From closed guard, frame the opponent's shoulders with the hands and place both shins in front, blocking the gap. 2. Move the hips out to the side and extend the top leg so the foot is on the outside and the knee on the inside (K guard). 3. Reach underneath the leg and clasp the hands together. 4. Pull the opponent's knee up onto the stomach while off-balancing them with the legs, keeping your own knee tucked behind as you take them across. 5. Swing the leg over, force the knee down to the mat to create backside 50/50, lift the foot and take the heel hook.",
+          "main_ideas": "Frame the shoulders and block the gap with the shins. Hips out, foot outside, knee inside, hands clasped. Pull the knee up, off-balance, then attack the heel hook from backside 50/50.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Hips out",
+            "foot outside",
+            "knee inside",
+            "hands clasped",
+            "Pull the knee up",
+            "off-balance",
+            "then attack the heel hook from backside 50/50"
+          ]
+        },
+        {
+          "named_move": "Kneeling opponent defense: pummel feet back",
+          "ruleset": "no-gi",
+          "move_type": "escape",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "bottom",
+          "end_position": "open-guard",
+          "technique_steps": "1. When the opponent cross-knees through, frame and pummel your feet back. 2. If they go into headquarters, stop the hips, turn, and pummel the leg back. 3. If they go under, put head and hips to the mat, walk backwards if needed, and pummel the foot under the armpit until the pass is killed before attaching to an attack.",
+          "main_ideas": "Pummel the feet back against the cross-knee. Stop the hips when headquarters is entered. Kill the pass before attacking.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Pummel the feet back against the cross-knee",
+            "Stop the hips when headquarters is entered",
+            "Kill the pass before attacking"
+          ]
+        }
+      ],
+      "suggested_tags": [
+        "Against a kneeling opponent"
+      ]
+    },
+    {
+      "title": "Open Guard Vs Kneeling Opponent 2",
+      "start": 638.302,
+      "end": 702.26,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Open Guard Vs Kneeling Opponent 1",
+      "next_chapter": "Open Guard Vs Standing 1",
+      "transcript_raw": "<557.87> connect my hands pull the knee to my stomach as i off balance with my legs make sure my knee pokes through behind as you take them across make sure you're not doing this okay knee stays under from here i'm going to swing my leg over force the knee down to the ground lift the foot up and take a heel hook from here from an open guard the way we get that same move going is i'm going to grip the back of mccarl's elbow here <650.51> hip escape, so that my foot goes on the outside and knee goes to the inside, and I put my top leg under the armpit here. Once I'm here, I can reach under the armpit, under the leg, and get that same entry going. Okay, so again, if my car was kneeling, I put my foot to the mat, my right foot, I move my hips across until my foot's outside the hip, knee is inside. My top leg goes here, and to make sure I can get my foot there, <682.13> i have to make sure that his elbow is not locked to his hip so i'm going to grip his elbow here and pull it open shoot to the side get my top leg in and i'm going to reach under the hips pull the knee on top of my stomach and continue that sequence now we're dealing with a standing opponent it's much harder to go for k guard when our opponent's standing you can do it but the thing is it's much",
+      "transcript_cleaned": "Connect my hands and pull the knee to my stomach, as I off-balance with my legs. Make sure my knee pokes through behind, as you take them across. Make sure you're not doing this. Okay, knee stays under. From here I'm going to swing my leg over, force the knee down to the ground, lift the foot up, and take a heel hook from here. From an open guard, the way we get that same move going is: I'm going to grip the back of McCarl's elbow here, hip escape, so that my foot goes on the outside and knee goes to the inside, and I put my top leg under the armpit here. Once I'm here, I can reach under the armpit, under the leg, and get that same entry going. Okay, so again, if my opponent was kneeling, I put my foot to the mat, my right foot, I move my hips across until my foot's outside the hip, knee is inside. My top leg goes here, and to make sure I can get my foot there, I have to make sure that his elbow is not locked to his hip, so I'm going to grip his elbow here and pull it open, shoot to the side, get my top leg in, and I'm going to reach under the hips, pull the knee on top of my stomach, and continue that sequence. Now we're dealing with a standing opponent. It's much harder to go for K guard when our opponent's standing. You can do it, but the thing is it's much",
+      "concepts": [
+        "Off-balancing the standing or kneeling opponent with the legs opens the knee line so the knee can be pulled through into K-guard entry.",
+        "Gripping the elbow and pulling it open prevents the arm from locking to the hip, which is required to get the top leg under the armpit."
+      ],
+      "techniques": [
+        {
+          "named_move": "K-guard entry from open guard vs kneeling opponent",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "bottom",
+          "end_position": "k-guard",
+          "technique_steps": "1. From open guard, grip the back of the opponent's elbow.\n2. Hip escape so your foot goes outside the hip and knee goes inside.\n3. Place the top leg under the armpit.\n4. Reach under the armpit and under the leg.\n5. Pull the knee onto your stomach to establish K-guard.",
+          "main_ideas": "Grip the elbow and pull it open. Hip escape to get the foot outside. Reach under the armpit and pull the knee to your stomach.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Grip the elbow and pull it open",
+            "Hip escape to get the foot outside"
+          ]
+        }
+      ],
+      "suggested_tags": []
+    },
+    {
+      "title": "Open Guard Vs Standing 1",
+      "start": 702.26,
+      "end": 1033.848,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Open Guard Vs Kneeling Opponent 2",
+      "next_chapter": "Open Guard Vs Standing 2",
+      "transcript_raw": "<682.13> i have to make sure that his elbow is not locked to his hip so i'm going to grip his elbow here and pull it open shoot to the side get my top leg in and i'm going to reach under the hips pull the knee on top of my stomach and continue that sequence now we're dealing with a standing opponent it's much harder to go for k guard when our opponent's standing you can do it but the thing is it's much <725.30> easier for Mikhail to push a leg off. I'm trying to put my foot next to the hip. He can clear that a lot easier than he could before. So it's generally better now against a standing opponent if we just try to go for De La Hiba. We're going to attach a hook to just the line of the knee here. So instead of going up foot on the hip, we're just going to put our knee pretty much in front of our opponent's knee and grip onto their ankle. My knee comes in front of the knee. I grab the ankle. <755.26> And my right foot, we can put it in the bicep or often just next to our opponent's hip here is good. So it's just on the outside, wedged in next to the hip. I want to have good pressure pushing backwards. So my knee actually pushes backwards like this, stopping Mikhail coming forward with that leg. So I'm actively extending my knee, putting pressure into Mikhail's knee. Once we're here, I'm going to start moving towards the back. The main thing you should do when you get to De La Riva, so this is... <785.65> This is basically the De La Riva position. I don't have what we call a De La Riva hook yet. I'll show that in a moment. But my main movement is to start to move towards the back and to try to pull Mikhail's hips down towards the ground. So I'm going to sit up, put my hand to the ground, pressure with my knee, and start scooting to the side. From here, I should be able to get what's called a De La Riva hook. Let's have a look at that from the other angle now. So you see my knee now pulls closer to my chest. <816.67> and my foot hooks the thigh. This hook helps me to knock Mikal's weight this way. So you'll notice from front on, it's very hard to get that hook, and I kind of have to open a lot of space. When I sit forward and scoot around a little bit, now I can get a good hook, a good de la Higa hook. I'm not extending to the far leg yet, I'm keeping it on the near leg. My hand's going to pull, and I'm going to try and knock Mikal this way. <846.93> So I'm trying to off balance him down towards his hip here. So against someone who's standing, I'm going to grip behind the knee with my inside hand, scoot my hips in, put my knee to Mikhail's knee, grab the ankle, and get this De La Hiva position, putting my foot next to his hip. I sit forward, scoot myself around, and then I get my De La Hiva hook, grip onto the knee, and I want to knock Mikhail's weight this way. <875.98> What he's gonna do for this first one is actually just step backwards to keep his balance. So as I take him this way, he steps back. Okay, just step close for now. So he steps close and backwards. I then, I'm going to reach to this leg, hook the leg, and start to move towards his back here. All right, so you can see now when I grab this far leg, when Mikhail comes around to face me again, holding this leg stops him pivoting. When he can step that leg free, <904.66> He can come around to face me. So I can hook the leg and I can grab the leg. Two ways of stopping him pivoting around to face me again. Once more. I'm standing. I sit forward. I lean to the side and I pull Mikhail towards me. I grab this leg, hook, and I pummel my right foot from being on the outside to behind this leg. Okay. Grip onto the hips and move behind. <935.06> towards the back. Once I've got these two hooks, I want to be reaching to the hips, pulling Mikhail's hips in and extending my feet so I can start to take the back from here. So I'm going to reach to the knee, pull my hips in so I can grip onto the ankle, pressure with my knee, sit forward, turn the corner and get my De La Hiba hook. From here, I'm going to be knocking Mikhail to the side, he steps, I'm going to hook the leg, grip it, <967.52> And then I want to pummel my foot behind. So I've got two hooks here. I want to bring my hips behind Mikhail, grab onto his hips, pull him in, extend, and look to take the back. When I try to go around the corner, like we did before, as I'm looking to get this hook, a lot of the time Mikhail will follow me and step forward. So every time I try to get my angle, Mikhail steps around. So this time, so before I was trying to catch...",
+      "transcript_cleaned": "I have to make sure that his elbow is not locked to his hip, so I'm going to grip his elbow here and pull it open, shoot to the side, get my top leg in, and reach under the hips, pull the knee on top of my stomach, and continue that sequence. Now we're dealing with a standing opponent. It's much harder to go for K guard when our opponent is standing. You can do it, but it's much easier for Mikhail to push a leg off. I'm trying to put my foot next to the hip, and he can clear that a lot easier than he could before. So it's generally better against a standing opponent to go for De La Riva. We're going to attach a hook to just the line of the knee here. So instead of going up with the foot on the hip, we're going to put our knee pretty much in front of our opponent's knee and grip onto their ankle. My knee comes in front of the knee, and I grab the ankle. My right foot can go in the bicep, or often just next to our opponent's hip here is good. So it's on the outside, wedged in next to the hip. I want to have good pressure pushing backwards, so my knee actually pushes backwards like this, stopping Mikhail from coming forward with that leg. I'm actively extending my knee, putting pressure into Mikhail's knee. Once we're here, I'm going to start moving towards the back. The main thing you should do when you get to De La Riva, this is basically the De La Riva position. I don't have what we call a De La Riva hook yet; I'll show that in a moment. My main movement is to start moving towards the back and to try to pull Mikhail's hips down towards the ground. So I'm going to sit up, put my hand to the ground, pressure with my knee, and start scooting to the side. From here, I should be able to get what's called a De La Riva hook. Let's look at that from the other angle now. You see my knee now pulls closer to my chest, and my foot hooks the thigh. This hook helps me knock Mikhail's weight this way. You'll notice from the front, it's very hard to get that hook, and I have to open a lot of space. When I sit forward and scoot around a little, now I can get a good hook, a good De La Riva hook. I'm not extending to the far leg yet; I'm keeping it on the near leg. My hand pulls, and I try to knock Mikhail this way, off-balancing him down towards his hip here. Against someone who's standing, I grip behind the knee with my inside hand, scoot my hips in, put my knee to Mikhail's knee, grab the ankle, and get this De La Riva position with my foot next to his hip. I sit forward, scoot myself around, then get my De La Riva hook, grip onto the knee, and want to knock Mikhail's weight this way. What he's going to do for this first one is step backwards to keep his balance. As I take him this way, he steps back. Just step close for now. He steps close and backwards. Then I reach to this leg, hook the leg, and start to move towards his back. Now you can see that when I grab this far leg, when Mikhail comes around to face me again, holding this leg stops him pivoting. When he can step that leg free, he can come around to face me. So I can hook the leg and grab the leg: two ways of stopping him pivoting around to face me again. Once more: I'm standing, I sit forward, I lean to the side, and I pull Mikhail towards me. I grab this leg, hook, and pummel my right foot from the outside to behind this leg. Grip onto the hips and move behind towards the back. Once I've got these two hooks, I want to reach to the hips, pull Mikhail's hips in, and extend my feet so I can start to take the back from here. I reach to the knee, pull my hips in so I can grip the ankle, pressure with my knee, sit forward, turn the corner, and get my De La Riva hook. From here, I knock Mikhail to the side; he steps, I hook the leg, grip it, and then pummel my foot behind. So I've got two hooks here. I bring my hips behind Mikhail, grab his hips, pull him in, extend, and look to take the back. When I try to go around the corner, as I look to get this hook, a lot of the time Mikhail follows me and steps forward. So every time I try to get my angle, Mikhail steps around. This time, before, I was trying to catch...",
+      "concepts": [
+        "Against a standing opponent, K guard is harder because the opponent can push the leg off, so De La Riva is generally preferred.",
+        "Keep the hook on the near leg while off-balancing the opponent toward their hip; extending to the far leg is not yet the plan.",
+        "Two hooks (De La Riva hook plus grip on the far leg) stop the opponent from pivoting back to face you."
+      ],
+      "techniques": [
+        {
+          "named_move": "De La Riva hook to back take vs standing",
+          "ruleset": "no-gi",
+          "move_type": "back-take",
+          "start_occupancy": "bottom",
+          "start_position": "de-la-riva",
+          "end_occupancy": "top",
+          "end_position": "back-control",
+          "technique_steps": "1. From standing, sit forward and scoot to the side while gripping behind the opponent's knee with the inside hand.\n2. Put your knee to the opponent's knee, grip the ankle, and place the foot outside next to the hip in De La Riva.\n3. Sit forward, scoot around, and establish the De La Riva hook on the near leg.\n4. Knock the opponent off balance toward their hip with the hook and hand pull.\n5. When the opponent steps back, hook the far leg and grip it to stop pivoting.\n6. Bring hips behind the opponent, grip the hips, pull them in, extend the feet, and take the back.",
+          "main_ideas": "Hook the near leg first and keep your knee pressure pushing back.\nUse the far-leg hook and grip to stop the opponent from turning to face you.\nSit forward and scoot around to reach the back.",
+          "source_time_ranges": [],
+          "suggested_tags": []
+        }
+      ],
+      "suggested_tags": [
+        "Against a standing opponent",
+        "so De La Riva is generally preferred"
+      ]
+    },
+    {
+      "title": "Open Guard Vs Standing 2",
+      "start": 1033.848,
+      "end": 1209.72,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Open Guard Vs Standing 1",
+      "next_chapter": "Revision",
+      "transcript_raw": "<967.52> And then I want to pummel my foot behind. So I've got two hooks here. I want to bring my hips behind Mikhail, grab onto his hips, pull him in, extend, and look to take the back. When I try to go around the corner, like we did before, as I'm looking to get this hook, a lot of the time Mikhail will follow me and step forward. So every time I try to get my angle, Mikhail steps around. So this time, so before I was trying to catch... <1064.77> My left leg is trying to get my left leg to capture that leg. This time I'm going to have my right leg capture the leg. So as Mikhail steps, I'm going to hook the leg and make him step wide. So see my knee hooked the knee and made him step wide. So I took my foot from usually next to the hip. And as he steps over, I make him step wide here. I keep that hook. I'm going to grab the leg by reaching underneath the calf. And I'm going to go to something called modified X guard. <1094.53> So my right leg now, once I've grabbed that leg, I don't need to hook it anymore. So my right leg goes to the near side leg. See my shin here is a bit of a frame to stop Mikhail moving towards me. I put my foot behind my other foot. So you can see I've got my foot hooking at the knee here. My other foot comes on the other side of the knee. I'm going to push away and start to stand up. So I want to knock Mikhail forward as I kick with my legs. <1123.63> His hands go to the mat. I start getting up. Get up on my hands. Get up on my feet. And I can look to take the back. So again, I start trying to make my angle. I start trying to get my hook. Mikhail steps around. I'm going to now hook. Stretch him out. Reach to that leg. And put my right knee across onto that near leg that I was initially attached to. From here, I put my feet together. Push and get up on my hand at the same time. So as I extend my feet, <1156.86> I get up on my left hand and I now have good base. If Mikhail tries to drive me backwards, my hand posting will stop that. I do a technical stand up by retracting my leg and I'm up, ready to take the back. So let's have a look now at what we covered for our initial game plan. So if we have a kneeling opponent, what we're going to do is look to get to Kega. Foot on the outside, knee on the inside.",
+      "transcript_cleaned": "And then I want to pummel my foot behind. So I've got two hooks here. I want to bring my hips behind Mikhail, grab onto his hips, pull him in, extend, and look to take the back. When I try to go around the corner, like we did before, as I'm looking to get this hook, a lot of the time Mikhail will follow me and step forward. So every time I try to get my angle, Mikhail steps around. So this time, before I was trying to catch... My left leg is trying to get my left leg to capture that leg. This time I'm going to have my right leg capture the leg. So as Mikhail steps, I'm going to hook the leg and make him step wide. So see my knee hooked the knee and made him step wide. So I took my foot from usually next to the hip. And as he steps over, I make him step wide here. I keep that hook. I'm going to grab the leg by reaching underneath the calf. And I'm going to go to something called modified X guard. So my right leg now, once I've grabbed that leg, I don't need to hook it anymore. So my right leg goes to the near side leg. See my shin here is a bit of a frame to stop Mikhail moving towards me. I put my foot behind my other foot. So you can see I've got my foot hooking at the knee here. My other foot comes on the other side of the knee. I'm going to push away and start to stand up. So I want to knock Mikhail forward as I kick with my legs. His hands go to the mat. I start getting up. Get up on my hands. Get up on my feet. And I can look to take the back. So again, I start trying to make my angle. I start trying to get my hook. Mikhail steps around. I'm going to now hook. Stretch him out. Reach to that leg. And put my right knee across onto that near leg that I was initially attached to. From here, I put my feet together. Push and get up on my hand at the same time. So as I extend my feet, I get up on my left hand and I now have good base. If Mikhail tries to drive me backwards, my hand posting will stop that. I do a technical stand up by retracting my leg and I'm up, ready to take the back. So let's have a look now at what we covered for our initial game plan. So if we have a kneeling opponent, what we're going to do is look to get to Kega. Foot on the outside, knee on the inside.",
+      "concepts": [
+        "When the opponent steps around to avoid the hook, switch to the other leg to capture the leg and make them step wide.",
+        "Once the leg is captured, the hooking leg no longer needs to hook and can transition to frame the near leg with the shin and foot behind the other foot.",
+        "Knocking the opponent forward with the legs and posting a hand creates space and base to stand up without being driven backward."
+      ],
+      "techniques": [
+        {
+          "named_move": "Modified X-guard stand-up to back take",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "neutral",
+          "end_position": "standing",
+          "technique_steps": "1. From open guard with two hooks, bring hips behind the opponent, grab their hips, pull in, and extend.\n2. When the opponent steps around the corner, capture the leg with the other leg by hooking the knee and make them step wide.\n3. Keep the hook and grab the leg by reaching underneath the calf.\n4. Move the hooking leg to the near-side leg, placing the shin as a frame and the foot behind the other foot, hooking at the knee.\n5. Push away and kick with the legs to knock the opponent forward while their hands go to the mat.\n6. Get up on hands, then on feet.\n7. Hook, stretch the opponent out, reach to the leg, and place the right knee across the near leg.\n8. Put feet together, push, and get up on the hand at the same time.\n9. Extend the feet and post on the left hand for base.\n10. Retract the leg for a technical stand-up and take the back.",
+          "main_ideas": "Capture the leg when the opponent steps around. Frame with the shin and knock them forward with the legs. Post a hand for base and stand up technically.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Capture the leg when the opponent steps around"
+          ]
+        }
+      ],
+      "suggested_tags": [
+        "Once the leg is captured"
+      ]
+    },
+    {
+      "title": "Revision",
+      "start": 1209.72,
+      "end": 1340.175,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Open Guard Vs Standing 2",
+      "next_chapter": "Positional Options - Intro To Positional Options",
+      "transcript_raw": "<1156.86> I get up on my left hand and I now have good base. If Mikhail tries to drive me backwards, my hand posting will stop that. I do a technical stand up by retracting my leg and I'm up, ready to take the back. So let's have a look now at what we covered for our initial game plan. So if we have a kneeling opponent, what we're going to do is look to get to Kega. Foot on the outside, knee on the inside. <1228.32> I'm going to look to get my leg in position, look to get underneath the leg, pull the knee on my stomach, shoot through to backside 50-50, and attack the heel hook. So we've got a heel hook finish. We can also attack this from close guard by pushing on the shoulders, knees in front, hips come out, and get to that same K-guard position. If instead our opponent is standing, we have to have a different strategy. We're going to look to get to Dela Hiba. <1258.29> From De La Hiva, I'm going to look to reach to the knee and put pressure on the knee, grab the ankle. Try to get my angle first. So I start pushing off the ground with my hand and looking to get this hook. If I can, I want to off-balance Mikhail so that he stands. Stay up. So that he steps back. I can hook the leg, pummel my foot behind, shoot my hips behind, and look to take the back from there. If Mikhail steps around to avoid me getting the angle, I make him step wide. <1290.03> Reach to the leg, change my legs, and go for the modified X-guard sweep. So having options from K-guard and De La Riva now should set you up to begin to learn the rest of the game. So now I would encourage you, if you're trying out that K-guard offense or you're trying out that De La Riva offense, if you go into the K-guard or De La Riva section, you'll start to notice that people defend in certain ways, and I've covered how to deal with someone who defends in that particular way. So you can start to get more of the... <1319.68> the concepts behind how those positions work and all the counters and reactions from there you also start to see for example if someone starts to drop their knee as we go for the modified x guard that will lead us into the waiter position and you can start opening up to leg entanglements from there too so this is a good starting point and will start to lead you into the rest of your game so now going to give you a very short summary of each of the positions we're covering what the main entries are and what the main options to upgrade or finish are",
+      "transcript_cleaned": "I get up on my left hand and I now have good base. If Mikhail tries to drive me backwards, my hand posting will stop that. I do a technical stand up by retracting my leg and I'm up, ready to take the back. So let's have a look now at what we covered for our initial game plan. So if we have a kneeling opponent, what we're going to do is look to get to K-guard. Foot on the outside, knee on the inside. I'm going to look to get my leg in position, look to get underneath the leg, pull the knee on my stomach, shoot through to backside 50-50, and attack the heel hook. So we've got a heel hook finish. We can also attack this from close guard by pushing on the shoulders, knees in front, hips come out, and get to that same K-guard position. If instead our opponent is standing, we have to have a different strategy. We're going to look to get to De La Riva. From De La Riva, I'm going to look to reach to the knee and put pressure on the knee, grab the ankle. Try to get my angle first. So I start pushing off the ground with my hand and looking to get this hook. If I can, I want to off-balance Mikhail so that he stands. Stay up. So that he steps back. I can hook the leg, pummel my foot behind, shoot my hips behind, and look to take the back from there. If Mikhail steps around to avoid me getting the angle, I make him step wide. Reach to the leg, change my legs, and go for the modified X-guard sweep. So having options from K-guard and De La Riva now should set you up to begin to learn the rest of the game. So now I would encourage you, if you're trying out that K-guard offense or you're trying out that De La Riva offense, if you go into the K-guard or De La Riva section, you'll start to notice that people defend in certain ways, and I've covered how to deal with someone who defends in that particular way. So you can start to get more of the concepts behind how those positions work and all the counters and reactions from there you also start to see for example if someone starts to drop their knee as we go for the modified X-guard that will lead us into the waiter position and you can start opening up to leg entanglements from there too so this is a good starting point and will start to lead you into the rest of your game so now going to give you a very short summary of each of the positions we're covering what the main entries are and what the main options to upgrade or finish are",
+      "concepts": [
+        "Open guard offense is sequenced from two initial game plans: against a kneeling opponent, enter K-guard; against a standing opponent, enter De La Riva, then choose an angle-taking or off-balancing follow-up depending on how the opponent reacts.",
+        "Defensive reactions in K-guard and De La Riva are predictable and countered within each position's section; learning those counters is what extends the game beyond the starting entries."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "enter K-guard",
+        "against a standing opponent",
+        "enter De La Riva"
+      ]
+    },
+    {
+      "title": "Positional Options - Intro To Positional Options",
+      "start": 1340.175,
+      "end": 1360.097,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Revision",
+      "next_chapter": "K Guard",
+      "transcript_raw": "<1319.68> the concepts behind how those positions work and all the counters and reactions from there you also start to see for example if someone starts to drop their knee as we go for the modified x guard that will lead us into the waiter position and you can start opening up to leg entanglements from there too so this is a good starting point and will start to lead you into the rest of your game so now going to give you a very short summary of each of the positions we're covering what the main entries are and what the main options to upgrade or finish are",
+      "transcript_cleaned": "The concepts behind how those positions work, and all the counters and reactions from there, you also start to see. For example, if someone starts to drop their knee as we go for the modified X guard, that will lead us into the waiter position, and you can start opening up to leg entanglements from there too. So this is a good starting point and will start to lead you into the rest of your game. Now I'm going to give you a very short summary of each of the positions we're covering: what the main entries are and what the main options to upgrade or finish are.",
+      "concepts": [
+        "Open guard positions connect to each other: a reaction in one position (such as an opponent dropping a knee in modified X guard) opens entries into adjacent positions and leg entanglements.",
+        "This chapter is an overview of the positional options that the rest of the volume builds on, with a brief summary of each position's main entries and upgrade or finish options to come."
+      ],
+      "techniques": [],
+      "suggested_tags": []
+    },
+    {
+      "title": "K Guard",
+      "start": 1360.097,
+      "end": 1463.756,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Positional Options - Intro To Positional Options",
+      "next_chapter": "De La Riva",
+      "transcript_raw": "<1365.20> K-guard is the main option we go for against an opponent who is kneeling or potentially they've still got one knee down. So we'll be looking to control this space so I get my foot next to the hip, pummel my feet in from here, working under the leg into the K-guard position. So some other ways that we commonly get here is off-guard retention. As Kaya starts to pass around, I'll often start to frame, get my foot across and then <1394.50> take that K guard position and start to turn that into an attack. We can also get it when our opponent stands up by going to shallow K guard. So that's when I underhook the leg, free my knee down and my foot on the outside of the leg, gripping onto the leg. This is a variant of K guard where I've got my foot at the knee instead of my foot at the hip like before. <1417.52> Once we get into K-Guard, we've got a few options to attack. The main one is if the back of the knee is exposed, we're going to chop the back of the knee down and get to backside 50-50 where we can look for the heel. When Kaya turns his knee out, then we are going to want to, it's going to be hard to get behind the knee, so we're going to look for upgrades in position, such as X-Guard. So if he's standing, I will go into X-Guard here, getting the leg on the shoulder. <1446.26> If Kaya was kneeling on his back leg, then I would often look to pass the leg across into the 70-30 position. If Kaya's blocking my entry to his legs by being very upper body heavy, then I'll often start to look to get into the prone armbar position and attack the arm. If we've got a standing opponent, then we're looking for De La Riva. That's our main choice of attack. Standing or if they're on combat base, which means one leg up and one leg down. So I can say standing, that's fine.",
+      "transcript_cleaned": "K-guard is the main option we go for against an opponent who is kneeling, or potentially they've still got one knee down. So we'll be looking to control this space so I get my foot next to the hip, pummel my feet in from here, working under the leg into the K-guard position. Some other ways we commonly get here are off-guard retention. As Kaya starts to pass around, I'll often start to frame, get my foot across, and then take that K-guard position and start to turn that into an attack. We can also get it when our opponent stands up by going to shallow K-guard. That's when I underhook the leg, free my knee down, and place my foot on the outside of the leg, gripping onto the leg. This is a variant of K-guard where I've got my foot at the knee instead of my foot at the hip like before.\n\nOnce we get into K-guard, we've got a few options to attack. The main one is if the back of the knee is exposed: we're going to chop the back of the knee down and get to backside 50-50, where we can look for the heel. When Kaya turns his knee out, it's going to be hard to get behind the knee, so we're going to look for upgrades in position, such as X-guard. So if he's standing, I will go into X-guard here, getting the leg on the shoulder. If Kaya was kneeling on his back leg, then I would often look to pass the leg across into the 70-30 position. If Kaya's blocking my entry to his legs by being very upper-body heavy, then I'll often start to look to get into the prone armbar position and attack the arm. If we've got a standing opponent, then we're looking for De La Riva. That's our main choice of attack, standing or if they're on combat base, which means one leg up and one leg down.",
+      "concepts": [
+        "K-guard is the default response when an opponent is kneeling or has one knee down; the goal is to control the space by getting the foot next to the hip and working the leg in.",
+        "K-guard can be entered from off-guard retention as the opponent starts to pass, by framing and getting the foot across.",
+        "Shallow K-guard is entered when the opponent stands: underhook the leg, free the knee down, and place the foot on the outside of the leg at the knee."
+      ],
+      "techniques": [
+        {
+          "named_move": "Backside 50-50 heel attack from K-guard",
+          "ruleset": "no-gi*",
+          "move_type": "submission*",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard*",
+          "end_occupancy": "",
+          "end_position": "heel-hook",
+          "technique_steps": "1. From K-guard, expose the back of the knee.\n2. Chop the back of the knee down.\n3. Transition to backside 50-50.\n4. Look for the heel.",
+          "main_ideas": "Chop the back of the knee down. Get to backside 50-50. Hunt the heel.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Chop the back of the knee down",
+            "Get to backside 50-50",
+            "Hunt the heel"
+          ]
+        },
+        {
+          "named_move": "X-guard from K-guard against standing opponent",
+          "ruleset": "no-gi*",
+          "move_type": "transition*",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard*",
+          "end_occupancy": "bottom",
+          "end_position": "x-guard",
+          "technique_steps": "1. From K-guard against a standing opponent, get the leg onto the shoulder.\n2. Enter X-guard.",
+          "main_ideas": "Get the leg on the shoulder. Enter X-guard.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Get the leg on the shoulder",
+            "Enter X-guard"
+          ]
+        },
+        {
+          "named_move": "70-30 pass of the back leg from K-guard",
+          "ruleset": "no-gi*",
+          "move_type": "transition*",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard*",
+          "end_occupancy": "neutral*",
+          "end_position": "70-30*",
+          "technique_steps": "1. From K-guard against an opponent kneeling on the back leg, pass the leg across.\n2. Arrive in 70-30.",
+          "main_ideas": "Pass the leg across. Arrive in 70-30.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Pass the leg across",
+            "Arrive in 70-30"
+          ]
+        },
+        {
+          "named_move": "Prone armbar from K-guard",
+          "ruleset": "no-gi*",
+          "move_type": "submission*",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard*",
+          "end_occupancy": "",
+          "end_position": "armbar",
+          "technique_steps": "1. From K-guard, when the opponent blocks leg entry with heavy upper body, move into the prone armbar position.\n2. Attack the arm.",
+          "main_ideas": "Move into prone armbar position. Attack the arm.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Move into prone armbar position",
+            "Attack the arm"
+          ]
+        },
+        {
+          "named_move": "De La Riva from K-guard",
+          "ruleset": "no-gi*",
+          "move_type": "transition*",
+          "start_occupancy": "bottom",
+          "start_position": "k-guard*",
+          "end_occupancy": "bottom",
+          "end_position": "de-la-riva",
+          "technique_steps": "1. From K-guard against a standing opponent or one in combat base, enter De La Riva.",
+          "main_ideas": "Enter De La Riva against standing or combat base opponents.",
+          "source_time_ranges": [],
+          "suggested_tags": []
+        }
+      ],
+      "suggested_tags": [
+        "by framing and getting the foot across",
+        "free the knee down"
+      ]
+    },
+    {
+      "title": "De La Riva",
+      "start": 1463.756,
+      "end": 1617.311,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "K Guard",
+      "next_chapter": "Reverse De La Riva",
+      "transcript_raw": "<1446.26> If Kaya was kneeling on his back leg, then I would often look to pass the leg across into the 70-30 position. If Kaya's blocking my entry to his legs by being very upper body heavy, then I'll often start to look to get into the prone armbar position and attack the arm. If we've got a standing opponent, then we're looking for De La Riva. That's our main choice of attack. Standing or if they're on combat base, which means one leg up and one leg down. So I can say standing, that's fine. <1480.19> So from De La Riva, there's two main options. To get here, first off, then we can either sit forward and be aggressive at attaching to the leg and shooting ourselves into the leg. Or, again, we can be on guard retention. Kaya's trying to pass around and I'm looking to then grip onto his leg as he's trying to control my legs and then I get my legs in position into De La Riva. So two main options from here, or three actually. One is to go to the modified... <1510.66> to the shallow kega like we did before. That's probably actually, that's the one I do if I can't get these other two options to work. The first thing we should do is try to tilt them down and try and work towards the back. So I'm going to start trying to move around, try and get Kaya's hips down to the mat and then look to do the barambola. Look to take the back as his hips hit the mat. If we go back up, sometimes even it just steps back and doesn't. <1540.53> and doesn't fall down and we can look to take the back when he's standing into standing crab rod. So when Kai is circling around towards me to prevent me getting towards the back, that's often a great time to do our other main attack from De La Riva, which is to look for the wader position or modified x-car. So there we're going to make him step wide if I can grip onto this leg. If he stays standing, go modified x-car. Stretch him out and I work to get up for a sweep. <1570.38> What's more common against an advanced opponent, as you stretch them out as they follow, so Kaya steps around, as I reach here, he's going to drop down to this knee, prevent me from catching that leg for the modified X guard. Here, we will switch to the waiter guard position. So we're going from De La Jiva to waiter and upgrading position. So in summary, our main options from De La Jiva were to work towards the back, try and get the hips to the mat, go for the Baron Bowler. <1598.61> potentially go to the waiter if he's preventing that. So I got modified X guard, then he drops to his knee. We've got the waiter guard position and we go back. And then the last one, if you feel like you're stuck and you can't really get either of those going, we start looking to go shallow K guard and look to then use our K guard attacks. When our opponent goes for a cross knee through, so he's managed to take one of my legs, put it to inside leg positioning, that's when we use reverse de la Riva, okay? So first off, we consider this a...",
+      "transcript_cleaned": "If Kaya was kneeling on his back leg, then I would often look to pass the leg across into the 70-30 position. If Kaya is blocking my entry to his legs by being very upper body heavy, then I'll often start to look to get into the prone armbar position and attack the arm. If we've got a standing opponent, then we're looking for De La Riva. That's our main choice of attack, standing or if they're on combat base, which means one leg up and one leg down.\n\nSo from De La Riva, there are two main options. To get here, first off, we can either sit forward and be aggressive at attaching to the leg and shooting ourselves into the leg. Or we can be on guard retention. Kaya's trying to pass around and I'm looking to grip onto his leg as he's trying to control my legs, and then I get my legs into position into De La Riva. So two main options from here, or three actually. One is to go to the modified shallow K guard like we did before. That's probably the one I do if I can't get these other two options to work.\n\nThe first thing we should do is try to tilt them down and work towards the back. So I'm going to start moving around, try to get Kaya's hips down to the mat, and then look to do the barambola. Look to take the back as his hips hit the mat. If we go back up, sometimes he just steps back and doesn't fall down, and we can look to take the back when he's standing into standing crab ride. So when Kaya is circling around towards me to prevent me getting to the back, that's often a great time to do our other main attack from De La Riva, which is to look for the wader position or modified X-guard. There we're going to make him step wide if I can grip onto this leg. If he stays standing, go modified X-guard, stretch him out, and work to get up for a sweep.\n\nWhat's more common against an advanced opponent is that as you stretch them out and they follow, Kaya steps around. As I reach here, he's going to drop down to this knee to prevent me from catching that leg for the modified X-guard. Here, we will switch to the waiter guard position. So we're going from De La Riva to waiter and upgrading position.\n\nIn summary, our main options from De La Riva were to work towards the back, try to get the hips to the mat, go for the barambola, and potentially go to the waiter if he's preventing that. So I got modified X-guard, then he drops to his knee. We've got the waiter guard position and we go back. And then the last one: if you feel stuck and can't get either of those going, we start looking to go shallow K guard and use our K guard attacks. When our opponent goes for a cross-knee throughput, so he's managed to take one of my legs and put it into inside leg positioning, that's when we use reverse De La Riva. So first off, we consider this a...",
+      "concepts": [
+        "From De La Riva the main options are to attack the back when the opponent's hips hit the mat, or to step into modified X-guard or waiter guard when he steps wide or drops to a knee; the shallow K guard is the fallback when neither works.",
+        "De La Riva is reached either by aggressively attaching to the leg and shooting in, or through guard retention while gripping the leg as he tries to control your legs."
+      ],
+      "techniques": [
+        {
+          "named_move": "Barambola",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "bottom",
+          "start_position": "de-la-riva",
+          "end_occupancy": "bottom",
+          "end_position": "back-control",
+          "technique_steps": "1. From De La Riva, tilt the opponent down and work toward his back.\n2. Get his hips down to the mat.\n3. Take the back as his hips hit the mat.",
+          "main_ideas": "Tilt him down toward the mat. Take the back the moment his hips hit.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Tilt him down toward the mat",
+            "Take the back the moment his hips hit"
+          ]
+        }
+      ],
+      "suggested_tags": []
+    },
+    {
+      "title": "Reverse De La Riva",
+      "start": 1617.311,
+      "end": 1712.599,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "De La Riva",
+      "next_chapter": "Waiter",
+      "transcript_raw": "<1598.61> potentially go to the waiter if he's preventing that. So I got modified X guard, then he drops to his knee. We've got the waiter guard position and we go back. And then the last one, if you feel like you're stuck and you can't really get either of those going, we start looking to go shallow K guard and look to then use our K guard attacks. When our opponent goes for a cross knee through, so he's managed to take one of my legs, put it to inside leg positioning, that's when we use reverse de la Riva, okay? So first off, we consider this a... <1633.23> a bit of a downgrade compared to the other guards we've covered so far. So two of our main ways of upgrading position here are actually just to return to K guard or to De La Riva. So if I'm able to, I'll often start to look to go back around the corner, get my De La Riva hook and play with two feet on the outside. Or I can potentially look to go for K guard on the far side leg. There are ways to get this on the near side leg as well. But again, two feet on the outside, consider that an upgrade. <1662.53> From Reverse De La Riva, we also have options if our opponent steps too far forward, then we can attach to that modified X guard. It's looking to attack sweeps from here. So the other main attack is actually to spin between our opponent's legs, which is from Reverse De La Riva, the invert. So main attack would be just going back to De La Riva, but the other option is that we consider our primary attack is to spin through. <1690.90> come out the back here okay so now i'm in this standing crab row position one of the finishing positions where we can work to take the back so again from reverse de la jiva our main options are to recover back to de la jiva or in towards keiger or potentially to spin underneath for the attack so the next position is the waiter position okay so we get here predominantly we get here from de la jiva yes if we go back i've got de la jiva",
+      "transcript_cleaned": "Potentially go to the waiter if he's preventing that. So I've got modified X guard, then he drops to his knee. We've got the waiter guard position and we go back. And then the last one: if you feel like you're stuck and you can't really get either of those going, we start looking to go shallow K guard and look to then use our K guard attacks. When our opponent goes for a cross knee through, so he's managed to take one of my legs and put it to inside leg positioning, that's when we use Reverse De La Riva, okay? So first off, we consider this a bit of a downgrade compared to the other guards we've covered so far. So two of our main ways of upgrading position here are actually just to return to K guard or to De La Riva. So if I'm able to, I'll often start to look to go back around the corner, get my De La Riva hook, and play with two feet on the outside. Or I can potentially look to go for K guard on the far side leg. There are ways to get this on the near side leg as well. But again, two feet on the outside, consider that an upgrade. From Reverse De La Riva, we also have options: if our opponent steps too far forward, then we can attach to that modified X guard. It's looking to attack sweeps from here. So the other main attack is actually to spin between our opponent's legs, which is from Reverse De La Riva, the invert. So the main attack would be just going back to De La Riva, but the other option is that we consider our primary attack to be spinning through, coming out the back here. Okay, so now I'm in this standing crab row position, one of the finishing positions where we can work to take the back. So again, from Reverse De La Riva, our main options are to recover back to De La Riva or in towards K guard, or potentially to spin underneath for the attack. So the next position is the waiter position. Okay, so we get here predominantly from De La Riva. Yes, if we go back, I've got De La Riva.",
+      "concepts": [
+        "Reverse De La Riva is a lower-tier defensive position used when stuck and the opponent is threatening a cross knee through; it is a downgrade, so the priority is to upgrade back to K guard or De La Riva.",
+        "From Reverse De La Riva, recover by going back around the corner to re-establish De La Riva hook with two feet on the outside, or go in toward K guard on the far-side leg.",
+        "From Reverse De La Riva, a too-far-forward opponent step allows attaching to modified X guard for sweeps.",
+        "The primary attack from Reverse De La Riva is spinning under the opponent's legs to come out behind them, reaching the standing crab row finishing position to take the back.",
+        "The waiter position is reached predominantly from De La Riva, and the chapter notes dropping to a knee into waiter guard as a route if the opponent is preventing the pass.",
+        "Modified X guard is referenced as a sweep-oriented structure reachable from Reverse De La Riva."
+      ],
+      "techniques": [
+        {
+          "named_move": "Reverse De La Riva Spin Under to Back",
+          "ruleset": "no-gi",
+          "move_type": "back-take",
+          "start_occupancy": "bottom",
+          "start_position": "de-la-riva",
+          "end_occupancy": "top",
+          "end_position": "back-control",
+          "technique_steps": "1. Start in Reverse De La Riva against the opponent's cross knee through, with their leg inside my leg positioning. 2. Spin between the opponent's legs, passing underneath. 3. Come out the back of the opponent, reaching standing crab row. 4. Finish by working to take the back.",
+          "main_ideas": "Spin under the legs rather than recovering. Come out the back. Take the back from standing crab row.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Spin under the legs rather than recovering",
+            "Come out the back",
+            "Take the back from standing crab row"
+          ]
+        }
+      ],
+      "suggested_tags": [
+        "it is a downgrade",
+        "From Reverse De La Riva"
+      ]
+    },
+    {
+      "title": "Waiter",
+      "start": 1712.599,
+      "end": 1785.587,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Reverse De La Riva",
+      "next_chapter": "Single X And X Guard",
+      "transcript_raw": "<1690.90> come out the back here okay so now i'm in this standing crab row position one of the finishing positions where we can work to take the back so again from reverse de la jiva our main options are to recover back to de la jiva or in towards keiger or potentially to spin underneath for the attack so the next position is the waiter position okay so we get here predominantly we get here from de la jiva yes if we go back i've got de la jiva <1727.98> I start to hook this leg, reach for the leg, kaya drops down on his knee and I roll back into the waiter position. So this one, two major options from the waiter. One is to go to a leg entanglement and the other is to go to the back. So I can attach the leg entanglement here and start working out into X guard, potentially single leg X, potentially into 70-30 where we pass the leg across. The other one, <1757.78> is that we spin out towards the back. So because we're underneath our opponent, I can start to spin through and start to look to take the back. So again, the way to guard position, we usually get to it from De La Jiva when our opponent drops their knee. And from here, we're usually looking to get to the legs, leg entanglement, or to spin out and look to take the back. For Single Leg X, we're going to be playing it mostly with our foot on the inside as a hook and our knee nice and tight.",
+      "transcript_cleaned": "Come out the back here. Okay, so now I'm in this standing crab row position, one of the finishing positions where we can work to take the back. So again, from reverse De La Riva, our main options are to recover back to De La Riva, or in towards Kiger, or potentially to spin underneath for the attack. The next position is the waiter position. We get here predominantly from De La Riva. If we go back, I've got De La Riva. I start to hook this leg, reach for the leg, Kaya drops down on his knee, and I roll back into the waiter position. So from the waiter there are two major options. One is to go to a leg entanglement, and the other is to go to the back. I can attach the leg entanglement here and start working out into X guard, potentially single leg X, potentially into 70-30 where we pass the leg across. The other is that we spin out towards the back. Because we're underneath our opponent, I can start to spin through and look to take the back. So again, the way to get to guard position, we usually get to it from De La Riva when our opponent drops their knee. From here, we're usually looking to get to the legs, leg entanglement, or to spin out and look to take the back. For single leg X, we're going to be playing it mostly with our foot on the inside as a hook and our knee nice and tight.",
+      "concepts": [
+        "The waiter position is a finishing position reached from De La Riva when the opponent drops a knee, leading to either a leg entanglement or a back take."
+      ],
+      "techniques": [
+        {
+          "named_move": "De La Riva to Waiter",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "bottom",
+          "start_position": "de-la-riva",
+          "end_occupancy": "bottom",
+          "end_position": "waiter*",
+          "technique_steps": "1. From De La Riva, hook the leg and reach for the leg.\n2. When the opponent drops their knee, roll back underneath into the waiter position.",
+          "main_ideas": "Hook and reach for the leg.\nRoll back when the knee drops.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Hook and reach for the leg",
+            "Roll back when the knee drops"
+          ]
+        }
+      ],
+      "suggested_tags": []
+    },
+    {
+      "title": "Single X And X Guard",
+      "start": 1785.587,
+      "end": 1932.375,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Waiter",
+      "next_chapter": "70 30 And 50 50",
+      "transcript_raw": "<1757.78> is that we spin out towards the back. So because we're underneath our opponent, I can start to spin through and start to look to take the back. So again, the way to guard position, we usually get to it from De La Jiva when our opponent drops their knee. And from here, we're usually looking to get to the legs, leg entanglement, or to spin out and look to take the back. For Single Leg X, we're going to be playing it mostly with our foot on the inside as a hook and our knee nice and tight. <1796.30> One of the main ways we're going to get here in this series is from the waiter position. So Kai has dropped to his knee. As I get to waiter, I can take the leg over the top and into single leg X. Other ways we might get there is from K guard. Sometimes we get to K guard, scoot underneath, and we can get into single leg X or X guard, which is basically when... So we've got single X is basically... <1824.08> when I've got an overhook and I'm a little more attached to the near leg. And X-guards when I have an underhook on the leg and I tend to be more attached to the far leg. Generally, it's an upgrade to go from single leg X into X-guard. So that's one of the main things you want to do when we get here is start to work into X-guard. So two major attacks we're going to look for from single leg X and X-guard. One is three major attacks. <1852.75> getting up and sweeping. So if I can just off balance when I've got the leg on the shoulder or even with an overhook, better on the shoulder again. If I can off balance and start to build my base up, I have great ability now to chase Kaia down for a take down. That's going to be the main thing, one of the main things we look for. If he's standing up and I get control of both legs, or I get the ability to tilt him backwards, we can start doing lumberjack sweeps, tilting them back to come on top. <1885.07> And the other option is to look to take the back. If I can ever make this leg light, I get the ability to now feed it across into 70-30. This is starting to take us more towards the back and start to improve our position. So in summary, single leg X, we mostly get here from the waiter or from something like K guard into X guard. It'd be an upgrade if we go to X guard. So I managed to go to X guard and improve my positioning. <1914.11> And three main attack options. We can tilt them backwards. We can knock their weight down. So if I can start to get Kaya's hands to the mat, they start to get up. And if I can make this leg light, I can start feeding it across my body, improve my position to 70-30. So we then have our next set of positions, 50-50 and 70-30. So 50-50 is really when, see how I've got the line of...",
+      "transcript_cleaned": "What we're going to do is spin out towards the back. Because we're underneath our opponent, I can start to spin through and look to take the back. Again, the way to get to guard position, we usually arrive from De La Jiva when our opponent drops their knee. From here, we're usually looking to get to the legs, leg entanglement, or to spin out and look to take the back. For Single Leg X, we're going to play it mostly with our foot on the inside as a hook and our knee nice and tight.\n\nOne of the main ways we're going to get here in this series is from the waiter position. So Kai has dropped to his knee. As I get to waiter, I can take the leg over the top and into single leg X. Other ways we might get there is from K guard. Sometimes we get to K guard, scoot underneath, and we can get into single leg X or X guard. Single X is basically when I've got an overhook and I'm a little more attached to the near leg. X guard is when I have an underhook on the leg and I tend to be more attached to the far leg. Generally, it's an upgrade to go from single leg X into X guard. So that's one of the main things you want to do when we get here: start to work into X guard.\n\nThere are two major attacks we're going to look for from single leg X and X guard, plus a third option. The first is getting up and sweeping. If I can off-balance him when I've got the leg on the shoulder, or even with an overhook (better on the shoulder again), and start to build my base up, I have great ability to chase Kai down for a takedown. That's one of the main things we look for. If he's standing up and I get control of both legs, or I get the ability to tilt him backwards, we can start doing lumberjack sweeps, tilting him back to come on top. The other option is to look to take the back. If I can ever make this leg light, I can feed it across into 70-30. This starts to take us more towards the back and improves our position.\n\nIn summary: with single leg X, we mostly get here from the waiter or from something like K guard into X guard. It's an upgrade if we go to X guard. So if I manage to go to X guard, I improve my positioning. There are three main attack options. We can tilt them backwards. We can knock their weight down; if I can start to get Kai's hands to the mat, they start to get up. And if I can make this leg light, I can start feeding it across my body and improve my position to 70-30.\n\nWe then have our next set of positions, 50-50 and 70-30. So 50-50 is really when, see how I've got the line of",
+      "concepts": [
+        "Single X is the entry point from waiter or K guard, and moving from single X into X guard is an upgrade in positioning.",
+        "Single X is an overhook with more attachment to the near leg; X guard is an underhook on the leg with more attachment to the far leg.",
+        "Three attack options from single X and X guard: sweep by off-balancing the standing opponent, knock their weight down to their hands, or make the leg light and feed it across into 70-30 to improve position toward the back."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "knock their weight down to their hands"
+      ]
+    },
+    {
+      "title": "70 30 And 50 50",
+      "start": 1932.375,
+      "end": 2121.33,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Single X And X Guard",
+      "next_chapter": "End Stage Positions",
+      "transcript_raw": "<1914.11> And three main attack options. We can tilt them backwards. We can knock their weight down. So if I can start to get Kaya's hands to the mat, they start to get up. And if I can make this leg light, I can start feeding it across my body, improve my position to 70-30. So we then have our next set of positions, 50-50 and 70-30. So 50-50 is really when, see how I've got the line of... <1947.98> Kaya's knee court and he's also got my knee court. So we're kind of in a 50-50 position with our legs, although he's standing and I'm down. Then there's 70-30 where I tend to have a hook and I tend to take my knee line free. So I've technically still got Kaya's leg. I can attack his leg. I've usually threaded this leg through. I can be on my right hip here or I can be on my left as we'll see later. I can be out here too. <1977.90> Generally, it's an upgrade to go to 70-30 from 50-50, right? It's just a little safer on my own leg if I can start to drop down here and I still have many of the attacks available. To get here, one of the main ways is from K guard into backside 50-50 and our opponent spins through. Okay, so we go back. If I go K guard, I go into backside 50-50. Kaya does a big back step. All right, and we end up in either... Let's start getting up now. <2011.36> So we end up in either 70-30 or 50-50 from here. So this is like a continuation of that. Other ways to get here are through reverse de la Riva. So it comes with a knee cut. I extend and shoot my leg back underneath. So I'm kind of inverting to get into the position. 70-30 we'll often get to from K-Guard as well just by passing the leg across. If we get to here, I can pass the leg across the body. <2042.45> I now have the 70-30 position. This can also be achieved from waiter or single leg X. Again, we've got the leg almost to the leg entanglement position. We just start to pass the leg across and we're in this position. There are quite a few attacks you can do from here. I'm just going to cover two for now. Generally, if I'm on my right side, I'm going to look to invert and capture the heel. From here, I'm going to be looking to roll through, capture the heel block in backside 50-50. <2074.16> If I'm on my left hip, it's a bit harder to capture the heel hook. There is a way, but usually I'm going to be looking to extend and start to stand up, looking to take the back or consolidate the sweep. There is an option again to spin through though and look for the backs of 50-50 finish. So in summary, from 50-50 and 70-30, if we're in 50-50, we're often looking to... <2103.98> get to the 70-30 position against someone who's standing from there if we're on our right hip we're looking to invert through attack the heel hook if we get on our left hip then we're looking to either get up or start to work through for the backside 50-50 heel hook so just the finishing positions now so backside 50-50 we're just going to go through the main single options for each the finishing position backside 50-50 we're looking for the",
+      "transcript_cleaned": "And three main attack options. We can tilt them backwards. We can knock their weight down. So if I can start to get Kaya's hands to the mat, they start to get up. And if I can make this leg light, I can start feeding it across my body, improve my position to 70-30. So we then have our next set of positions, 50-50 and 70-30. So 50-50 is really when you see how I've got the line of Kaya's knee court, and he's also got my knee court. So we're kind of in a 50-50 position with our legs, although he's standing and I'm down. Then there's 70-30, where I tend to have a hook and I tend to take my knee line free. So I've technically still got Kaya's leg. I can attack his leg. I've usually threaded this leg through. I can be on my right hip here or I can be on my left, as we'll see later. I can be out here too. Generally, it's an upgrade to go to 70-30 from 50-50, right? It's just a little safer on my own leg if I can start to drop down here, and I still have many of the attacks available. To get here, one of the main ways is from K guard into backside 50-50, and our opponent spins through. Okay, so we go back. If I go K guard, I go into backside 50-50. Kaya does a big back step. All right, and we end up in either 70-30 or 50-50. Let's start getting up now. So we end up in either 70-30 or 50-50 from here. So this is like a continuation of that. Other ways to get here are through reverse de la Riva. It comes with a knee cut. I extend and shoot my leg back underneath, so I'm kind of inverting to get into the position. 70-30 we'll often get to from K-Guard as well, just by passing the leg across. If we get to here, I can pass the leg across the body. I now have the 70-30 position. This can also be achieved from waiter or single leg X. Again, we've got the leg almost to the leg entanglement position. We just start to pass the leg across and we're in this position. There are quite a few attacks you can do from here. I'm just going to cover two for now. Generally, if I'm on my right side, I'm going to look to invert and capture the heel. From here, I'm going to be looking to roll through, capture the heel block in backside 50-50. If I'm on my left hip, it's a bit harder to capture the heel hook. There is a way, but usually I'm going to be looking to extend and start to stand up, looking to take the back or consolidate the sweep. There is an option again to spin through, though, and look for the backs of 50-50 finish. So in summary, from 50-50 and 70-30, if we're in 50-50, we're often looking to get to the 70-30 position against someone who's standing. From there, if we're on our right hip, we're looking to invert through and attack the heel hook. If we get on our left hip, then we're looking to either get up or start to work through for the backside 50-50 heel hook. So just the finishing positions now. So backside 50-50, we're just going to go through the main single options for each. The finishing position, backside 50-50, we're looking for the",
+      "concepts": [
+        "50-50 and 70-30 are the two positions from which K-guard attacks on the leg are set up; moving from 50-50 to 70-30 is an upgrade that keeps the attacker's own knee safer while retaining leg attacks.",
+        "The 70-30 position is reached by making the opponent's leg light (lowering their weight) and feeding the leg across the body, rather than forcing it.",
+        "Choice of attack from 70-30 depends on which hip the attacker sits on: right hip favors inverting to a heel hook, left hip favors extending to stand for a back take or sweep consolidation, or spinning through to backside 50-50."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "rather than forcing it",
+        "or spinning through to backside 50-50"
+      ]
+    },
+    {
+      "title": "End Stage Positions",
+      "start": 2121.33,
+      "end": 2178.952,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "70 30 And 50 50",
+      "next_chapter": "Preparing To Invert - Flexibility",
+      "transcript_raw": "<2103.98> get to the 70-30 position against someone who's standing from there if we're on our right hip we're looking to invert through attack the heel hook if we get on our left hip then we're looking to either get up or start to work through for the backside 50-50 heel hook so just the finishing positions now so backside 50-50 we're just going to go through the main single options for each the finishing position backside 50-50 we're looking for the <2138.45> inside heel hook for the finish. Standing crab-rad, so taking this leg across, we're going to be looking to pull our opponent in, extend and take the back. The bolo position, we've knocked our opponent's hips down to the mat. We will be looking to take the back using the beren bolo. So coming up over the top, rolling through and looking to take the back. And the prone arm bar, well, we're going to be looking to finish with the prone arm bar. We'll be looking to kick our opponent. <2170.32> leg out and start to attack that arm okay so there are finishing positions we're leading into those positions from the guards we're playing an important movement in this series is the invert and for some people trying to learn to invert can actually be quite difficult especially if you're not flexible so um first off i'll say if you're not flexible then maybe spend a bit of time stretching before you start doing the inverted movements you want to make sure you've got the",
+      "transcript_cleaned": "Get to the 70-30 position against someone who's standing. From there, if we're on our right hip, we're looking to invert through to attack the heel hook. If we get on our left hip, we're looking to either get up or start to work through for the backside 50-50 heel hook.\n\nSo, just the finishing positions now. From backside 50-50, we're going to go through the main single options for each finishing position. From backside 50-50, we're looking for the inside heel hook as the finish.\n\nStanding crab ride: taking this leg across, we're going to pull our opponent in, extend, and take the back.\n\nBolo position: we've knocked our opponent's hips down to the mat. We'll be looking to take the back using the Beren bolo. So coming up over the top, rolling through, and looking to take the back.\n\nProne armbar: we're going to finish with the prone armbar. We'll be looking to kick our opponent's leg out and start to attack that arm.\n\nOkay, so those are the finishing positions. We're leading into those positions from the guards. An important movement in this series is the invert, and for some people, trying to learn to invert can be quite difficult, especially if you're not flexible. So first off, I'll say if you're not flexible, maybe spend a bit of time stretching before you start doing the inverted movements. You want to make sure you've got the",
+      "concepts": [
+        "From 70-30 against a standing opponent, a right-hip base inverts toward the heel hook, while a left-hip base either stands up or works through to the backside 50-50 heel hook.",
+        "Backside 50-50 is the launch point for several finishing positions, with the inside heel hook as one finish.",
+        "Flexibility limits many inverted movements, so stretching before practicing inversions can make learning them easier."
+      ],
+      "techniques": [
+        {
+          "named_move": "Standing crab ride",
+          "ruleset": "no-gi",
+          "move_type": "transition",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "top",
+          "end_position": "back-control",
+          "technique_steps": "1. From backside 50-50, take the leg across.\n2. Pull the opponent in.\n3. Extend.\n4. Take the back.",
+          "main_ideas": "Take the leg across. Pull the opponent in. Extend and take the back.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Take the leg across",
+            "Pull the opponent in",
+            "Extend and take the back"
+          ]
+        },
+        {
+          "named_move": "Beren bolo back take",
+          "ruleset": "no-gi",
+          "move_type": "back-take",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "top",
+          "end_position": "back-control",
+          "technique_steps": "1. Knock the opponent's hips down to the mat.\n2. Come up over the top.\n3. Roll through.\n4. Take the back.",
+          "main_ideas": "Knock the hips down. Come over the top and roll through. Take the back.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Knock the hips down",
+            "Come over the top and roll through",
+            "Take the back"
+          ]
+        },
+        {
+          "named_move": "Prone armbar from backside 50-50",
+          "ruleset": "no-gi",
+          "move_type": "submission",
+          "start_occupancy": "bottom",
+          "start_position": "open-guard",
+          "end_occupancy": "",
+          "end_position": "armbar",
+          "technique_steps": "1. Kick the opponent's leg out.\n2. Attack the arm.\n3. Finish with the prone armbar.",
+          "main_ideas": "Kick the leg out. Attack the arm. Finish the prone armbar.",
+          "source_time_ranges": [],
+          "suggested_tags": [
+            "Kick the leg out",
+            "Attack the arm",
+            "Finish the prone armbar"
+          ]
+        }
+      ],
+      "suggested_tags": [
+        "From 70-30 against a standing opponent",
+        "a right-hip base inverts toward the heel hook",
+        "with the inside heel hook as one finish",
+        "Flexibility limits many inverted movements"
+      ]
+    },
+    {
+      "title": "Preparing To Invert - Flexibility",
+      "start": 2178.952,
+      "end": 2298.312,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "End Stage Positions",
+      "next_chapter": "Solo Drill",
+      "transcript_raw": "<2170.32> leg out and start to attack that arm okay so there are finishing positions we're leading into those positions from the guards we're playing an important movement in this series is the invert and for some people trying to learn to invert can actually be quite difficult especially if you're not flexible so um first off i'll say if you're not flexible then maybe spend a bit of time stretching before you start doing the inverted movements you want to make sure you've got the <2208.24> right range of motion so you don't actually get injured. Okay, so a good test for this is if I roll back, if I can touch my feet to the mat, so see my feet touching the mat here, and I can lift my head up off the ground, that means my neck is not taking strength. If I'm not flexible enough, and I'm just gonna do it off angle so I can keep talking, but let's say I'm not flexible enough and I have to start putting weight through my head so I can't actually lift my head up to get my feet to the ground, or even if I can't get my feet to the ground, <2237.94> then that means when I try to invert, if someone stacks me, I could put a lot of pressure on my neck, which is probably the, we have to be careful of our whole spine, but the neck's probably the one that we need to be particularly careful with the invert, although we still need to be worried about our lower back as well. Okay, so ideally what you do is you get good flexible hamstrings. The better my hamstrings, which is the ability to pull my knee to my chest and my foot away from my butt, the more I can go this way, the quicker my foot, <2267.46> can hit the mat and my hips don't have to lift I get stacked list okay the worse my hamstring the more my foot's gonna be bent like this the more my back and my neck get jammed up when I start to get stacked okay so one of the main things we can do is stretch our hamstrings so the knees straight feet back because this is actually the same sort of posture that we're talking about my toes coming back to hit the mat okay so toes back legs straight trying to reach as far as we can this way and try to <2295.74> build up over time, good handstring flexibility. So for the invert movement ourself, we need to actually get good at the movement for the invert. I'm going to roll to my side a little bit. I'm going to tuck my elbow in. It's really important your elbow is in. If your elbow is open, it's going to stop you. It's like a block to stop my shoulders and my head going in. So my elbow has to be tucked by my side. When I roll forward, I actually want my elbow behind my back like that. So you can see.",
+      "transcript_cleaned": "Leg out and start to attack that arm. Okay, so there are finishing positions, and we're leading into those positions from the guards. An important movement in this series is the invert, and for some people, trying to learn to invert can actually be quite difficult, especially if you're not flexible. So first off, if you're not flexible, maybe spend a bit of time stretching before you start doing the inverted movements. You want to make sure you've got the right range of motion so you don't actually get injured.\n\nOkay, a good test for this: if I roll back and I can touch my feet to the mat, so my feet touching the mat here, and I can lift my head up off the ground, that means my neck is not taking strength. If I'm not flexible enough, and I'm just going to do it off angle so I can keep talking, let's say I'm not flexible enough and I have to start putting weight through my head, so I can't actually lift my head up to get my feet to the ground, or even if I can't get my feet to the ground, then when I try to invert and someone stacks me, I could put a lot of pressure on my neck. We have to be careful of our whole spine, but the neck is probably the one we need to be particularly careful with on the invert, although we still need to be worried about our lower back as well.\n\nOkay, so ideally what you do is get good, flexible hamstrings. The better my hamstrings, meaning the ability to pull my knee to my chest and my foot away from my butt, the more I can go this way, the quicker my foot can hit the mat, and my hips don't have to lift, so I don't get stacked. If my hamstrings are worse, my foot is going to be bent like this, and my back and neck get jammed up when I start to get stacked. So one of the main things we can do is stretch our hamstrings: knees straight, feet back, because this is actually the same posture we're talking about, my toes coming back to hit the mat. Toes back, legs straight, trying to reach as far as we can this way, and build up good hamstring flexibility over time.\n\nFor the invert movement itself, we need to actually get good at the movement. I'm going to roll to my side a little bit. I'm going to tuck my elbow in. It's really important that your elbow is in. If your elbow is open, it's going to stop you. It's like a block to stop my shoulders and my head going in. So my elbow has to be tucked by my side. When I roll forward, I actually want my elbow behind my back like that. So you can see.",
+      "concepts": [
+        "Inverting safely depends on flexibility, especially hamstring range of motion, so the neck and lower back are not loaded when stacked.",
+        "A test for readiness: roll back, touch both feet to the mat, and lift the head off the ground without the neck taking weight.",
+        "Hamstring flexibility lets the foot reach the mat quickly so the hips do not need to lift, reducing the chance of being stacked.",
+        "Keep the elbow tucked to the side during the invert; an open elbow blocks the shoulders and head from going through."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "Inverting safely depends on flexibility",
+        "especially hamstring range of motion",
+        "A test for readiness: roll back",
+        "touch both feet to the mat",
+        "reducing the chance of being stacked"
+      ]
+    },
+    {
+      "title": "Solo Drill",
+      "start": 2298.312,
+      "end": 2471.176,
+      "instructor": "Lachlan Giles",
+      "instructional": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles",
+      "volume": "No Gi Open Guard Volume 1 K Guard by Lachlan Giles - S01E02 - Volume 2.mp4",
+      "previous_chapter": "Preparing To Invert - Flexibility",
+      "next_chapter": "",
+      "transcript_raw": "<2295.74> build up over time, good handstring flexibility. So for the invert movement ourself, we need to actually get good at the movement for the invert. I'm going to roll to my side a little bit. I'm going to tuck my elbow in. It's really important your elbow is in. If your elbow is open, it's going to stop you. It's like a block to stop my shoulders and my head going in. So my elbow has to be tucked by my side. When I roll forward, I actually want my elbow behind my back like that. So you can see. <2329.52> let's go from elbow in front to elbow behind my back okay so i'm starting to turn on my side and putting my bottom leg the toes on the mat like this okay so as you put your toes on the mat your hips start to lift and i want you to take your head at this point so shoulders gone down i'll put my elbow behind i start to lift my hips and i'm going to bring my head towards my legs okay <2358.26> As I bring my head towards my legs, I push off these toes to bring my hips up. Like this. Okay. So you'll see that's going to take me pretty much so that both shoulders end up flat on the ground. Okay. So again, I'm on one shoulder. As I lift my hips up and my head goes in, I have to be looking up. Okay. So like look up at the roof. Okay. Not like hip escape. Okay. I'm not pushing my hips away, but I'm pushing my hips up and my head's going through. And I get both shoulders on the mat. <2389.95> So I'm basically half at the halfway point here. I'm just going to do the exact opposite movement now, but continuing through. So I'm going to put my toes on the mat, elbow is going to come from behind to in front as I roll to my back. And then I can do the same thing the other side, if you look at it from this side. So I turn to the side, bring my elbow behind my back, bring my shoulder forward, toes on the mat, hips come up, my head comes in, and I go to my shoulders. <2420.46> from here rolling back through elbow ends up back in front i've come out to the other side all right so this is a drill you should do and practice um probably the biggest mistake people make is that they they go like hip escape or that they get here and they kind of roll through letting the hips drop okay what you want to do is keep your hips up and over okay so keep your feet close to the ground <2451.28> Roll your hips from one side to the other and then start to drop through onto the other side.",
+      "transcript_cleaned": "Build up over time, good handstring flexibility. So for the invert movement ourselves, we need to actually get good at the movement for the invert. I'm going to roll to my side a little bit. I'm going to tuck my elbow in. It's really important your elbow is in. If your elbow is open, it's going to stop you. It's like a block to stop my shoulders and my head going in. So my elbow has to be tucked by my side. When I roll forward, I actually want my elbow behind my back like that, so you can see. Let's go from elbow in front to elbow behind my back. Okay, so I'm starting to turn on my side and putting my bottom leg, the toes, on the mat like this. Okay, so as you put your toes on the mat, your hips start to lift, and I want you to take your head at this point. Shoulders gone down, I'll put my elbow behind, I start to lift my hips, and I'm going to bring my head towards my legs. Okay. As I bring my head towards my legs, I push off these toes to bring my hips up, like this. Okay. So you'll see that's going to take me pretty much so that both shoulders end up flat on the ground. Okay. So again, I'm on one shoulder. As I lift my hips up and my head goes in, I have to be looking up. Okay, so like look up at the roof. Okay. Not like a hip escape. I'm not pushing my hips away, but I'm pushing my hips up and my head's going through, and I get both shoulders on the mat. So I'm basically at the halfway point here. I'm just going to do the exact opposite movement now, but continuing through. So I'm going to put my toes on the mat, elbow is going to come from behind to in front as I roll to my back. And then I can do the same thing the other side. If you look at it from this side, I turn to the side, bring my elbow behind my back, bring my shoulder forward, toes on the mat, hips come up, my head comes in, and I go to my shoulders. From here, rolling back through, elbow ends up back in front. I've come out to the other side. All right, so this is a drill you should do and practice. Probably the biggest mistake people make is that they go like a hip escape, or that they get here and kind of roll through, letting the hips drop. Okay, what you want to do is keep your hips up and over. Okay, so keep your feet close to the ground. Roll your hips from one side to the other, and then start to drop through onto the other side.",
+      "concepts": [
+        "Elbow must stay tucked to the side during the roll; an open elbow blocks the shoulders and head from coming through.",
+        "Lift the hips by pushing off the toes so the head can travel toward the legs and both shoulders end up flat, looking up at the ceiling.",
+        "Keep hips up and over and feet close to the ground; avoid dropping hips or rolling like a hip escape."
+      ],
+      "techniques": [],
+      "suggested_tags": [
+        "looking up at the ceiling"
+      ]
+    }
+  ],
+  "language": "en"
+}

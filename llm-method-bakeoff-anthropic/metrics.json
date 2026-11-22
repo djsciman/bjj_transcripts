@@ -1,0 +1,152 @@
+{
+  "providers": {
+    "one-call": {
+      "cleaned_chapters": 106,
+      "median_raw_cover": 0.8206440236647385,
+      "median_novel_frac": 0.07250948658163033,
+      "median_cleaned_raw_ratio": 0.7317417864766671,
+      "leftover_timestamps": 0,
+      "out_of_bounds_ranges": 54,
+      "duplicate_named_moves": 1,
+      "starred_fields": 460,
+      "empty_extract_on_move_title": 9,
+      "technique_count_mean": 1.1415094339622642,
+      "zero_technique_chapters": 17
+    },
+    "staged": {
+      "cleaned_chapters": 106,
+      "median_raw_cover": 0.9544455149583735,
+      "median_novel_frac": 0.024911347517730498,
+      "median_cleaned_raw_ratio": 0.9374085692705637,
+      "leftover_timestamps": 0,
+      "out_of_bounds_ranges": 2,
+      "duplicate_named_moves": 0,
+      "starred_fields": 88,
+      "empty_extract_on_move_title": 8,
+      "technique_count_mean": 1.349056603773585,
+      "zero_technique_chapters": 19
+    }
+  },
+  "disagreements": [
+    {
+      "path": "Galvao Style Back Attacks by Mica Galvao/Season 01/Galvao Style Back Attacks by Mica Galvao - S01E02 - Volume 2.json",
+      "title": "Mount To The Back",
+      "mean_pairwise_f1": 0.4618556701030927,
+      "pair_f1": {
+        "one-call/staged": 0.4618556701030927
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Butterfly by Marcelo Garcia/Season 01/Butterfly by Marcelo Garcia - S01E03 - Volume 3.json",
+      "title": "BREAKING POSTURE TO GET UNDERHOOKS",
+      "mean_pairwise_f1": 0.5088757396449705,
+      "pair_f1": {
+        "one-call/staged": 0.5088757396449705
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Arm Bars Enter The System by John Danaher/Season 01/Arm Bars Enter The System by John Danaher - S01E01 - Arm Bar.json",
+      "title": "3 Central Problem Opponent on Back",
+      "mean_pairwise_f1": 0.6112956810631229,
+      "pair_f1": {
+        "one-call/staged": 0.6112956810631229
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Arm Bars Enter The System by John Danaher/Season 01/Arm Bars Enter The System by John Danaher - S01E01 - Arm Bar.json",
+      "title": "Speed Based Juji Gatame",
+      "mean_pairwise_f1": 0.6173633440514469,
+      "pair_f1": {
+        "one-call/staged": 0.6173633440514469
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Galvao Style Back Attacks by Mica Galvao/Season 01/Galvao Style Back Attacks by Mica Galvao - S01E02 - Volume 2.json",
+      "title": "Half Guard Back Take",
+      "mean_pairwise_f1": 0.6607142857142858,
+      "pair_f1": {
+        "one-call/staged": 0.6607142857142858
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Passing Modern Guard by Andre Galvao/Season 01/Passing Modern Guard by Andre Galvao - S01E06 - Volume 6.json",
+      "title": "Side Smash against Lapel Lasso",
+      "mean_pairwise_f1": 0.6678507992895204,
+      "pair_f1": {
+        "one-call/staged": 0.6678507992895204
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Systematically Attacking From Half Guard by Gordon Ryan/Season 01/Systematically Attacking From Half Guard by Gordon Ryan - S01E04 - Volume 4.json",
+      "title": "Partner Postures Out of Arm Drag Entering Far Leg Outside Ashi",
+      "mean_pairwise_f1": 0.6921443736730362,
+      "pair_f1": {
+        "one-call/staged": 0.6921443736730362
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Chokes No Gi by Lachlan Giles/Season 01/Chokes No Gi by Lachlan Giles - S01E02 - Volume 2.json",
+      "title": "Entry and proper mechanics",
+      "mean_pairwise_f1": 0.6989795918367347,
+      "pair_f1": {
+        "one-call/staged": 0.6989795918367347
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Chokes No Gi by Lachlan Giles/Season 01/Chokes No Gi by Lachlan Giles - S01E02 - Volume 2.json",
+      "title": "Troubleshooting the mounted guillotine",
+      "mean_pairwise_f1": 0.7320261437908496,
+      "pair_f1": {
+        "one-call/staged": 0.7320261437908496
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    },
+    {
+      "path": "Down Under Leg Attacks by Craig Jones/Season 01/Down Under Leg Attacks by Craig Jones - S01E01 - Volume 1.json",
+      "title": "Countering the running escape",
+      "mean_pairwise_f1": 0.7401574803149606,
+      "pair_f1": {
+        "one-call/staged": 0.7401574803149606
+      },
+      "providers": [
+        "one-call",
+        "staged"
+      ]
+    }
+  ]
+}

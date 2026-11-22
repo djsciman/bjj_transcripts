@@ -1,0 +1,195 @@
+{
+  "providers": {
+    "xai": {
+      "cleaned_chapters": 58,
+      "median_raw_cover": 0.40481575723306007,
+      "median_novel_frac": 0.1098780487804878,
+      "median_cleaned_raw_ratio": 0.25345506169982607,
+      "leftover_timestamps": 0,
+      "out_of_bounds_ranges": 15,
+      "duplicate_named_moves": 5,
+      "starred_fields": 88,
+      "empty_extract_on_move_title": 18,
+      "technique_count_mean": 0.6724137931034483,
+      "zero_technique_chapters": 26
+    },
+    "openai": {
+      "cleaned_chapters": 58,
+      "median_raw_cover": 0.6654289622825874,
+      "median_novel_frac": 0.0770979020979021,
+      "median_cleaned_raw_ratio": 0.5575713789150123,
+      "leftover_timestamps": 0,
+      "out_of_bounds_ranges": 36,
+      "duplicate_named_moves": 11,
+      "starred_fields": 235,
+      "empty_extract_on_move_title": 4,
+      "technique_count_mean": 1.4137931034482758,
+      "zero_technique_chapters": 10
+    },
+    "anthropic": {
+      "cleaned_chapters": 58,
+      "median_raw_cover": 0.8179671244277986,
+      "median_novel_frac": 0.0830725251977624,
+      "median_cleaned_raw_ratio": 0.698177502894262,
+      "leftover_timestamps": 0,
+      "out_of_bounds_ranges": 30,
+      "duplicate_named_moves": 1,
+      "starred_fields": 280,
+      "empty_extract_on_move_title": 5,
+      "technique_count_mean": 1.1724137931034482,
+      "zero_technique_chapters": 11
+    }
+  },
+  "disagreements": [
+    {
+      "path": "Closed Guard BJJ Fundamentals - Go Further Faster by John Danaher/Season 01/Closed Guard BJJ Fundamentals - Go Further Faster by John Danaher - S01E03 - Side-Scissor.json",
+      "title": "The Side Scissor: Elbow Across The Centerline - Converting a Closed Guard to a Side Scissor",
+      "mean_pairwise_f1": 0.4246258019674831,
+      "pair_f1": {
+        "anthropic/openai": 0.4796854521625164,
+        "anthropic/xai": 0.28487518355359764,
+        "openai/xai": 0.5093167701863354
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Galvao Style Back Attacks by Mica Galvao/Season 01/Galvao Style Back Attacks by Mica Galvao - S01E02 - Volume 2.json",
+      "title": "Turtle - Back Exposure On Neck Pressure",
+      "mean_pairwise_f1": 0.4901377848451914,
+      "pair_f1": {
+        "anthropic/openai": 0.7706422018348624,
+        "anthropic/xai": 0.34408602150537637,
+        "openai/xai": 0.3556851311953353
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Butterfly by Marcelo Garcia/Season 01/Butterfly by Marcelo Garcia - S01E03 - Volume 3.json",
+      "title": "BREAKING POSTURE TO GET UNDERHOOKS",
+      "mean_pairwise_f1": 0.5079315030185239,
+      "pair_f1": {
+        "anthropic/openai": 0.5799256505576208,
+        "anthropic/xai": 0.4409448818897638,
+        "openai/xai": 0.5029239766081871
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Systematically Attacking From Half Guard by Gordon Ryan/Season 01/Systematically Attacking From Half Guard by Gordon Ryan - S01E04 - Volume 4.json",
+      "title": "Extreme Staller Pumping the Legs to Create Opportunity",
+      "mean_pairwise_f1": 0.5108389759213944,
+      "pair_f1": {
+        "anthropic/openai": 0.8826025459688827,
+        "anthropic/xai": 0.33644859813084116,
+        "openai/xai": 0.3134657836644592
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Systematically Attacking From Half Guard by Gordon Ryan/Season 01/Systematically Attacking From Half Guard by Gordon Ryan - S01E04 - Volume 4.json",
+      "title": "Key Differences Between Locking a Kimura (Butterfly Half) Versus a Knee Shield",
+      "mean_pairwise_f1": 0.5182085350729535,
+      "pair_f1": {
+        "anthropic/openai": 0.49103942652329746,
+        "anthropic/xai": 0.44029850746268656,
+        "openai/xai": 0.6232876712328766
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "The Battle Tested Half Guard by Bernardo Faria/Season 01/The Battle Tested Half Guard by Bernardo Faria - S01E02 - Volume 2.json",
+      "title": "Deep Half Guard Setup From Z Guard",
+      "mean_pairwise_f1": 0.5225904032110928,
+      "pair_f1": {
+        "anthropic/openai": 0.8226600985221676,
+        "anthropic/xai": 0.36111111111111105,
+        "openai/xai": 0.38399999999999995
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Passing Modern Guard by Andre Galvao/Season 01/Passing Modern Guard by Andre Galvao - S01E06 - Volume 6.json",
+      "title": "Side Smash against Lapel Lasso",
+      "mean_pairwise_f1": 0.5273758847274003,
+      "pair_f1": {
+        "anthropic/openai": 0.6288032454361054,
+        "anthropic/xai": 0.3903614457831326,
+        "openai/xai": 0.5629629629629629
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Down Under Leg Attacks by Craig Jones/Season 01/Down Under Leg Attacks by Craig Jones - S01E01 - Volume 1.json",
+      "title": "Single leg x position",
+      "mean_pairwise_f1": 0.5303317673250947,
+      "pair_f1": {
+        "anthropic/openai": 0.5743073047858942,
+        "anthropic/xai": 0.44011142061281333,
+        "openai/xai": 0.5765765765765766
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Butterfly by Marcelo Garcia/Season 01/Butterfly by Marcelo Garcia - S01E03 - Volume 3.json",
+      "title": "PUSH TO CREATE A REACTION AND CAUSE AN OPENING",
+      "mean_pairwise_f1": 0.5418547956230746,
+      "pair_f1": {
+        "anthropic/openai": 0.6089238845144357,
+        "anthropic/xai": 0.4615384615384616,
+        "openai/xai": 0.5551020408163264
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    },
+    {
+      "path": "Closed Guard BJJ Fundamentals - Go Further Faster by John Danaher/Season 01/Closed Guard BJJ Fundamentals - Go Further Faster by John Danaher - S01E03 - Side-Scissor.json",
+      "title": "Locking Down The Side Scissor",
+      "mean_pairwise_f1": 0.5484550321565408,
+      "pair_f1": {
+        "anthropic/openai": 0.9023437500000001,
+        "anthropic/xai": 0.38095238095238093,
+        "openai/xai": 0.3620689655172414
+      },
+      "providers": [
+        "anthropic",
+        "openai",
+        "xai"
+      ]
+    }
+  ]
+}
